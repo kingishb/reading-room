@@ -128,6 +128,10 @@ def esc(s):
     return html.escape(s or "", quote=True)
 
 
+def slug(s):
+    return "".join(c if c.isalnum() else "-" for c in s.lower()).strip("-")
+
+
 def clip(s, n):
     return s if len(s) <= n else s[: n - 1].rstrip() + "…"
 
@@ -167,7 +171,7 @@ def render(people, state):
         last = f'last seen {stamp(mine[0]["when"], "ago")}' if mine else "nothing yet"
         inner = "".join(entry(i, short=True) for i in blog + sky) or '<p class="quiet">—</p>'
         cards.append(
-            f'<section class="card" style="background:{p["color"]}">'
+            f'<section class="card" id="{slug(p["name"])}" style="background:{p["color"]}">'
             f'<h2>{esc(p["name"])}</h2><div class="links">{" · ".join(links)} · <span>{last}</span></div>'
             f'{inner}</section>')
 
@@ -185,7 +189,9 @@ def render(people, state):
     errs = "".join(f"<li>{esc(k)}: {esc(v)}</li>" for k, v in sorted(state["errors"].items()))
     errs = f'<details class="errs"><summary>{len(state["errors"])} feeds failed last run</summary><ul>{errs}</ul></details>' if errs else ""
 
-    return TEMPLATE.format(updated=stamp(state["updated"], "time"), cards="\n".join(cards),
+    strip = "".join(f'<a href="#{slug(p["name"])}" style="background:{p["color"]}">{esc(p["name"].split(" (")[0])}</a>'
+                    for p in people)
+    return TEMPLATE.format(strip=strip, updated=stamp(state["updated"], "time"), cards="\n".join(cards),
                            river="\n".join(river) or "<p>Quiet week.</p>", errs=errs,
                            days=RIVER_DAYS)
 
@@ -202,7 +208,7 @@ TEMPLATE = """<!DOCTYPE html>
   h1 {{ font-size: 2.6em; font-weight: normal; margin: 0; }}
   h1 + p {{ margin: .2em 0 1.5em; color: #555; }}
   h2 {{ font-size: 1.35em; font-weight: normal; margin: 0 0 .1em; }}
-  h3 {{ font-weight: normal; font-style: italic; font-size: 1.2em; margin: 1.6em 0 .4em; border-bottom: 1px solid #1a1a1a; }}
+  h3 {{ font-weight: normal; font-style: italic; font-size: 1.2em; margin: 1.2em 0 .4em; border-bottom: 1px solid #1a1a1a; }}
   .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }}
   .card {{ border: 1px solid #1a1a1a; padding: .8em 1em; min-height: 340px; }}
   .links {{ font-size: .8em; margin-bottom: .6em; color: #444; }}
@@ -214,22 +220,26 @@ TEMPLATE = """<!DOCTYPE html>
   .meta {{ font-size: .75em; color: #444; font-variant: small-caps; letter-spacing: .03em; }}
   .meta a {{ color: #444; }}
   .ext {{ font-size: .85em; }}
-  .river {{ max-width: 760px; }}
+  .river {{ max-width: 820px; }}
   .quiet {{ color: #888; }}
   .errs {{ font-size: .75em; color: #666; margin-top: 2em; }}
-  nav a {{ margin-right: 1em; }}
+  .strip {{ display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 1em; }}
+  .strip a {{ border: 1px solid #1a1a1a; padding: .15em .55em; font-size: .85em; text-decoration: none; }}
+  .strip a:hover {{ text-decoration: underline; }}
+  .by {{ margin: 2.5em 0 .6em; border-bottom: 1px solid #1a1a1a; }}
 </style></head>
 <body>
 <h1>The Reading Room</h1>
-<p>Updated {updated}. <nav style="display:inline"><a href="#people">people</a><a href="#river">the last {days} days</a></nav></p>
-
-<div class="grid" id="people">
-{cards}
-</div>
+<p>The last {days} days of everyone, newest first. Updated {updated}.</p>
+<nav class="strip">{strip}</nav>
 
 <div class="river" id="river">
-<h2 style="margin-top:1.5em">The last {days} days</h2>
 {river}
+</div>
+
+<h2 class="by">By person</h2>
+<div class="grid" id="people">
+{cards}
 </div>
 {errs}
 <script>
