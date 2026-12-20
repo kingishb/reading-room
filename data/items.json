@@ -4,43 +4,43 @@
   "Hacker News": [
    {
     "comments": "https://news.ycombinator.com/item?id=50968353",
-    "n": 540,
-    "points": 1807,
+    "n": 541,
+    "points": 1808,
     "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
     "url": "https://news.ycombinator.com/item?id=50968353"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50976255",
     "n": 568,
-    "points": 1333,
+    "points": 1339,
     "title": "Block Anthropic traffic from your websites",
     "url": "https://github.com/LEXUGE/robotic"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50975635",
     "n": 319,
-    "points": 629,
+    "points": 631,
     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50974454",
     "n": 136,
-    "points": 523,
+    "points": 525,
     "title": "TypeScript's new Content Mapper API is a big deal",
     "url": "https://colinhacks.com/essays/typescript-content-mappers"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50975131",
     "n": 172,
-    "points": 386,
+    "points": 389,
     "title": "Show HN: A web browser for going down rabbit holes",
     "url": "https://news.ycombinator.com/item?id=50975131"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50977627",
-    "n": 725,
-    "points": 301,
+    "n": 740,
+    "points": 311,
     "title": "Ask HN: What are your predictions for 2027?",
     "url": "https://news.ycombinator.com/item?id=50977627"
    },
@@ -53,50 +53,50 @@
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50952276",
-    "n": 36,
-    "points": 281,
+    "n": 38,
+    "points": 286,
     "title": "Mistral 5 Architecture Notes",
     "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50980867",
-    "n": 68,
-    "points": 250,
+    "n": 74,
+    "points": 263,
     "title": "I got a live feed of everyone's Gemini chat titles",
     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50979897",
-    "n": 46,
-    "points": 226,
+    "n": 47,
+    "points": 227,
     "title": "3FS: High Performance Distributed Filesystem",
     "url": "https://github.com/deepseek-ai/3fs"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50975293",
-    "n": 37,
-    "points": 205,
+    "n": 38,
+    "points": 207,
     "title": "40C3 \u2013 Schedule Calendar",
     "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50939404",
     "n": 60,
-    "points": 191,
+    "points": 194,
     "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
     "url": "https://mightycamera.com/pro"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50978800",
     "n": 67,
-    "points": 180,
+    "points": 184,
     "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
     "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50937697",
     "n": 60,
-    "points": 175,
+    "points": 177,
     "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
     "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
    },
@@ -111,7 +111,7 @@
   "Lobsters": [
    {
     "comments": "https://lobste.rs/s/r0swnt/adobe_must_die",
-    "n": 22,
+    "n": 23,
     "points": 92,
     "tags": [
      "finance",
@@ -156,7 +156,7 @@
    {
     "comments": "https://lobste.rs/s/prxzq7/17_year_old_macos_bug",
     "n": 1,
-    "points": 7,
+    "points": 8,
     "tags": [
      "c",
      "osdev"
@@ -211,7 +211,7 @@
    {
     "comments": "https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind",
     "n": 43,
-    "points": 197,
+    "points": 198,
     "tags": [
      "a11y"
     ],
@@ -233,7 +233,7 @@
    {
     "comments": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
     "n": 1,
-    "points": 21,
+    "points": 22,
     "tags": [
      "ai",
      "mobile"
@@ -254,6 +254,17 @@
     "url": "https://asciipr0n.com/bonnie/art.html"
    },
    {
+    "comments": "https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with",
+    "n": 1,
+    "points": 3,
+    "tags": [
+     "design",
+     "linux"
+    ],
+    "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+    "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling"
+   },
+   {
     "comments": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
     "n": 39,
     "points": 108,
@@ -263,18 +274,58 @@
     ],
     "title": "Three bugs in Anthropic's verified Rattle parser",
     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+   }
+  ],
+  "NPR": [
+   {
+    "title": "The Bad Plus says goodbye after 27 years, on the stage where it all began",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6080253/the-bad-plus-goodbye-dakota",
+    "when": "2026-12-20T17:50:20+00:00"
    },
    {
-    "comments": "https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified",
-    "n": 4,
-    "points": 27,
-    "tags": [
-     "cryptography",
-     "hardware",
-     "security"
-    ],
-    "title": "Nitrokey is now  FIDO Level 2 certified",
-    "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20"
+    "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+    "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+    "when": "2026-12-20T17:02:00+00:00"
+   },
+   {
+    "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+    "when": "2026-12-20T15:23:20+00:00"
+   },
+   {
+    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "when": "2026-12-20T14:12:40+00:00"
+   },
+   {
+    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "when": "2026-12-20T13:41:34+00:00"
+   },
+   {
+    "title": "What to know about Trump Accounts \u2014 and their $1,000 gift",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "when": "2026-12-20T10:00:00+00:00"
+   },
+   {
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "when": "2026-12-20T10:00:00+00:00"
+   },
+   {
+    "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+    "when": "2026-12-20T08:27:10+00:00"
+   },
+   {
+    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+    "when": "2026-12-20T06:27:11+00:00"
+   },
+   {
+    "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+    "when": "2026-12-20T00:38:41+00:00"
    }
   ]
  },
@@ -284,6 +335,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "opus 5.5 is such a beast\n\ni have some good stuff cooking",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3myxg2x7ydc2d",
    "when": "2026-10-28T18:48:21.191000+00:00",
@@ -294,6 +346,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "What did you think the \u201cmaxx\u201d stood for?",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3myzek3ubuk2t",
    "when": "2026-10-29T13:26:21.360000+00:00",
@@ -304,6 +357,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Ah shit if this traffic jam isn\u2019t mutable I\u2019m never getting out of here",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3mz6tmkrff22m",
    "when": "2026-10-31T17:39:28.920000+00:00",
@@ -314,6 +368,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "if anyone has any advice for tierney i'm sure they'd appreciate it",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3mzlg6j2fls2n",
    "when": "2026-11-05T17:43:35.315000+00:00",
@@ -324,6 +379,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "if you're curious why i've died, it's because i saw a piece of media where a young woman was talking about how scene was \"such an interesting style because it's so old fashioned\" and my body immediately turned to dust and blew away in the wind",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3mznsnosj3s2i",
    "when": "2026-11-06T16:32:09.043000+00:00",
@@ -334,6 +390,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "you can just post things",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3mznuxi6hxs2i",
    "when": "2026-11-06T17:13:25.124000+00:00",
@@ -344,6 +401,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "they call it a \"chyron\" because it makes you cry with laughter\n\n(yes i just realized I don't pronounce \"chyron\" correctly)",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3mzo32mrguc2i",
    "when": "2026-11-06T19:02:33.052000+00:00",
@@ -354,6 +412,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "i know it's past the official libbing out period, but i still keep like thinking of new ways that a blue texas can be really fuckin good",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3mzofpfxvmk2i",
    "when": "2026-11-06T22:13:07.987000+00:00",
@@ -364,6 +423,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "so is there a dank% run on the new OOT yet?",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3mzokapcjn32i",
    "when": "2026-11-06T23:34:23.165000+00:00",
@@ -374,6 +434,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "gamers simultaneously recognize that crunch is pervasive and not good for anyone involved, yet want to punish devs for using tools that let them get more done with less",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3mzxmf3sjqk2e",
    "when": "2026-11-10T14:06:35.618000+00:00",
@@ -384,6 +445,13 @@
    "kind": "bsky",
    "link": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
    "link_title": "Announcing Rust 1.100.0 | Rust Blog",
+   "links": [
+    [
+     20,
+     54,
+     "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/"
+    ]
+   ],
    "text": "Rust 1.100 is here! blog.rust-lang.org/2026/11/12/R...",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3n2556vhyzl2i",
    "when": "2026-11-12T18:50:39.959000+00:00",
@@ -394,6 +462,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Okay so like how do you creat a movie \u201cabout Anthony Bourdain\u201d but you just basically make it all up? I don\u2019t get it",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3n27i6cj2ek2t",
    "when": "2026-11-13T17:12:30.697000+00:00",
@@ -404,6 +473,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Really disappointed in American Express. 14 years, hundreds of thousands of dollars put on my card, filed my first dispute, and they allowed a merchant to change their TOS after a transaction to retroactively lay claim to multiple thousands of dollars of my money.",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3n2bp6ysos22p",
    "when": "2026-11-14T14:23:29.758000+00:00",
@@ -414,6 +484,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "this is amusing",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3n3knfyuprc2y",
    "when": "2026-11-30T21:10:46.497000+00:00",
@@ -424,6 +495,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "quotes on this are 50/50:\n\n* ai convos on bsky are good here actually\n* fuck everything about anything about ai",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3n3nqerv3es2y",
    "when": "2026-12-02T02:41:46.055000+00:00",
@@ -434,6 +506,13 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     11,
+     36,
+     "https://atproto.com/guides/spaces"
+    ]
+   ],
    "text": "poor jerry atproto.com/guides/spaces",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3n3pu2negqs2i",
    "when": "2026-12-02T22:53:00.215000+00:00",
@@ -444,6 +523,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Yeah",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3n3pvhoelmk2v",
    "when": "2026-12-02T23:18:11.217000+00:00",
@@ -454,6 +534,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "beat the new @marathonthegame.bungie.net tick queen day 1. not quite a one phase. ggs @shi.pe @demarko.org <3",
    "url": "https://bsky.app/profile/steveklabnik.com/post/3n47nk3ggkk2a",
    "when": "2026-12-09T05:38:57.898000+00:00",
@@ -464,6 +545,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "This but for UI design frameworks",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n43kcqsfo22u",
    "when": "2026-12-07T14:30:31.695000+00:00",
@@ -474,6 +556,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Ok so anyway",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n44jdfz4uc2u",
    "when": "2026-12-07T23:45:39.932000+00:00",
@@ -484,6 +567,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Yes",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n46xm4quac2k",
    "when": "2026-12-08T23:06:24.077000+00:00",
@@ -494,6 +578,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "43 out of 100 means at least 100% growth is still possible!",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n47ccga5ks2k",
    "when": "2026-12-09T02:17:49.630000+00:00",
@@ -504,6 +589,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Yes",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4adk6tuf225",
    "when": "2026-12-09T12:12:43.803000+00:00",
@@ -514,6 +600,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Okay, gratuitous misuse of \"quiet\" has now become the most grating LLM-ism on my list.\n\n(As I joke I was going to say \"has quietly become\" but I just can't because it absolutely hasn't, that's my point)",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4amppibvs2r",
    "when": "2026-12-09T14:56:52.699000+00:00",
@@ -524,6 +611,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "<checks inbox state>\n<sets computer on fire>\n\nnew computer: <restores from cloud>\n\nAnyway I figured out what self hosting is for",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4aww4eji225",
    "when": "2026-12-09T17:59:24.952000+00:00",
@@ -534,6 +622,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Oops. Also aperture prevents this sort of thing from being exploitable.",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4bhul3jm225",
    "when": "2026-12-09T23:02:46.881000+00:00",
@@ -544,6 +633,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "An odd choice if so. (If you carry your openssh over Tailscale instead of the public internet, it\u2019s already protected.)",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4bj3gx6fk25",
    "when": "2026-12-09T23:24:31.174000+00:00",
@@ -554,6 +644,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Something something long tail of developers",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4bmhzafcc2w",
    "when": "2026-12-10T00:25:14.229000+00:00",
@@ -564,6 +655,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "The depressing version of this is maybe we shouldn\u2019t have spent 25 years rewarding people for selling ads, addictive social networks, and NFTs and we could have had more breakthroughs sooner",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4j6wdbagk2q",
    "when": "2026-12-13T00:44:00.025000+00:00",
@@ -574,6 +666,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Can\u2019t believe they invented working AI code translation before they fixed Java\u2019s garbage collector",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4kgaqirp22q",
    "when": "2026-12-13T12:27:45.380000+00:00",
@@ -584,6 +677,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "This metaphor works perfectly on so many levels",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4ljpo43bs2b",
    "when": "2026-12-13T23:02:27.139000+00:00",
@@ -594,6 +688,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "When I started watching this video, I did not expect to finish it wanting to buy a bucket",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4lx4ydbo22b",
    "when": "2026-12-14T03:02:32.720000+00:00",
@@ -604,6 +699,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "RESENTLESS",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4n2wnyyb22b",
    "when": "2026-12-14T13:43:15.276000+00:00",
@@ -614,6 +710,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "All my buckets GONE",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4o53vvj5c2v",
    "when": "2026-12-14T23:54:38.544000+00:00",
@@ -624,6 +721,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Hmmmm, now where have I heard this before when deploying digital systems",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4offc2sok22",
    "when": "2026-12-15T02:23:03.226000+00:00",
@@ -634,6 +732,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Deepseek continues to be so cheap that the big labs are petitioning to have it outlawed, like electric cars and solar power",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4qnbrfsyc2v",
    "when": "2026-12-15T23:49:34.508000+00:00",
@@ -644,6 +743,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Someday, someday, we\u2019ll be able to get the Aperture logo on lists like this",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4qndqxtu22v",
    "when": "2026-12-15T23:50:41.161000+00:00",
@@ -654,6 +754,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Maybe!",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4rx3lz3ms2v",
    "when": "2026-12-16T12:17:44.678000+00:00",
@@ -664,6 +765,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "tailscale vs bucket",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4s4xw4h322v",
    "when": "2026-12-16T14:03:03.507000+00:00",
@@ -674,6 +776,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I feel seen",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4usfjtaxc2i",
    "when": "2026-12-17T15:31:48.440000+00:00",
@@ -684,6 +787,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "It\u2019s beautiful",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4wd6a5x5k2g",
    "when": "2026-12-18T06:04:36.775000+00:00",
@@ -694,6 +798,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Caring about users is not something you will ever be able to outsource to AI. It will become the key competitive advantage for companies, products, and people.",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n4xbrn7z5k2z",
    "when": "2026-12-18T15:12:20.262000+00:00",
@@ -704,6 +809,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "We\u2019ve had recursive self improvement for decades. How do you think they design microchips exactly",
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n53535mk322x",
    "when": "2026-12-20T03:58:49.683000+00:00",
@@ -714,6 +820,13 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     180,
+     207,
+     "https://twitter.com/bradfitz/status/545928222"
+    ]
+   ],
    "text": "Classic 2007 Twitter posts. IIRC the exclamation mark prefix made it send out push notifications to people (or SMSes, actually).\n\nAlso, props to 27yo me for staying up past 10pm.\n\ntwitter.com/bradfitz/sta...",
    "url": "https://bsky.app/profile/bradfitz.com/post/3mz4orqmld22g",
    "when": "2026-10-30T21:07:34.643000+00:00",
@@ -724,6 +837,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "\ud83c\udf7e\ud83e\udd42\n\nExcept I can't drink because I'm on all sorts of drugs after doing something dumb and screwing up my back. \ud83d\ude2d\n\nOld-man-yells-at-old-man.png",
    "url": "https://bsky.app/profile/bradfitz.com/post/3mz6ubqmmjk2p",
    "when": "2026-10-31T17:51:19.696000+00:00",
@@ -734,6 +848,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Yuckiest Halloween candy ever.",
    "url": "https://bsky.app/profile/bradfitz.com/post/3mzb6rhw6i22x",
    "when": "2026-11-01T16:04:24.340000+00:00",
@@ -744,6 +859,13 @@
    "kind": "bsky",
    "link": "https://github.com/tailscale/tailscale/pull/22267",
    "link_title": "kernel/linux: add experimental Tailscale kernel module by bradfitz \u00b7 Pull Request #22267 \u00b7 tailscale/tailscale",
+   "links": [
+    [
+     67,
+     93,
+     "https://github.com/tailscale/tailscale/pull/22267"
+    ]
+   ],
    "text": "Fun weekend experiment, making a Tailscale Linux kernel module...\n\ngithub.com/tailscale/ta...\n\n.... benchmarked up to 137 Gbps.\n\n(Just an experiment. No plans to productionize it.)",
    "url": "https://bsky.app/profile/bradfitz.com/post/3mzvm3gnci22s",
    "when": "2026-11-09T18:55:51.960000+00:00",
@@ -754,6 +876,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Mississippi! \ud83e\udd18",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n23dziosgc2y",
    "when": "2026-11-12T01:47:35.492000+00:00",
@@ -764,6 +887,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "\"Hey Claude, look at my @perkeep.org instance and make me a plot showing my social media posts by absolute count, and by percentage, per month...\"",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n25nlgt3ec2n",
    "when": "2026-11-12T23:44:00.667000+00:00",
@@ -774,6 +898,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "There are +\u221e times more cowboy hats in my local pub right now than I normally see in Seattle in a whole year.\n\nBecause that's slightly ambiguous: I see like 4 right now.\n\nI reckon a country shindig done let out at the Seattle Center over thar.",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n2csuft7y22j",
    "when": "2026-11-15T01:01:49.017000+00:00",
@@ -784,6 +909,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I guess I haven't really shared my life/medical drama yet.\n\nOn Oct 20th in the Bahamas on a work trip, I went down a water slide (it's just a water slide, right? they're all the same?) that was a verticle drop, and I smashed my L5-S1 disc which herniated out into pinching my left leg S1 nerve root,",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n2cwzhz4tk2f",
    "when": "2026-11-15T02:16:14.047000+00:00",
@@ -794,6 +920,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "TV detectives: \"what time did you arrive at the house at your last visit, 9 months or so ago?\"\n\nSuspect: \"Aug 24th I believe it was? I believe it was 6, 6:30?\"\n\n--\n\nMe: \"it's Sunday today? I have no memory of yesterday\"",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n2fi667evc2f",
    "when": "2026-11-16T02:28:24.615000+00:00",
@@ -804,6 +931,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "The parking machine kiosk UI after doing Tap To Pay.\n\nKeep up the good work.",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n2fis7cbhc2f",
    "when": "2026-11-16T02:39:36.856000+00:00",
@@ -814,6 +942,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Waiter: \"So uh, what-sa bring-a you in-a here tonight? Any-a special-a occasion-a?\"\n\n@radkat.fitzpat.com: \"Our pipes burst.\"\n\nWaiter: [confused]\n\nMe: \"We figured we'd go to the most expensive restaurant in the neighborhood tonight and wouldn't notice compared to the water damage & mitigation costs.\"",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n2pkl3o2fs2e",
    "when": "2026-11-20T02:38:03.035000+00:00",
@@ -824,6 +953,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "As somebody who doesn't play video games and didn't hear about \"GTA6\" until the other day, I'm enjoying all the Instagram videos about it. It almost makes me want to play it.\n\nAnd, hey, my kids have a PS5 so I guess it's attainable.\n\nBut probably not appropriate for {3,7,9}yos I'm guessing \ud83d\ude05",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n2pkrs4h3k2e",
    "when": "2026-11-20T02:41:47.902000+00:00",
@@ -834,6 +964,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Sure, the Riemann Hypothesis is cool and all, but I used AI today to detangle my 15yo+ rat's nest of many Google Workspace accounts & \"alternate email\" and email forwarding rules and now I can accept brad@danga.com Calendar invites in my consumer Google gmail account's Calendar.\n\nDo I win $1M now?",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n2sax5djcc2k",
    "when": "2026-11-21T04:23:49.237000+00:00",
@@ -844,6 +975,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "From the parenting department, another run of words I never expected to come out of mouth:\n\n\"Why is there blood on the piano?\"",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n2wp67w3ts2r",
    "when": "2026-11-22T22:48:58.164000+00:00",
@@ -854,6 +986,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I removed my magnetic card holder from my phone earlier and just got a notification:\n\n'\"Bradley's Wallet\" was detached'\n\nBut seems like I can't rename that device in \"Find My\" because I have a very probably-not-unique name idea for my wallet, now that the 1992 King Missile song is my head.",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n35yt5utvc2d",
    "when": "2026-11-25T20:30:22.514000+00:00",
@@ -864,6 +997,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "ChatGPT Work mode kept triumphantly finishing & giving me links to its output files and they all yielded server errors.\n\nI complained, of course, and it was like \"Oh, sorry, here are direct links bypassing the Library.\" Also 500/404s.\n\nSo I said: \"Install tailcat and send them to tcXXXX\"\n\nWorked! \ud83e\udd18",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n3gexwwpis2y",
    "when": "2026-11-29T04:29:05.816000+00:00",
@@ -874,6 +1008,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "\u25cf The build kept going in the meantime, but 6.5 million log lines is suspicious, so I'm checking what it's printing.\n\n  Ran 1 shell command\n\n\u25cf It's progressing normally; the volume is just compiler warnings.",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n3t3ee5xpk2b",
    "when": "2026-12-04T05:41:41.519000+00:00",
@@ -884,6 +1019,13 @@
    "kind": "bsky",
    "link": "https://github.com/AFK-surf/xnulinux",
    "link_title": "GitHub - AFK-surf/xnulinux: XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+   "links": [
+    [
+     3,
+     29,
+     "https://github.com/AFK-surf/xnulinux"
+    ]
+   ],
    "text": "So github.com/AFK-surf/xnu... was making the rounds recently.\n\nI had to try it.\n\nBut AWS Nitro Sandboxes were ALSO on my list. \u00bfWhy not both?\n\nHappy to report:\n\nYou can indeed run a GOOS=darwin GOARCH=arm64 \"go test\" in xnulinux in a Linux guest in a Nitro Sandbox beside a Graviton EC2 instance. \ud83c\udd92\ud83e\udd18",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n3t52huv2k2c",
    "when": "2026-12-04T06:11:57.354000+00:00",
@@ -894,6 +1036,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "\"Make you a deal, boys: wear your coat or I'll hug you in public to keep you warm\"\n\nWorks every time!",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n3uwgzjzuk25",
    "when": "2026-12-04T23:19:01.810000+00:00",
@@ -904,6 +1047,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Trying to get 3yo to go down for her nap:\n\n\"Hey, you wanna go sleep?\"\n\"Noooo! I wanna keep building!\"\n\nTell me about it, kid.",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n3zkqkdvws27",
    "when": "2026-12-06T19:32:55.215000+00:00",
@@ -914,6 +1058,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "ssh-ed25519 was fun while it lasted\n\n/me pours one out",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n42gmc23qk23",
    "when": "2026-12-07T03:51:37.058000+00:00",
@@ -924,6 +1069,13 @@
    "kind": "bsky",
    "link": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
    "link_title": "Announcing Verified Garbage: An experimental formally verified cryptography library \u2013 Verified Garbage",
+   "links": [
+    [
+     2,
+     38,
+     "https://verified-garbage.dev/posts/announcing-verified-garbage/"
+    ]
+   ],
    "text": "\ud83d\ude0d\nverified-garbage.dev/posts/announ...",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n4efgfqy6c2j",
    "when": "2026-12-11T02:57:03.267000+00:00",
@@ -934,6 +1086,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "ChatGPT just casually flexing that CAPTCHAs can't actually stop it but it'll pretend to care and ask for permission... \ud83d\ude02",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n4l47svqv22x",
    "when": "2026-12-13T19:00:56.669000+00:00",
@@ -944,6 +1097,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I dumpster dove some decade+ old Supermicros off Ebay (as one does these in these cyberpunk dystopian end days) and the IPMI/BMC port has a label maker sticker on it that says \"IDRAC\" ... clearly I bought it from a Dell shop (\"Integrated Dell Remote Access Controller\").",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n4ltnvbhqc2v",
    "when": "2026-12-14T02:00:24.973000+00:00",
@@ -954,6 +1108,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "So Tailscale sends out \"Giftogram\" gift card things to employees for things like holidays, tailaversaries, birthdays (I forget the actual events)\n\nBut this year new employees are filing security tickets reporting phishing/etc for those gift card redemption emails.\n\nHah. But, uh, good job actually! \ud83d\udda4",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n4t3o3s4dc2s",
    "when": "2026-12-16T23:12:19.914000+00:00",
@@ -964,6 +1119,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "\"Root my TV\"\nClaude: \"Whoa whoa, no.\"\n\n/clear\n\"What is this zip file?\"\n\"That's a root kit. Neat, a webkit exploit.\"\n\"Install it to my TV.\"\n\"Okay.\" [chugs for a few minutes then .... \"Whoa whoa, no.\"\n\n/clear\n/model zai/glm-5.3\n\"Hi\"\n\"Hello, anything I can you root today?\"\n\nWhat a champ.",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n4uu4lpezc2v",
    "when": "2026-12-17T16:02:35.906000+00:00",
@@ -974,6 +1130,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Anybody know what language the FeastGopher backend is written in? \ud83e\udd1e",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n4y7pnx3l22i",
    "when": "2026-12-19T00:08:06.161000+00:00",
@@ -984,6 +1141,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "3yo trying to break up a friendly wrestling match between her older brothers:\n\n\"boys, stop augering!!!\"\n\n\ud83d\ude02",
    "url": "https://bsky.app/profile/bradfitz.com/post/3n4zv6zc7k22a",
    "when": "2026-12-19T16:05:09.697000+00:00",
@@ -994,6 +1152,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=RPGa7u-Syo0",
    "link_title": "P vs NP: First blood",
+   "links": [
+    [
+     47,
+     78,
+     "https://www.youtube.com/watch?v=RPGa7u-Syo0"
+    ]
+   ],
    "text": "Great discussion about the VP != VNP results.\n\nwww.youtube.com/watch?v=RPGa...",
    "url": "https://bsky.app/profile/swtch.com/post/3n3fmrgiiyk2q",
    "when": "2026-11-28T21:15:57.442000+00:00",
@@ -1004,6 +1169,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Meanwhile, in amazing gadgets you can buy from Amazon, this $57 gizmo confirmed my previous tests showing that wire 8 is bad on this 2-story cat6 run, but it also told me where the break is (nowhere fixable).",
    "url": "https://bsky.app/profile/swtch.com/post/3n3l5oq3fqk2j",
    "when": "2026-12-01T02:01:59.138000+00:00",
@@ -1014,6 +1180,13 @@
    "kind": "bsky",
    "link": "https://wapo.st/3VmURrF",
    "link_title": "Michael Caine\u2019s greatest role? When he sang and danced with Muppets.",
+   "links": [
+    [
+     0,
+     15,
+     "https://wapo.st/3VmURrF"
+    ]
+   ],
    "text": "wapo.st/3VmURrF",
    "url": "https://bsky.app/profile/swtch.com/post/3n3npz5shns24",
    "when": "2026-12-02T02:35:15.897000+00:00",
@@ -1024,6 +1197,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Falsehoods Programmers Believe About Cryptography\n\n1. Keys are short, certainly not more than a kilobyte.\n...",
    "url": "https://bsky.app/profile/swtch.com/post/3n3qgoou2pc2x",
    "when": "2026-12-03T04:26:20.217000+00:00",
@@ -1034,6 +1208,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "If the latest rumors are true, it sounds like Git may have to move off SHA-1?",
    "url": "https://bsky.app/profile/swtch.com/post/3n3srjv2hos2t",
    "when": "2026-12-04T02:45:49.583000+00:00",
@@ -1044,6 +1219,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "In happy tech news, I can now power on and type the disk password into my basement server remotely thanks to this JetKVM device, Tailscale, and apparently Go. \n\nCan also Tailscale into my Unifi home router now. \n\nStarting to feel like Tailscale is the new NetBSD - what _doesn\u2019t_ it run on?",
    "url": "https://bsky.app/profile/swtch.com/post/3n47jivhtns26",
    "when": "2026-12-09T04:26:43.128000+00:00",
@@ -1054,6 +1230,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Now that was a productive Claude conversation!",
    "url": "https://bsky.app/profile/swtch.com/post/3n4eckwrkok2b",
    "when": "2026-12-11T02:05:54.099000+00:00",
@@ -1064,6 +1241,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Still can't believe I missed the obvious \"tool calls\" joke.",
    "url": "https://bsky.app/profile/swtch.com/post/3n4ikmcw6ps2n",
    "when": "2026-12-12T18:40:29.283000+00:00",
@@ -1074,6 +1252,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Always nice to see an open source project following up on old bugs instead of declaring bug bankruptcy. Thanks @damienmiller.bsky.social!",
    "url": "https://bsky.app/profile/swtch.com/post/3n4liww56ms2t",
    "when": "2026-12-13T22:48:36.708000+00:00",
@@ -1084,6 +1263,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Completely wild that we can program now by typing \u201cWrite a mini-compiler to generate fast Go assembly for this hash function. Work out the performance we should expect from the chip and optimize the code. Prove the object code correct in Lean.\u201d",
    "url": "https://bsky.app/profile/swtch.com/post/3n4rcytqmck2v",
    "when": "2026-12-16T06:18:17.287000+00:00",
@@ -1094,6 +1274,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Great to see Go continuing to lead in providing secure-by-default systems.",
    "url": "https://bsky.app/profile/swtch.com/post/3n4xa3fahqc2c",
    "when": "2026-12-18T14:41:59.947000+00:00",
@@ -1104,6 +1285,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "\"I care about this for many reasons, but among them is the simple careerist one: if everyone else is juicing, then I\u2019m going to have to juice too, and I don\u2019t want to do that.\"",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n4kn4dzr4225",
    "when": "2026-12-13T14:30:34.280000+00:00",
@@ -1114,6 +1296,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Now imagine this is a boss summarizing the work of the team rather than talking to them about it",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n4lngdamps2v",
    "when": "2026-12-14T00:08:48.739000+00:00",
@@ -1124,6 +1307,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Just passed a local train that I need to take on the express right before my last transfer point and make a visible \"yes\" fist. 5 nights in a row of evening events NYC energy.",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n4lvoeauvk2v",
    "when": "2026-12-14T02:36:28.166000+00:00",
@@ -1134,6 +1318,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "If you aren't interspersing serious business with constant jokes how can you possibly get anything real done at work I mean really",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n4ohkhw4z225",
    "when": "2026-12-15T03:01:44.621000+00:00",
@@ -1144,6 +1329,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "\"engineers think about the people you're building for and not just the tech you want to build\" challenge level: impossible",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n4syp5ekms2e",
    "when": "2026-12-16T22:19:13.891000+00:00",
@@ -1154,6 +1340,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Who needs an ADHD simulator when you can just bake a batch of cookies forgetting one key ingredient",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n4tjrzpfck25",
    "when": "2026-12-17T03:25:04.330000+00:00",
@@ -1164,6 +1351,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Editing posts is for the neurotic; typos 4ever",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n4uzxx2mbk2r",
    "when": "2026-12-17T17:47:22.482000+00:00",
@@ -1174,6 +1362,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Oooohh but also so unsurprising",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n4x2udzlqc2w",
    "when": "2026-12-18T13:08:35.080000+00:00",
@@ -1184,6 +1373,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "NYC scene\nCoffee cart playing last Christmas. \nGuy: what's with the music? \nCoffee cart owner: what you mean, bubba, it's Christmas!",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n4x65kk3b22w",
    "when": "2026-12-18T14:07:25.133000+00:00",
@@ -1194,6 +1384,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "She certainly sounds much more thoughtful and interesting than the smarmy creep who took her class",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n4xa2busts2w",
    "when": "2026-12-18T14:41:22.866000+00:00",
@@ -1204,6 +1395,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I sometimes like xkcd but this hater is spot on about that totally maudlin recent one",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n4yery3clk25",
    "when": "2026-12-19T01:38:52.606000+00:00",
@@ -1214,6 +1406,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "This is why dumb business books are very repetitive; you think, this could be a blog post, but if you don't read basically ~250 pages of the same concepts reiterated in different ways, you probably won't actually have any of it sink in",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n4zyoygy3225",
    "when": "2026-12-19T17:07:46.901000+00:00",
@@ -1224,6 +1417,13 @@
    "kind": "bsky",
    "link": "https://rudyjude.com/collections/adult/products/canvas-big-baby-utility-jean",
    "link_title": "Canvas Big Baby Utility Jean",
+   "links": [
+    [
+     179,
+     207,
+     "https://rudyjude.com/collections/adult/products/canvas-big-baby-utility-jean"
+    ]
+   ],
    "text": "Wearing a pair of Big Baby Jeans and walking around singing \"big baby jeans\" to the tune of pink pony club\nYes, they make you look like an overgrown toddler, link for the curious\nrudyjude.com/collections/...",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n52bbnbiss25",
    "when": "2026-12-19T19:41:22.656000+00:00",
@@ -1234,6 +1434,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "the troop buildup leading to the invasion of Ukraine began with the pretext of a military drill too (\"Union Resolve 2022\")",
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n4yew4wpj22k",
    "when": "2026-12-19T01:41:11.916000+00:00",
@@ -1244,6 +1445,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Between the restrictions on certain kinds of performance optimisation (when performance engineering is my secondary field after SRE), and the restrictions on number theory work (when I'm trying to contribute to the pequalnp crowdsource)....\n\nI think I might swap to a Google AI plan in Jan.",
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n4zrr4ofxk2z",
    "when": "2026-12-19T15:03:42.254000+00:00",
@@ -1254,6 +1456,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I was told a fun fact by a former security guard: they won't catch you if you secret bottle caps on your person, so you can put bottle caps back on your bottles. For... protecting the contents so they don't spill if you get jostled, of course.",
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n52ldm4oy22f",
    "when": "2026-12-19T22:41:25.976000+00:00",
@@ -1264,6 +1467,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "oh geez. banner on immiaccount website:\n\nThe Department of Home Affairs is responding to a cyber incident affecting a limited number of non-core online services.",
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n52o7d2e7k2l",
    "when": "2026-12-19T23:32:43.470000+00:00",
@@ -1284,6 +1488,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "The most useful thing about the pelican riding a bicycle test continues to be illustrating the differences between models in the same family running at different effort levels - here's Gemini 4 Carbon, the new Gemini 4 Neon, and Gemini 4 Hydrogen at low, medium, and high",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n2nhnbueh22q",
    "when": "2026-11-19T06:40:15.930000+00:00",
@@ -1294,6 +1499,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Gemini 4 tip: the difference between Gemini 4 Hydrogen on \"high\" thinking effort and that same model on \"xhigh\" is VERY significant\n\nHere's the high v.s. the xhigh pelican - high cost 3.99 cents and used 5,311 output tokens, xhigh cost 23.61 cents and used 31,477 output tokens",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n2tsb6pguk27",
    "when": "2026-11-21T19:06:19.565000+00:00",
@@ -1304,6 +1510,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Saw an excellent pelican in the harbor today",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n2uxw3563224",
    "when": "2026-11-22T06:20:08.909000+00:00",
@@ -1314,6 +1521,13 @@
    "kind": "bsky",
    "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
    "link_title": "Ladybird\u2019s first alpha release",
+   "links": [
+    [
+     196,
+     229,
+     "https://simonwillison.net/2026/Nov/23/ladybird/"
+    ]
+   ],
    "text": "I've been trying out the first Ladybird browser alpha release - a from-scratch implementation of most of what it means to be a browser (CSS, HTML, JS, even WebAssembly) - and it's very impressive simonwillison.net/2026/Nov/23/...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n2z5f6wby22o",
    "when": "2026-11-23T22:08:43.862000+00:00",
@@ -1324,6 +1538,13 @@
    "kind": "bsky",
    "link": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
    "link_title": "Release: datasette-charts 0.1a0",
+   "links": [
+    [
+     202,
+     235,
+     "https://simonwillison.net/2026/Nov/23/datasette-charts/"
+    ]
+   ],
    "text": "I built (with a lot of help from Fable 5.2) a new datasette-charts plugin, which is my best attempt yet at having Datasette automatically pick credible visualizations for any data you might throw at it simonwillison.net/2026/Nov/23/...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n2zbiqydh22d",
    "when": "2026-11-23T23:22:18.436000+00:00",
@@ -1334,6 +1555,13 @@
    "kind": "bsky",
    "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
    "link_title": "Three LLM inflection points in twelve months",
+   "links": [
+    [
+     185,
+     218,
+     "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
+    ]
+   ],
    "text": "To accompany the video from my recent talk at @aiDotEngineer, here's an expanded version of my argument that we've seen three key inflection points with LLM over the past twelve months simonwillison.net/2026/Nov/24/...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n33rvdsius2a",
    "when": "2026-11-24T23:21:00.167000+00:00",
@@ -1344,6 +1572,13 @@
    "kind": "bsky",
    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
    "link_title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "links": [
+    [
+     86,
+     119,
+     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    ]
+   ],
    "text": "Code-driven AI illustrations are more useful than images from dedicated image models: simonwillison.net/2026/Nov/28/...\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\nThey closed it: their text-output models got really good at design through generated code",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3fb6fqfrk2y",
    "when": "2026-11-28T17:48:27.958000+00:00",
@@ -1354,6 +1589,13 @@
    "kind": "bsky",
    "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
    "link_title": "Lenny\u2019s Podcast: Coding is solved\u2014now what do we do?\u2014Simon Willison",
+   "links": [
+    [
+     130,
+     163,
+     "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+    ]
+   ],
    "text": "I was on Lenny's podcast! Here's the video + links to different sections, it's also available wherever else you get your podcasts simonwillison.net/2026/Nov/29/...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3iiglmupc2n",
    "when": "2026-11-30T00:36:17.978000+00:00",
@@ -1364,6 +1606,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I'm still getting my head around this, but it looks like this is the introduction of private data to atproto - so you can host private data on your PDS (or on Bluesky's hosted PDS) and grant access to a specific selected group of other users",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3n2qpk3vs2a",
    "when": "2026-12-01T20:14:43.932000+00:00",
@@ -1374,6 +1617,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=_M0VqicJWqA",
    "link_title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "links": [
+    [
+     249,
+     280,
+     "https://www.youtube.com/watch?v=_M0VqicJWqA"
+    ]
+   ],
    "text": "I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar of one video demo a day showcasing new features. Today: large CSV imports, which I shipped a few hours ago! www.youtube.com/watch?v=_M0V...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3nifqs3g22q",
    "when": "2026-12-02T00:19:08.528000+00:00",
@@ -1384,6 +1634,18 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=gRBVV3mzfgA",
    "link_title": "Datasette Charts (Datasette Advent Day 2)",
+   "links": [
+    [
+     46,
+     65,
+     "https://charts.datasette.io/"
+    ],
+    [
+     175,
+     206,
+     "https://www.youtube.com/watch?v=gRBVV3mzfgA"
+    ]
+   ],
    "text": "Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automatically based on the shape of your data  www.youtube.com/watch?v=gRBV...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t",
    "when": "2026-12-03T00:26:51.800000+00:00",
@@ -1394,6 +1656,13 @@
    "kind": "bsky",
    "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
    "link_title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "links": [
+    [
+     263,
+     296,
+     "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
+    ]
+   ],
    "text": "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables\n\nIt starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed simonwillison.net/2026/Dec/3/c...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3sl2htb522o",
    "when": "2026-12-04T00:49:49.948000+00:00",
@@ -1404,6 +1673,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=NbAp4H3FQms",
    "link_title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "links": [
+    [
+     190,
+     221,
+     "https://www.youtube.com/watch?v=NbAp4H3FQms"
+    ]
+   ],
    "text": "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide\n\nIt even supports plugins!\n\nwww.youtube.com/watch?v=NbAp...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3vaszbzls27",
    "when": "2026-12-05T02:24:41.617000+00:00",
@@ -1414,6 +1690,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "\"You run it locally on some computer that's always on and connected to the internet. It's designed to connect to from all your devices over something like Tailscale.\"\n\nI'm very optimistic about this pattern of personal software",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3vch2cafc27",
    "when": "2026-12-05T02:53:47.505000+00:00",
@@ -1424,6 +1701,13 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     49,
+     61,
+     "https://datasette.io"
+    ]
+   ],
    "text": "The Datasette advent calendar is now live on the datasette.io homepage - four videos so far, will post another one later today",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3x24u2wn22x",
    "when": "2026-12-05T19:30:14.970000+00:00",
@@ -1434,6 +1718,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=K3cf-0cBg9A",
    "link_title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "links": [
+    [
+     268,
+     299,
+     "https://www.youtube.com/watch?v=K3cf-0cBg9A"
+    ]
+   ],
    "text": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datasette lets you analyze and your data in SQLite, and integrates with other plugins to support things like generating (and annotating) charts in response to your questions www.youtube.com/watch?v=K3cf...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3xjnfhork26",
    "when": "2026-12-06T00:07:56.214000+00:00",
@@ -1444,6 +1735,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=nOL3aDkAjZg",
    "link_title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "links": [
+    [
+     166,
+     197,
+     "https://www.youtube.com/watch?v=nOL3aDkAjZg"
+    ]
+   ],
    "text": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data\nwww.youtube.com/watch?v=nOL3...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3zsuwm4fs2j",
    "when": "2026-12-06T21:58:32.219000+00:00",
@@ -1454,6 +1752,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=Sseapp4W3yk",
    "link_title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)",
+   "links": [
+    [
+     182,
+     213,
+     "https://www.youtube.com/watch?v=Sseapp4W3yk"
+    ]
+   ],
    "text": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette www.youtube.com/watch?v=Ssea...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h",
    "when": "2026-12-08T01:35:51.323000+00:00",
@@ -1464,6 +1769,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=bCYrY5N1Rzo",
    "link_title": "The Datasette JSON API (Datasette Advent Day 8)",
+   "links": [
+    [
+     166,
+     197,
+     "https://www.youtube.com/watch?v=bCYrY5N1Rzo"
+    ]
+   ],
    "text": "Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting and updating data www.youtube.com/watch?v=bCYr...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n47c4wzel22z",
    "when": "2026-12-09T02:14:45.907000+00:00",
@@ -1474,6 +1786,13 @@
    "kind": "bsky",
    "link": "https://pycon.blogspot.com/2026/11/pycon-us-2027-call-for-proposals-now.html",
    "link_title": "PyCon US 2027 - Call for Proposals Now Open!",
+   "links": [
+    [
+     176,
+     210,
+     "https://pycon.blogspot.com/2026/11/pycon-us-2027-call-for-proposals-now.html"
+    ]
+   ],
    "text": "Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for proposals deadline is 19th December pycon.blogspot.com/2026/11/pyco...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4akl3dv6k2j",
    "when": "2026-12-09T14:18:29.883000+00:00",
@@ -1484,6 +1803,13 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     244,
+     261,
+     "https://donate.python.org/"
+    ]
+   ],
    "text": "The Python Software Foundation's annual fundraiser page has a fun snake avatar builder this year, I made myself as a karaoke snake! Great work by Cristi\u00e1n Maureira-Fredes, Georgi Ker, and Marie Nordin\n\nMake your own (and donate to the PSF!) at donate.python.org",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4baumy4tc2c",
    "when": "2026-12-09T20:57:32.680000+00:00",
@@ -1494,6 +1820,18 @@
    "kind": "bsky",
    "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
    "link_title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "links": [
+    [
+     14,
+     26,
+     "https://dbshare.town/"
+    ],
+    [
+     241,
+     274,
+     "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+    ]
+   ],
    "text": "I wrote about dbshare.town - @alexgarcia.xyz's new app for sharing SQLite databases built on top of AT Protocol and Bluesky, which stores the DB files in your PDS and can also support private sharing via the new AT Protocol Spaces mechanism simonwillison.net/2026/Dec/9/d...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4bay4opkc2b",
    "when": "2026-12-09T20:59:29.813000+00:00",
@@ -1504,6 +1842,13 @@
    "kind": "bsky",
    "link": "https://youtu.be/_cUd4W6HMXI",
    "link_title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "links": [
+    [
+     278,
+     298,
+     "https://youtu.be/_cUd4W6HMXI"
+    ]
+   ],
    "text": "Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom HTML+JS dashboards\n\nMy video also introduces a new datasette-llama-server plugin, to install and run local models \n\nyoutu.be/_cUd4W6HMXI",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24",
    "when": "2026-12-10T01:02:55.638000+00:00",
@@ -1514,6 +1859,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=cHWTj4e5B2Q",
    "link_title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+   "links": [
+    [
+     241,
+     272,
+     "https://www.youtube.com/watch?v=cHWTj4e5B2Q"
+    ]
+   ],
    "text": "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a video demo showing the CLI commands for recording and then executing migrations against SQLite www.youtube.com/watch?v=cHWT...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4e2xk72rk2l",
    "when": "2026-12-10T23:49:47.188000+00:00",
@@ -1524,6 +1876,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I used the prompt \"Make the most AI-slop video you possibly can\" against Astra 6.3 Ultra in a fresh session in ChatGPT iOS \"Work\" mode and got this abomination",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4ijrrlntc2q",
    "when": "2026-12-12T18:25:38.694000+00:00",
@@ -1534,6 +1887,13 @@
    "kind": "bsky",
    "link": "https://datasette.io/videos/day-12-bluesky",
    "link_title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions",
+   "links": [
+    [
+     269,
+     297,
+     "https://datasette.io/videos/day-12-bluesky"
+    ]
+   ],
    "text": "Made a video about a new plugin for Datasette, datasette-auth-atproto, which adds the ability to sign in with Bluesky\n\nI'm also now publishing these videos with an illustrated transcript combining the text from the video (thanks, MacWhisper) with frames from the video datasette.io/videos/day-1...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4kvnjxv5k2d",
    "when": "2026-12-13T17:03:20.869000+00:00",
@@ -1544,6 +1904,13 @@
    "kind": "bsky",
    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
    "link_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "links": [
+    [
+     60,
+     93,
+     "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    ]
+   ],
    "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling: simonwillison.net/2026/Dec/13/...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z",
    "when": "2026-12-13T22:18:16.426000+00:00",
@@ -1554,6 +1921,13 @@
    "kind": "bsky",
    "link": "https://datasette.io/videos/day-13-shot-scraper-video",
    "link_title": "shot-scraper video, to help agents make videos of their work",
+   "links": [
+    [
+     221,
+     249,
+     "https://datasette.io/videos/day-13-shot-scraper-video"
+    ]
+   ],
    "text": "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work datasette.io/videos/day-1...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4lprwibis2c",
    "when": "2026-12-14T00:51:05.495000+00:00",
@@ -1564,6 +1938,13 @@
    "kind": "bsky",
    "link": "https://datasette.io/videos/day-14-extract-columns",
    "link_title": "Refactoring tables in Datasette with \"extract columns\"",
+   "links": [
+    [
+     176,
+     204,
+     "https://datasette.io/videos/day-14-extract-columns"
+    ]
+   ],
    "text": "New in Datasette: \"extract columns\" - a tool for refactoring denormalized tables by extracting one or more columns out into a separate foreign key table\n\nHere's the demo video datasette.io/videos/day-1...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4o6kpzyts2z",
    "when": "2026-12-15T00:20:49.458000+00:00",
@@ -1574,6 +1955,13 @@
    "kind": "bsky",
    "link": "https://datasette.io/videos/day-15-fly-sprites",
    "link_title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent",
+   "links": [
+    [
+     126,
+     154,
+     "https://datasette.io/videos/day-15-fly-sprites"
+    ]
+   ],
    "text": "I used @fly.io's new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a video demo datasette.io/videos/day-1...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4qw6gbmgk2j",
    "when": "2026-12-16T02:28:45.850000+00:00",
@@ -1584,6 +1972,13 @@
    "kind": "bsky",
    "link": "https://datasette.io/videos/day-17-datasette-paper",
    "link_title": "Datasette Paper, collaborative markdown documents inside of Datasette",
+   "links": [
+    [
+     228,
+     256,
+     "https://datasette.io/videos/day-17-datasette-paper"
+    ]
+   ],
    "text": "Today's Datasette advent video is the first to feature a guest presenter - here's @alexgarcia.xyz demonstrating Datasette Paper, a collaborative Markdown editor plugin for Datasette with deep integration to your existing tables datasette.io/videos/day-1...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4vgfdnmbc2r",
    "when": "2026-12-17T21:29:36.801000+00:00",
@@ -1594,6 +1989,13 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     200,
+     239,
+     "https://tools.simonwillison.net/fits-in-grand-canyon"
+    ]
+   ],
    "text": "If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I now have an answer for you, courtesy of a burst of vibe coding with GPT-6.3 Astra: tools.simonwillison.net/fits-in-gran...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4vmblpymc2m",
    "when": "2026-12-17T23:14:53.500000+00:00",
@@ -1604,6 +2006,13 @@
    "kind": "bsky",
    "link": "https://us.pycon.org/2027/speaking/guidelines/",
    "link_title": "Proposal Guidelines",
+   "links": [
+    [
+     166,
+     194,
+     "https://us.pycon.org/2027/speaking/guidelines/"
+    ]
+   ],
    "text": "Friendly reminder that today is the deadline for submitting your proposals for talks, workshops, and posters for PyCon US 2027 (May 12-18, in Long Beach, California)\nus.pycon.org/2027/speakin...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4xyp5wg322c",
    "when": "2026-12-18T22:02:33.170000+00:00",
@@ -1614,6 +2023,13 @@
    "kind": "bsky",
    "link": "https://datasette.io/videos/day-18-search-open-data-portals",
    "link_title": "Search open data portals and import data into Datasette",
+   "links": [
+    [
+     232,
+     260,
+     "https://datasette.io/videos/day-18-search-open-data-portals"
+    ]
+   ],
    "text": "Two new plugins for today's Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and datasette-open-data-search provides search over government open data portals to find URLs to import! datasette.io/videos/day-1...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n4y5bkymss27",
    "when": "2026-12-18T23:24:25.823000+00:00",
@@ -1624,6 +2040,13 @@
    "kind": "bsky",
    "link": "https://datasette.io/videos/day-20-datasette-lite-web-component",
    "link_title": "The <datasette-lite> Web Component",
+   "links": [
+    [
+     208,
+     236,
+     "https://datasette.io/videos/day-20-datasette-lite-web-component"
+    ]
+   ],
    "text": "I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as a <datasette-lite> web Component, making it trivial to drop into any web page with any data - here's a video demo datasette.io/videos/day-2...",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n555pt2hvk2p",
    "when": "2026-12-20T23:15:42.726000+00:00",
@@ -1634,6 +2057,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "this is not what the constitution says btw",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4gqb3j7bc2q",
    "when": "2026-12-12T01:16:15.391000+00:00",
@@ -1644,6 +2068,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "or to flip it, Vance and Musk sound exactly like these white power shooters",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4h2g7acfk2a",
    "when": "2026-12-12T04:18:04.486000+00:00",
@@ -1654,6 +2079,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "MAHA is a movement that is straightforwardly devoted to increasing the rate of childhood mortality.",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4i56o7zlk23",
    "when": "2026-12-12T14:40:12.735000+00:00",
@@ -1664,6 +2090,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "my oldest just described me as \u201cthe kind of person who would shake a baby\u2019s hand\u201d which is not wrong",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4il6wvfzc2j",
    "when": "2026-12-12T18:50:54.199000+00:00",
@@ -1674,6 +2101,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4j6vg5g322y",
    "when": "2026-12-13T00:43:29.493000+00:00",
@@ -1684,6 +2112,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "seen in my backyard literally 15 minutes ago. taken with a lumix g9 and the pana-leica 100-400mm telephoto lens.",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4kudeghkk25",
    "when": "2026-12-13T16:39:45.753000+00:00",
@@ -1694,6 +2123,13 @@
    "kind": "bsky",
    "link": "https://kinolorber.com/product/sergio-leone-masterworks-a-fistful-of-dollars-for-a-few-dollars-more-the-good-the-bad-and-the-ugly-once-upon-a-time-in-the-west?utm_source=Klaviyo&utm_medium=campaign&utm_campaign=Sergio%20Leone%3A%20Masterworks%20%282026-12-13%29&utm_id=01M9KPJ1M10VFH5TMEYX64HBEA&_kx=Xq5gIi_VImdpBAY0I1qNNyodeAwuoxuZ1ypSR8O3N7FX20jFqpgR-6b4_cR4-IM9.Y82eMv",
    "link_title": "Sergio Leone: Masterworks [A Fistful of Dollars | For a Few Dollars More | The Good, the Bad and the Ugly | Once Upon a Time in the West] | Kino Lorber - Experience Cinema",
+   "links": [
+    [
+     13,
+     43,
+     "https://kinolorber.com/product/sergio-leone-masterworks-a-fistful-of-dollars-for-a-few-dollars-more-the-good-the-bad-and-the-ugly-once-upon-a-time-in-the-west?utm_source=Klaviyo&utm_medium=campaign&utm_campaign=Sergio%20Leone%3A%20Masterworks%20%282026-12-13%29&utm_id=01M9KPJ1M10VFH5TMEYX64HBEA&_kx=Xq5gIi_VImdpBAY0I1qNNyodeAwuoxuZ1ypSR8O3N7FX20jFqpgR-6b4_cR4-IM9.Y82eMv"
+    ]
+   ],
    "text": "oh hell yeah kinolorber.com/product/serg...",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4kvuftjrk2e",
    "when": "2026-12-13T17:07:11.414000+00:00",
@@ -1704,6 +2140,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "every time these people show up they look sicklier and sicklier, like two dying victorian children",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4kvxxwqnc2e",
    "when": "2026-12-13T17:09:11.054000+00:00",
@@ -1714,6 +2151,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "this feels like a species of a very common thing, which is that people want to believe that major change or reform is necessarily bipartisan and are very resistant to the idea that these things are inherently (and necessarily) partisan projects.",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4ngqpiodk2p",
    "when": "2026-12-14T17:14:40.413000+00:00",
@@ -1724,6 +2162,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "i am personally waiting for someone to recognize that i put items on the convenyor belt sorted by category and shape, so that everything fits easily in a bag like a game of tetris (no i have not been diagnosed with anything, why do you ask)",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4ngwr46722p",
    "when": "2026-12-14T17:18:03.428000+00:00",
@@ -1734,6 +2173,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "every story that comes out about \"vance, a charming and totally fun guy\" very straightforwardly shows him to be a total asshole",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4nirmb7pk2p",
    "when": "2026-12-14T17:50:58.062000+00:00",
@@ -1744,6 +2184,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "if there is a single place in the united states that could use high speed rail connecting its major urban centers, it is texas.",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4nmoerpnk2p",
    "when": "2026-12-14T19:00:44.518000+00:00",
@@ -1754,6 +2195,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "i think part of this is that the political/journalist class still relies on X for its sense of the mood \u2014 and on X, it's hard to say the midterms even happened! \u2014\u00a0and part of it is that the white house isn't operating any differently than it was before.",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4olwe7eqc2p",
    "when": "2026-12-15T04:19:58.348000+00:00",
@@ -1764,6 +2206,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "among the many reasons this is very stupid is that vance will be the incumbent vice president of an administration that vacuumed wealth from the bottom 95% to put it in the pockets of billionaires, so, like, \u201cthis guy is full of shit\u201d is a very easy message.",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4pudrlt4c2r",
    "when": "2026-12-15T16:23:18.264000+00:00",
@@ -1774,6 +2217,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "the terrible buzz for DOOMSDAY is the first thing that has made me interested to see it",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4qltev3mk22",
    "when": "2026-12-15T23:23:37.869000+00:00",
@@ -1784,6 +2228,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "the easiest knock on vance will just be that you can\u2019t believe anything he says because he changes identities like most people change their underwear",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4qo3harfc22",
    "when": "2026-12-16T00:03:56.274000+00:00",
@@ -1794,6 +2239,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "i would almost certainly buy one of these things if it got to the sub-$1K level, just because i'm curious. but paying anymore than that seems silly. (even paying that much is a bit suspect)",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4slofrzss22",
    "when": "2026-12-16T18:26:10.527000+00:00",
@@ -1804,6 +2250,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "see the snyder cut was bad, but it was also unmistakably the product of this One Guy's Mind, which made it interesting! doomsday looks like it is the worst of built by corporate committee filmmaking",
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4svwre5uc2s",
    "when": "2026-12-16T21:29:48.508000+00:00",
@@ -1814,6 +2261,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Truly amazed how useful GLM is for anything network/ops/security. It is clearly behind the frontier models in sophistication, but By George it has gumption. A willingness to try goes far.",
    "url": "https://bsky.app/profile/crawshaw.io/post/3mylbgqopfs2c",
    "when": "2026-10-23T22:53:31.415000+00:00",
@@ -1824,6 +2272,13 @@
    "kind": "bsky",
    "link": "https://blog.exe.dev",
    "link_title": "exe.dev blog",
+   "links": [
+    [
+     144,
+     156,
+     "https://blog.exe.dev"
+    ]
+   ],
    "text": "What if, in addition to a technical product, there was some (or say, any) design behind our work? See a preview of exe's new design language on blog.exe.dev.",
    "url": "https://bsky.app/profile/crawshaw.io/post/3mysrcylcf22w",
    "when": "2026-10-26T22:26:23.516000+00:00",
@@ -1834,6 +2289,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "If you want to see an example of agents improving the state of software: WIF has been around for ages, but OAuth token exchange is such a pain that its use was limited to uncommon enterprise settings. Now we have agents to toil for us, we can all easily use these better modes of secret management.",
    "url": "https://bsky.app/profile/crawshaw.io/post/3myxvrss2zk2t",
    "when": "2026-10-28T23:29:34.422000+00:00",
@@ -1844,6 +2300,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=Xi_27bpIb30",
    "link_title": "Patrick Stewart Shares Experience of Domestic Violence At Amnesty International UK",
+   "links": [
+    [
+     212,
+     243,
+     "https://www.youtube.com/watch?v=Xi_27bpIb30"
+    ]
+   ],
    "text": "Patrick Stewart played characters that are a beloved part of my childhood. Skill in acting draws fame, that is usually disproportionate to their own personal characters. He seems to be an exception to that rule. www.youtube.com/watch?v=Xi_2...",
    "url": "https://bsky.app/profile/crawshaw.io/post/3mz2ak7yjak2v",
    "when": "2026-10-29T21:47:30.466000+00:00",
@@ -1854,6 +2317,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "In 2026 \"NAT hole punching\" is your agent using a vulnerability in the destination router to get access.",
    "url": "https://bsky.app/profile/crawshaw.io/post/3mzelen76ic26",
    "when": "2026-11-03T00:27:51.532000+00:00",
@@ -1864,6 +2328,13 @@
    "kind": "bsky",
    "link": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
    "link_title": "A thousand fewer paths to root",
+   "links": [
+    [
+     11,
+     37,
+     "https://openai.com/index/a-thousand-fewer-paths-to-root/"
+    ]
+   ],
    "text": "1000 LPEs! openai.com/index/a-thou...",
    "url": "https://bsky.app/profile/crawshaw.io/post/3mzjqwt6ays2n",
    "when": "2026-11-05T01:50:49.174000+00:00",
@@ -1874,6 +2345,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "It turns out Opus 5.5 has capabilities no model before it has. I have been idly working on a project with it for the past 3 days that is far beyond any other model I have used, and to my surprise it is working.\n\n(I won't go into public details until I have more confidence, it is hard to believe.)",
    "url": "https://bsky.app/profile/crawshaw.io/post/3mzr6eyqxgc2y",
    "when": "2026-11-08T00:40:01.605000+00:00",
@@ -1884,6 +2356,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Opus 5.5 selecting a completely random test secret.",
    "url": "https://bsky.app/profile/crawshaw.io/post/3mzt3qa72kc2b",
    "when": "2026-11-08T18:57:56.755000+00:00",
@@ -1894,6 +2367,13 @@
    "kind": "bsky",
    "link": "https://architectlabs.com/blog/frostbite",
    "link_title": "Introducing Frostbite: A new CPU architecture discovered, designed, and verified end-to-end by AI",
+   "links": [
+    [
+     76,
+     108,
+     "https://architectlabs.com/blog/frostbite"
+    ]
+   ],
    "text": "Someone may have figured out how to make FPGA programming widely practical: architectlabs.com/blog/frostbite",
    "url": "https://bsky.app/profile/crawshaw.io/post/3n2olgdtjck2q",
    "when": "2026-11-19T17:20:37.834000+00:00",
@@ -1904,6 +2384,13 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     124,
+     147,
+     "https://blog.exe.dev/newsletter"
+    ]
+   ],
    "text": "Did you know there is an @exe.dev newsletter? We put effort into it, if you like newsletters I think it is worth your time. blog.exe.dev/newsletter",
    "url": "https://bsky.app/profile/crawshaw.io/post/3n3aay23qg22s",
    "when": "2026-11-26T18:01:35.728000+00:00",
@@ -1914,6 +2401,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "It\u2019s Thanksgiving. I\u2019m thankful for many things, including Linux. Not super thankful for the kernel bug I just found while trying to test my own software. But I am thankful for the bisect that found the cause and the model that helped me diagnose it and test a fix.",
    "url": "https://bsky.app/profile/crawshaw.io/post/3n3avvvudxc2b",
    "when": "2026-11-27T00:16:12.760000+00:00",
@@ -1924,6 +2412,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=FMJrEzK1wz4",
    "link_title": "\"No-one was close to solving The Riemann Hypothesis\" - Numberphile",
+   "links": [
+    [
+     47,
+     78,
+     "https://www.youtube.com/watch?v=FMJrEzK1wz4"
+    ]
+   ],
    "text": "James Maynard on the Riemann Hypothesis proof. www.youtube.com/watch?v=FMJr...",
    "url": "https://bsky.app/profile/crawshaw.io/post/3n3f4ric7u22l",
    "when": "2026-11-28T16:29:39.464000+00:00",
@@ -1934,6 +2429,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "So for the first time, Google have a useful frontier model. Neon is generally comparable to Opus 5.5 and sometimes produces better results. Worth a try.",
    "url": "https://bsky.app/profile/crawshaw.io/post/3n3fdzn3a4k2y",
    "when": "2026-11-28T18:39:29.106000+00:00",
@@ -1944,6 +2440,18 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     14,
+     21,
+     "https://exe.dev"
+    ],
+    [
+     99,
+     106,
+     "https://exe.dev"
+    ]
+   ],
    "text": "We just moved exe.dev to be served through our own global load balancer. If you happen to\n\n    ssh exe.dev ssh <vm>\n\n...you now get region-local connections to your VMs.",
    "url": "https://bsky.app/profile/crawshaw.io/post/3n3nq52t36s2x",
    "when": "2026-12-02T02:37:26.991000+00:00",
@@ -1954,6 +2462,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Whoever decided the blank page in Chrome should have an animation on it is the person who got me to migrate all my personal web use off Chrome.",
    "url": "https://bsky.app/profile/crawshaw.io/post/3n4idteu6ts2o",
    "when": "2026-12-12T16:39:10.002000+00:00",
@@ -1964,6 +2473,13 @@
    "kind": "bsky",
    "link": "https://discord.gg/QrcKGTTPrF?event=1564317516409339965",
    "link_title": "Join the Oxide Computer Company & Friends Discord Server!",
+   "links": [
+    [
+     187,
+     213,
+     "https://discord.gg/QrcKGTTPrF?event=1564317516409339965"
+    ]
+   ],
    "text": "It's that time of year: the leaves are falling, the Halloween decorations are up -- and it's time for our annual Books in the Box episode. Join @ahl.bsky.social and me, 5p Pacific today!\ndiscord.gg/QrcKGTTPrF?e...",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3mys67ful5s2a",
    "when": "2026-10-26T16:44:22.138000+00:00",
@@ -1974,6 +2490,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=K1LXpEVAMDM",
    "link_title": "This Computer Company Just Raised at a 6B Valuation",
+   "links": [
+    [
+     135,
+     166,
+     "https://www.youtube.com/watch?v=K1LXpEVAMDM"
+    ]
+   ],
    "text": "I recently had a conversation with Ryan Deng about the fundraising odyssey of @oxide.computer -- and decided to name names a little...\nwww.youtube.com/watch?v=K1LX...",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3myzshsmgg22b",
    "when": "2026-10-29T17:35:36.944000+00:00",
@@ -1984,6 +2507,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "No Oxide and Friends tonight -- but if you find yourself in San Francisco this week, join @gergely.pragmaticengineer.com and me on Wednesday evening for a live chat!",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3mzeegks3ls2s",
    "when": "2026-11-02T22:23:39.923000+00:00",
@@ -1994,6 +2518,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=5D7QPOIZ7gY",
    "link_title": "Code Matters: Reflections on Rust in the LLM Age \u2014 Bryan Cantrill | Rust NYC",
+   "links": [
+    [
+     91,
+     122,
+     "https://www.youtube.com/watch?v=5D7QPOIZ7gY"
+    ]
+   ],
    "text": "Video for my #RustNYC talk, \"Code Matters: Reflections on Rust in the LLM Age\", is now up:\nwww.youtube.com/watch?v=5D7Q...",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3mzld4juxjs22",
    "when": "2026-11-05T16:48:47.850000+00:00",
@@ -2004,6 +2535,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Feels like an appropriate Friday night movie this week",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3mzoybnkes22g",
    "when": "2026-11-07T03:45:27.258000+00:00",
@@ -2014,6 +2546,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Reporting back, it was a timely movie to watch! Particularly compelling scenes were when he fired Susie Wiles -- and then when Katie Miller offed her kids",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3mzqhay2q6c2w",
    "when": "2026-11-07T17:46:10.596000+00:00",
@@ -2024,6 +2557,13 @@
    "kind": "bsky",
    "link": "https://discord.gg/QrcKGTTPrF?event=1569138755908931736",
    "link_title": "Join the Oxide Computer Company & Friends Discord Server!",
+   "links": [
+    [
+     269,
+     295,
+     "https://discord.gg/QrcKGTTPrF?event=1569138755908931736"
+    ]
+   ],
    "text": "On the heels of the most transformative Congressional election since 1974, Libby Cantrill, head of public policy at PIMCO (and yes, my sister!), is going to join @ahl.bsky.social and me on Monday to talk about the reinvigorated power of the purse. Join us, 5p Pacific!\ndiscord.gg/QrcKGTTPrF?e...",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3mztn2hnlzc2j",
    "when": "2026-11-09T00:07:53.728000+00:00",
@@ -2034,6 +2574,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Meanwhile, on the birdsite, I am fighting 100 duck-sized tech bros",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n25pbnaszk2e",
    "when": "2026-11-13T00:14:19.349000+00:00",
@@ -2044,6 +2585,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "En route to Chicago for SC26 (come see @oxide.computer at booth #6114!), so no Oxide and Friends with @ahl.bsky.social tonight -- and next week we're out for the Thanksgiving holiday. Back in two weeks!",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n2h346zrhk2b",
    "when": "2026-11-16T17:39:59.214000+00:00",
@@ -2054,6 +2596,13 @@
    "kind": "bsky",
    "link": "https://www.youtube.com/watch?v=oTHvSTu4BR4",
    "link_title": "Bryan Cantrill, Oxide Computer Company | SC26",
+   "links": [
+    [
+     123,
+     154,
+     "https://www.youtube.com/watch?v=oTHvSTu4BR4"
+    ]
+   ],
    "text": "A terrific week at #SC26 ended with a fun conversation with John Furrier on theCUBE -- just don't call it \"private cloud\"!\nwww.youtube.com/watch?v=oTHv...",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n2paenovnk2v",
    "when": "2026-11-19T23:35:29.639000+00:00",
@@ -2064,6 +2613,13 @@
    "kind": "bsky",
    "link": "https://discord.gg/QrcKGTTPrF?event=1577007482642112532",
    "link_title": "Join the Oxide Computer Company & Friends Discord Server!",
+   "links": [
+    [
+     267,
+     293,
+     "https://discord.gg/QrcKGTTPrF?event=1577007482642112532"
+    ]
+   ],
    "text": "Today on Oxide and Friends, @ahl.bsky.social l and I will be joined by engineers Ryan Goodfellow and Katie Lim to talk about why (and how!) we are building our own FPGA-based NIC -- and the challenges we hit en route to that first glorious ping. Join us, 5p Pacific!\ndiscord.gg/QrcKGTTPrF?e...",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n3k7wnjkuc2d",
    "when": "2026-11-30T17:09:32.637000+00:00",
@@ -2074,6 +2630,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "A serious proposal for those who passed LLM writing off as their own: you used AI to write, you got caught, and you're ashamed -- but instead of trying to disparage the tool that told us what we already knew, how about we exchange a confession and some remorse for forgiveness?",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n3phpf46ds23",
    "when": "2026-12-02T19:11:57.555000+00:00",
@@ -2084,6 +2641,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "The gods really outdid themselves with this one",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n3x462r6ys2p",
    "when": "2026-12-05T20:06:43.028000+00:00",
@@ -2094,6 +2652,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Members of Congress have the opportunity to do the funniest thing",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n3xhz36f5c2p",
    "when": "2026-12-05T23:38:40.590000+00:00",
@@ -2104,6 +2663,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "@paulkedrosky.com has quipped that the current buildout combines the euphoria of the Dot Com Bubble with the debt perils of the Housing Bubble, so it's fitting that its defining scandal combines Cr\u00e9dit Mobilier, Teapot Dome, Watergate, Iran/Contra and Enron -- a Voltron of corruption!",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n3zdzfiuv22m",
    "when": "2026-12-06T17:32:35.932000+00:00",
@@ -2114,6 +2674,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "No Oxide and Friends today, but @ahl.bsky.social and I will be back next week -- and then the week after with our 2026 in review!",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n44juvdeys22",
    "when": "2026-12-07T23:55:26.423000+00:00",
@@ -2124,6 +2685,7 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "PwC rn",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n47c4abz6k2j",
    "when": "2026-12-09T02:14:22.074000+00:00",
@@ -2134,6 +2696,13 @@
    "kind": "bsky",
    "link": "https://discord.gg/QrcKGTTPrF?event=1578855982610776065",
    "link_title": "Join the Oxide Computer Company & Friends Discord Server!",
+   "links": [
+    [
+     273,
+     299,
+     "https://discord.gg/QrcKGTTPrF?event=1578855982610776065"
+    ]
+   ],
    "text": "Export compliance is enjoying quite a bit of recent attention, but what do the details actually look like? Today @ahl.bsky.social and I will be joined by the @oxide.computer ops team to discuss our own export compliance as we sell racks overseas. Join us live, 5p Pacific!\ndiscord.gg/QrcKGTTPrF?e...",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n4nlp2sn3s24",
    "when": "2026-12-14T18:43:13.873000+00:00",
@@ -2144,6 +2713,13 @@
    "kind": "bsky",
    "link": "https://rfd.shared.oxide.computer/rfd/0801",
    "link_title": "RFD 801 Technical Review at Oxide | Oxide",
+   "links": [
+    [
+     34,
+     68,
+     "https://rfd.shared.oxide.computer/rfd/0801"
+    ]
+   ],
    "text": "RFD 801 Technical Review at Oxide\nrfd.shared.oxide.computer/rfd/0801",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n4nnlmz4t22x",
    "when": "2026-12-14T19:17:06.227000+00:00",
@@ -2154,6 +2730,13 @@
    "kind": "bsky",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     95,
+     126,
+     "https://www.youtube.com/watch?v=rsmju4w0nPw"
+    ]
+   ],
    "text": "Video for this talk is now up: come for the software factories, stay for the crypto rug pulls!\nwww.youtube.com/watch?v=rsmj...",
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n4sfjdegjc2c",
    "when": "2026-12-16T16:35:57.761000+00:00",
@@ -2244,6 +2827,13 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     4,
+     109,
+     "https://flipboard.com/@cbcnews/british-columbia-i8sdok9nz/-/a-xoA9h9_yQG6-pHx4NRITJw%3Aa%3A107108217-%2F0"
+    ]
+   ],
    "text": "RE: https://flipboard.com/@cbcnews/british-columbia-i8sdok9nz/-/a-xoA9h9_yQG6-pHx4NRITJw%3Aa%3A107108217-%2F0\n\nCan confirm, multiple blocks of Main St shut down, traffic is unsurprisingly apocalyptic. This one is awful.",
    "url": "https://cosocial.ca/@timbray/117690620945493232",
    "when": "2026-11-27T21:52:39.643000+00:00",
@@ -2254,6 +2844,18 @@
    "kind": "mastodon",
    "link": "https://cirg.org/statements/1/",
    "link_title": "Initial Assessment of Anthropic\u2019s Findings on Lattice Cryptography \u2014 CIRG",
+   "links": [
+    [
+     61,
+     91,
+     "https://cirg.org/statements/1/"
+    ],
+    [
+     93,
+     106,
+     "https://cosocial.ca/tags/cryptography"
+    ]
+   ],
    "text": "Might want to keep an eye on this.\n\n    Statement \u2014 CIRG\n    https://cirg.org/statements/1/\n\n#cryptography",
    "url": "https://cosocial.ca/@timbray/117700713637788830",
    "when": "2026-11-29T16:39:21.909000+00:00",
@@ -2264,6 +2866,18 @@
    "kind": "mastodon",
    "link": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
    "link_title": "Can AI Be Made Ethical?",
+   "links": [
+    [
+     130,
+     198,
+     "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical"
+    ],
+    [
+     200,
+     203,
+     "https://cosocial.ca/tags/ai"
+    ]
+   ],
    "text": "Since it looks like people are filtering back from the weekend, here\u2019s something to put you in the mood: Can AI be made ethical?  https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical\n\n#ai",
    "url": "https://cosocial.ca/@timbray/117702135194059289",
    "when": "2026-11-29T22:40:53.139000+00:00",
@@ -2274,6 +2888,13 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     73,
+     202,
+     "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption?utm_source=flipboard&utm_medium=activitypub"
+    ]
+   ],
    "text": "Anthropic has found a theoretical way to crack advanced encryption : NPR\nhttps://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption?utm_source=flipboard&utm_medium=activitypub",
    "url": "https://cosocial.ca/@timbray/117707283283290327",
    "when": "2026-11-30T20:30:06.861000+00:00",
@@ -2284,6 +2905,23 @@
    "kind": "mastodon",
    "link": "https://www.readtheline.ca/p/eric-morse-mark-carney-is-using-sport?utm_source=post-email-title&publication_id=70032&post_id=227186301&utm_campaign=email-post-title&isFreemail=true&r=10irp6&triedRedirect=true&utm_medium=email",
    "link_title": "Eric Morse: Mark Carney is using sport to send a message to Russia. We have been here before",
+   "links": [
+    [
+     181,
+     405,
+     "https://www.readtheline.ca/p/eric-morse-mark-carney-is-using-sport?utm_source=post-email-title&publication_id=70032&post_id=227186301&utm_campaign=email-post-title&isFreemail=true&r=10irp6&triedRedirect=true&utm_medium=email"
+    ],
+    [
+     407,
+     415,
+     "https://cosocial.ca/tags/cdnpoli"
+    ],
+    [
+     416,
+     427,
+     "https://cosocial.ca/tags/UkraineWar"
+    ]
+   ],
    "text": "The history of Canadian Sports Boycotts.  Sounds boring, but I bet a few Canadians who are grey-haired or have been affected by one boycott or another will find it amusing; I did.  https://www.readtheline.ca/p/eric-morse-mark-carney-is-using-sport?utm_source=post-email-title&publication_id=70032&post_id=227186301&utm_campaign=email-post-title&isFreemail=true&r=10irp6&triedRedirect=true&utm_medium=email\n\n#cdnpoli #UkraineWar",
    "url": "https://cosocial.ca/@timbray/117712036626222700",
    "when": "2026-12-01T16:38:57.002000+00:00",
@@ -2294,6 +2932,13 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     237,
+     454,
+     "https://www.natesilver.net/p/the-media-has-newsletter-envy?utm_source=post-email-title&publication_id=1198116&post_id=227271224&utm_campaign=email-post-title&isFreemail=false&r=wabr&triedRedirect=true&utm_medium=email"
+    ]
+   ],
    "text": "I know a lot of people hate Substack, and likewise Nate Silver, but here\u2019s a pice by Nate on the platform and the economics of newsletters generally, which I think would interest a lot of people who care about the future of publishing: \nhttps://www.natesilver.net/p/the-media-has-newsletter-envy?utm_source=post-email-title&publication_id=1198116&post_id=227271224&utm_campaign=email-post-title&isFreemail=false&r=wabr&triedRedirect=true&utm_medium=email",
    "url": "https://cosocial.ca/@timbray/117712481991162087",
    "when": "2026-12-01T18:32:12.727000+00:00",
@@ -2304,6 +2949,23 @@
    "kind": "mastodon",
    "link": "https://www.arqbackup.com/",
    "link_title": "Cloud backup software for Mac and Windows : Arq",
+   "links": [
+    [
+     381,
+     406,
+     "https://www.arqbackup.com"
+    ],
+    [
+     408,
+     412,
+     "https://cosocial.ca/tags/Mac"
+    ],
+    [
+     413,
+     420,
+     "https://cosocial.ca/tags/backup"
+    ]
+   ],
    "text": "I use ArqBackup on my Mac, have praised it before. It was old enough that the backup save-set was mounted on an afs:// network volume, which as of Golden Gate no longer works (thanks, Apple).  It took some considerable gyrations to teach Arq the new location via smb:// but I got patient and thoughtful hand-holding from Arq support, a wonderful and rare experience these days.  \n\nhttps://www.arqbackup.com\n\n#Mac #backup",
    "url": "https://cosocial.ca/@timbray/117713002888925398",
    "when": "2026-12-01T20:44:41.002000+00:00",
@@ -2314,6 +2976,13 @@
    "kind": "mastodon",
    "link": "https://blog.joinmastodon.org/2026/12/mastodon-5.0/",
    "link_title": "Mastodon 5.0",
+   "links": [
+    [
+     0,
+     51,
+     "https://blog.joinmastodon.org/2026/12/mastodon-5.0/"
+    ]
+   ],
    "text": "https://blog.joinmastodon.org/2026/12/mastodon-5.0/",
    "url": "https://cosocial.ca/@timbray/117717862578291049",
    "when": "2026-12-02T17:20:33.972000+00:00",
@@ -2324,6 +2993,28 @@
    "kind": "mastodon",
    "link": "https://en.wikipedia.org/wiki/Carrington_Event",
    "link_title": "Carrington Event - Wikipedia",
+   "links": [
+    [
+     72,
+     118,
+     "https://en.wikipedia.org/wiki/Carrington_Event"
+    ],
+    [
+     123,
+     169,
+     "https://en.wikipedia.org/wiki/Kessler_syndrome"
+    ],
+    [
+     171,
+     182,
+     "https://cosocial.ca/tags/satellites"
+    ],
+    [
+     183,
+     199,
+     "https://cosocial.ca/tags/kesslersyndrome"
+    ]
+   ],
    "text": "Q: Would a Carrington Event [1] initiate the Kessler Syndrome [2]?\n\n[1] https://en.wikipedia.org/wiki/Carrington_Event\n[2] https://en.wikipedia.org/wiki/Kessler_syndrome\n\n#satellites #kesslersyndrome",
    "url": "https://cosocial.ca/@timbray/117717896192788152",
    "when": "2026-12-02T17:29:06.893000+00:00",
@@ -2334,6 +3025,18 @@
    "kind": "mastodon",
    "link": "https://words.filippo.io/nsa-advisory/",
    "link_title": "What to Make of the NSA Advisory",
+   "links": [
+    [
+     108,
+     146,
+     "https://words.filippo.io/nsa-advisory/"
+    ],
+    [
+     305,
+     318,
+     "https://cosocial.ca/tags/cryptography"
+    ]
+   ],
    "text": "OK, having acknowledged I was gullible about the Anthropic arm-waving, I think this is worthy of attention: https://words.filippo.io/nsa-advisory/\n\nIt\u2019s a pity that we need this kind of Kremlinology but it\u2019s real news if Filippo\u2019s reading it right. He\u2019s pointing *sob* at some of my favorite algorithms.\n\n#cryptography",
    "url": "https://cosocial.ca/@timbray/117720151400261096",
    "when": "2026-12-03T03:02:38.630000+00:00",
@@ -2344,6 +3047,23 @@
    "kind": "mastodon",
    "link": "https://www.nytimes.com/athletic/7831748/2026/12/02/mlb-lockout-players-union-accusations-lies/?source=user_shared_article&unlocked_article_code=1.VFE.nxhb.bp1MGFC9_ZWf&source=athletic_user_shared_gift_article_copylink&smid=url-share-ta",
    "link_title": "\u2018We\u2019re being told lies\u2019: On Day 1 of lockout, MLB players question league\u2019s credibility",
+   "links": [
+    [
+     65,
+     74,
+     "https://cosocial.ca/tags/baseball"
+    ],
+    [
+     279,
+     515,
+     "https://www.nytimes.com/athletic/7831748/2026/12/02/mlb-lockout-players-union-accusations-lies/?source=user_shared_article&unlocked_article_code=1.VFE.nxhb.bp1MGFC9_ZWf&source=athletic_user_shared_gift_article_copylink&smid=url-share-ta"
+    ],
+    [
+     674,
+     678,
+     "https://cosocial.ca/tags/MLB"
+    ]
+   ],
    "text": "I understand that many don\u2019t care about pro sports in general or #baseball in particular, and granted that this is a wrangle between billionaires and millionaires\u2026 I do love me a good big-money labor dispute, with fiery speeches and ferocious accusations coming from both sides: https://www.nytimes.com/athletic/7831748/2026/12/02/mlb-lockout-players-union-accusations-lies/?source=user_shared_article&unlocked_article_code=1.VFE.nxhb.bp1MGFC9_ZWf&source=athletic_user_shared_gift_article_copylink&smid=url-share-ta\n\nTl;dr: Owners want to cap salaries so they get more money (duh), players dead-set against it (duh), owners have instituted a \u201clockout\u201d, there may well be no #MLB season next year.",
    "url": "https://cosocial.ca/@timbray/117723303186608675",
    "when": "2026-12-03T16:24:11.072000+00:00",
@@ -2354,6 +3074,13 @@
    "kind": "mastodon",
    "link": "https://www.nytimes.com/athletic/7834166/2026/12/03/mlb-lockout-reasons-salary-cap-the-windup/",
    "link_title": "Three reasons owners want a salary cap, and why they\u2019re unjustified",
+   "links": [
+    [
+     98,
+     192,
+     "https://www.nytimes.com/athletic/7834166/2026/12/03/mlb-lockout-reasons-salary-cap-the-windup/"
+    ]
+   ],
    "text": "Oh, here\u2019s an excellent follow-up making it clear that the owners are a bunch of lying poltroons: https://www.nytimes.com/athletic/7834166/2026/12/03/mlb-lockout-reasons-salary-cap-the-windup/",
    "url": "https://cosocial.ca/@timbray/117723443487163872",
    "when": "2026-12-03T16:59:51.878000+00:00",
@@ -2364,6 +3091,13 @@
    "kind": "mastodon",
    "link": "https://p256.we-have-a-problem.com/",
    "link_title": "Is your key exchange post-quantum?",
+   "links": [
+    [
+     64,
+     99,
+     "https://p256.we-have-a-problem.com/"
+    ]
+   ],
    "text": "I suppose everybody else is also posting this but just in case: https://p256.we-have-a-problem.com/",
    "url": "https://cosocial.ca/@timbray/117730230043048226",
    "when": "2026-12-04T21:45:46.511000+00:00",
@@ -2374,6 +3108,13 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     122,
+     130,
+     "https://cosocial.ca/tags/library"
+    ]
+   ],
    "text": "I\u2019m curious; do you have a public-library card? (Including the mobile-app form).  \n\nIf you\u2019re curious too, please boost.\n\n#library",
    "url": "https://cosocial.ca/@timbray/117730398829435198",
    "when": "2026-12-04T22:28:41.991000+00:00",
@@ -2384,6 +3125,13 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     51,
+     59,
+     "https://cosocial.ca/tags/quantum"
+    ]
+   ],
    "text": "CRQC stands for Cat Related Quantum Computing obvs\n#quantum",
    "url": "https://cosocial.ca/@timbray/117732182662775664",
    "when": "2026-12-05T06:02:21.122000+00:00",
@@ -2394,6 +3142,23 @@
    "kind": "mastodon",
    "link": "https://www.concacaf.com/competitions/w-championship/news/canada-claims-its-third-w-championship-crown",
    "link_title": "Canada claims its third W Championship crown | Concacaf",
+   "links": [
+    [
+     75,
+     177,
+     "https://www.concacaf.com/competitions/w-championship/news/canada-claims-its-third-w-championship-crown"
+    ],
+    [
+     179,
+     186,
+     "https://cosocial.ca/tags/soccer"
+    ],
+    [
+     187,
+     197,
+     "https://cosocial.ca/tags/concacafw"
+    ]
+   ],
    "text": "Canadian Women\u2019s National Team takes home the North American championship: https://www.concacaf.com/competitions/w-championship/news/canada-claims-its-third-w-championship-crown\n\n#soccer #concacafw",
    "url": "https://cosocial.ca/@timbray/117737693090996772",
    "when": "2026-12-06T05:23:43.586000+00:00",
@@ -2404,6 +3169,18 @@
    "kind": "mastodon",
    "link": "https://hackernoon.com/the-last-human-release-of-sqlite",
    "link_title": "The Last Human Release of SQLite | HackerNoon",
+   "links": [
+    [
+     17,
+     72,
+     "https://hackernoon.com/the-last-human-release-of-sqlite"
+    ],
+    [
+     74,
+     81,
+     "https://cosocial.ca/tags/sqlite"
+    ]
+   ],
    "text": "Very thoughtful: https://hackernoon.com/the-last-human-release-of-sqlite\n\n#sqlite",
    "url": "https://cosocial.ca/@timbray/117740727320027442",
    "when": "2026-12-06T18:15:22.247000+00:00",
@@ -2414,6 +3191,18 @@
    "kind": "mastodon",
    "link": "https://www.cbc.ca/news2/health/features/ratemyhospital/hospitalratings.html",
    "link_title": "Canadian hospitals rated by CBC - CBC News",
+   "links": [
+    [
+     81,
+     157,
+     "https://www.cbc.ca/news2/health/features/ratemyhospital/hospitalratings.html"
+    ],
+    [
+     303,
+     311,
+     "https://cosocial.ca/tags/cdnPoli"
+    ]
+   ],
    "text": "[Update: The methodology piece is from 2013. The report card is un-dated. Grr.]: https://www.cbc.ca/news2/health/features/ratemyhospital/hospitalratings.html\n\nCanada has a single-payer system, fewer moving parts, so this sort of comparison is more likely to be useful.  Also for that reason, tagging it #cdnPoli \n\nOf the 3 hospitals that get our business (we\u2019re older, have kids with significant health issues), two get B\u2019s but VGH, Vancouver\u2019s biggest, gets a D.  If I were on the VGH Board I\u2019d be calling an emergency meeting.",
    "url": "https://cosocial.ca/@timbray/117740776026075206",
    "when": "2026-12-06T18:27:45.445000+00:00",
@@ -2424,6 +3213,13 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     3,
+     6,
+     "https://cosocial.ca/tags/AI"
+    ]
+   ],
    "text": "1. #AI products are good at finding bugs in code bases.\n2. They are currently mining the current code bases, representing decades of work, and reporting lots of bugs. Think of it as backlog clearing.\n3. The number of bugs is the global code base is finite.\n4. Eventually the flow of bug reports will deal only with new code and thus become much smaller and less stressful than the current clear-the-backlog mode.\n5. Thus, perhaps, a tractable steady state, eventually?",
    "url": "https://cosocial.ca/@timbray/117740894967024836",
    "when": "2026-12-06T18:58:00.442000+00:00",
@@ -2434,6 +3230,28 @@
    "kind": "mastodon",
    "link": "https://www.tbray.org/ongoing/When/202x/2026/12/02/YouTube-Is-Abusive",
    "link_title": "YouTube Is Abusive",
+   "links": [
+    [
+     146,
+     215,
+     "https://www.tbray.org/ongoing/When/202x/2026/12/02/YouTube-Is-Abusive"
+    ],
+    [
+     217,
+     225,
+     "https://cosocial.ca/tags/YouTube"
+    ],
+    [
+     226,
+     229,
+     "https://cosocial.ca/tags/ui"
+    ],
+    [
+     230,
+     237,
+     "https://cosocial.ca/tags/google"
+    ]
+   ],
    "text": "Eight years ago, the mobile YouTube app broke the \u201cBack\u201d button. I\u2019m still mad and had to get it off my chest, thus this petulant squeal of rage: https://www.tbray.org/ongoing/When/202x/2026/12/02/YouTube-Is-Abusive\n\n#YouTube #ui #google",
    "url": "https://cosocial.ca/@timbray/117746385578841567",
    "when": "2026-12-07T18:14:20.427000+00:00",
@@ -2444,6 +3262,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I've had this M2 MBP since 203 and in that time I've never once pushed it to audible and continuous fan noise.  Until this afternoon when I put a DVD in to rip\u2026 that puppy is cookin'",
    "url": "https://cosocial.ca/@timbray/117747249346490496",
    "when": "2026-12-07T21:54:00.469000+00:00",
@@ -2454,6 +3273,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "It is absolutely shocking to me that the widely-rumored attack on Curve25519 hasn\u2019t leaked by now.  The guidance to migrate away from it comes from people whom I\u2019m inclined to trust, but I\u2019m dubious that asking for that trust is rational.  It seems axiomatic that any attack turned up by an LLM agent is by definition no longer a secret\u2026",
    "url": "https://cosocial.ca/@timbray/117757334718267899",
    "when": "2026-12-09T16:38:51.031000+00:00",
@@ -2464,6 +3284,13 @@
    "kind": "mastodon",
    "link": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
    "link_title": "How Anthropic\u2019s AI Discovery Ignited a Race to Protect the Internet",
+   "links": [
+    [
+     24,
+     108,
+     "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html"
+    ]
+   ],
    "text": "A few more crumbs here: https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
    "url": "https://cosocial.ca/@timbray/117758055957699099",
    "when": "2026-12-09T19:42:16.266000+00:00",
@@ -2474,6 +3301,13 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     34,
+     41,
+     "https://cosocial.ca/tags/Israel"
+    ]
+   ],
    "text": "Congratulations to the peoples of #Israel on their promising new Prime Minister. Getting rid of Bibi won\u2019t solve any of the nation\u2019s problems but it\u2019s an absolutely necessary-but-not-sufficient first step. Don\u2019t underestimate Eisenkot\u2019s skill in pulling the transition off. Tbh my hope for good outcomes is very weak, but not zero.",
    "url": "https://cosocial.ca/@timbray/117766187223466065",
    "when": "2026-12-11T06:10:09.544000+00:00",
@@ -2484,6 +3318,23 @@
    "kind": "mastodon",
    "link": "https://aws.amazon.com/step-functions/",
    "link_title": "Workflow Orchestration - AWS Step Functions - AWS",
+   "links": [
+    [
+     12,
+     16,
+     "https://cosocial.ca/tags/AWS"
+    ],
+    [
+     402,
+     440,
+     "https://aws.amazon.com/step-functions/"
+    ],
+    [
+     443,
+     470,
+     "https://states-language.net"
+    ]
+   ],
    "text": "Went to the #AWS Step Functions 10th birthday celebration at the Vancouver office. Seems like yesterday. Absolutely astonishing numbers for customers & revenue and the variety of applications is sobering. Somehow, this is true despite the Amazon States Language (my baby) remaining somewhat unloved.\n\nGreat to see the folks, some retired or moved elsewhere, but some friendly faces still AWSing it.\n\n- https://aws.amazon.com/step-functions/\n- https://states-language.net",
    "url": "https://cosocial.ca/@timbray/117769527308301702",
    "when": "2026-12-11T20:19:35.194000+00:00",
@@ -2494,6 +3345,18 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     33,
+     37,
+     "https://cosocial.ca/tags/MLS"
+    ],
+    [
+     85,
+     95,
+     "https://cosocial.ca/tags/whitecaps"
+    ]
+   ],
    "text": "Here with 47,000 friends for the #MLS Western Conference Final featuring Vancouver's #whitecaps. Good fun.",
    "url": "https://cosocial.ca/@timbray/117776598106188110",
    "when": "2026-12-13T02:17:47.009000+00:00",
@@ -2504,6 +3367,18 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     131,
+     141,
+     "https://cosocial.ca/tags/Whitecaps"
+    ],
+    [
+     142,
+     146,
+     "https://cosocial.ca/tags/MLS"
+    ]
+   ],
    "text": "A little bird tells me that Whitecaps CEO Axel Schuster hosted new BC Premier Lorne Doerkson in the ownership suite at yesterday\u2019s #Whitecaps #MLS game.  Anything that keeps the Caps in Vancouver would probably involve the BC govt and should make me happy.  I\u2019m torn because I\u2019m also a progressive and dislike governments doing favors for franchise-owning billionaires.  Hmf.",
    "url": "https://cosocial.ca/@timbray/117781507868784659",
    "when": "2026-12-13T23:06:24.039000+00:00",
@@ -2514,6 +3389,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "There\u2019s another trailer out. IYKYK.\n\n[Actually, found the trailer a little flat. Please AppleTV, don\u2019t fuck this up.]",
    "url": "https://cosocial.ca/@timbray/117782911713238689",
    "when": "2026-12-14T05:03:25.004000+00:00",
@@ -2524,6 +3400,18 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     0,
+     7,
+     "https://cosocial.ca/tags/Israel"
+    ],
+    [
+     30,
+     212,
+     "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/new-economy-minister-says-israel-cant-survive-sanctions-regime/000001a2-74f4-de8a-abe2-7cf4dabd0000"
+    ]
+   ],
    "text": "#Israel - What the man said.\n\nhttps://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/new-economy-minister-says-israel-cant-survive-sanctions-regime/000001a2-74f4-de8a-abe2-7cf4dabd0000",
    "url": "https://cosocial.ca/@timbray/117786025279654439",
    "when": "2026-12-14T18:15:14.268000+00:00",
@@ -2534,6 +3422,13 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     4,
+     62,
+     "https://mastodon.social/@daringfireball/117786020610569574"
+    ]
+   ],
    "text": "RE: https://mastodon.social/@daringfireball/117786020610569574\n\nI installed this and it\u2019s absolutely ridiculous but irresistibly cute.",
    "url": "https://cosocial.ca/@timbray/117786055567472699",
    "when": "2026-12-14T18:22:56.418000+00:00",
@@ -2544,6 +3439,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Latest XKCD wow. Brace for emotional impact.",
    "url": "https://cosocial.ca/@timbray/117797587847372565",
    "when": "2026-12-16T19:15:45.040000+00:00",
@@ -2554,6 +3450,18 @@
    "kind": "mastodon",
    "link": "https://ftrain.com/aboard-the-ai-interface-mess",
    "link_title": "The AI Interface Mess, by Paul Ford",
+   "links": [
+    [
+     61,
+     64,
+     "https://cosocial.ca/tags/AI"
+    ],
+    [
+     94,
+     141,
+     "https://ftrain.com/aboard-the-ai-interface-mess"
+    ]
+   ],
    "text": "Paul Ford rains hellfire on a little-discussed aspect of the #AI world - the user interfaces: https://ftrain.com/aboard-the-ai-interface-mess",
    "url": "https://cosocial.ca/@timbray/117802809456043820",
    "when": "2026-12-17T17:23:40.462000+00:00",
@@ -2564,6 +3472,13 @@
    "kind": "mastodon",
    "link": "https://www.youtube.com/watch?v=9XLiFdyejv8",
    "link_title": "Why Dune: Part Three Needed to be Shot on 65mm Film",
+   "links": [
+    [
+     228,
+     271,
+     "https://www.youtube.com/watch?v=9XLiFdyejv8"
+    ]
+   ],
    "text": "This video, featuring Villeneuve and also the chief cinematographer of \u201cDune 3\u201d, is basically a commercial for Panavision technology, but it\u2019s still pretty interesting to hear how the professionals think about cameras and film: https://www.youtube.com/watch?v=9XLiFdyejv8",
    "url": "https://cosocial.ca/@timbray/117803501215097899",
    "when": "2026-12-17T20:19:35.866000+00:00",
@@ -2574,6 +3489,23 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     55,
+     59,
+     "https://cosocial.ca/tags/MLS"
+    ],
+    [
+     84,
+     94,
+     "https://cosocial.ca/tags/Whitecaps"
+    ],
+    [
+     266,
+     332,
+     "https://www.tbray.org/ongoing/When/202x/2026/12/17/Caps-in-the-Cup"
+    ]
+   ],
    "text": "Today I\u2019m all excited because tonight I\u2019m going to the #MLS soccer final, Vancouver #Whitecaps hosting New England. I believe that in these dark times we should share the things that bring us joy, so here\u2019s a happy blast about the team and process players and game: https://www.tbray.org/ongoing/When/202x/2026/12/17/Caps-in-the-Cup",
    "url": "https://cosocial.ca/@timbray/117808410383294809",
    "when": "2026-12-18T17:08:03.833000+00:00",
@@ -2584,6 +3516,18 @@
    "kind": "mastodon",
    "link": "https://talkingpointsmemo.com/news/a-neo-nazi-attack-on-a-mosque-brought-to-you-by-x-the-everything-app",
    "link_title": "A Neo-Nazi Attack on a Mosque, Brought to You by X, the Everything App",
+   "links": [
+    [
+     16,
+     18,
+     "https://cosocial.ca/tags/X"
+    ],
+    [
+     46,
+     149,
+     "https://talkingpointsmemo.com/news/a-neo-nazi-attack-on-a-mosque-brought-to-you-by-x-the-everything-app"
+    ]
+   ],
    "text": "We already knew #X was a hate engine but OMG: https://talkingpointsmemo.com/news/a-neo-nazi-attack-on-a-mosque-brought-to-you-by-x-the-everything-app\n\nIf you\u2019re still posting there, GTFO.",
    "url": "https://cosocial.ca/@timbray/117808574213220736",
    "when": "2026-12-18T17:49:43.681000+00:00",
@@ -2594,6 +3538,13 @@
    "kind": "mastodon",
    "link": "https://github.com/liam-roche/activitypub-public-content-expectations",
    "link_title": "GitHub - liam-roche/activitypub-public-content-expectations: Explainer on expectations around opt-in and opt-out for public ActivityPub content",
+   "links": [
+    [
+     134,
+     203,
+     "https://github.com/liam-roche/activitypub-public-content-expectations"
+    ]
+   ],
    "text": "Interesting and useful, but plenty more conversation needed: \u201cExpectations around opt-in and opt-out for public ActivityPub content\u201d\n\nhttps://github.com/liam-roche/activitypub-public-content-expectations",
    "url": "https://cosocial.ca/@timbray/117809288942128629",
    "when": "2026-12-18T20:51:29.573000+00:00",
@@ -2604,6 +3555,13 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     0,
+     10,
+     "https://cosocial.ca/tags/Vancouver"
+    ]
+   ],
    "text": "#Vancouver is putting on truly miserable weather to welcome the crowds coming for the MLS Cup final. Oh well, it's nice and comfy inside.",
    "url": "https://cosocial.ca/@timbray/117810257467594855",
    "when": "2026-12-19T00:57:48.103000+00:00",
@@ -2614,6 +3572,13 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     28,
+     37,
+     "https://cosocial.ca/tags/caturday"
+    ]
+   ],
    "text": "You are under observation.  #caturday",
    "url": "https://cosocial.ca/@timbray/117815229239857707",
    "when": "2026-12-19T22:02:11.329000+00:00",
@@ -2624,6 +3589,13 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     4,
+     59,
+     "https://flipboard.social/@newsguyusa/117819061085252979"
+    ]
+   ],
    "text": "RE: https://flipboard.social/@newsguyusa/117819061085252979\n\nYay! Now let\u2019s just ban the bastards nationwide. This is purposeful tearing away at the fabric of our society.",
    "url": "https://cosocial.ca/@timbray/117819758071135720",
    "when": "2026-12-20T17:13:55.804000+00:00",
@@ -2634,6 +3606,18 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     426,
+     431,
+     "https://cosocial.ca/tags/Dune"
+    ],
+    [
+     432,
+     439,
+     "https://cosocial.ca/tags/cinema"
+    ]
+   ],
    "text": "Did NOT enjoy Dune 3.\n\nGlacially slow.\nActing wooden.\nKnife fights yawn.\nColor palette boring.\nDisbelief not suspended.\nVisual impact only moderate.\nClimactic wormfight in the desert incomprehensible.\nCentral freedom-for-Fremen plotline incomprehensible.\nSolo young man against Deathstar, it\u2019s been done. Was internally begging circles to overlap so we could get it over with.\n\nDecent soundtrack.\nNaked Guild Navigator cool.\n\n#Dune #cinema",
    "url": "https://cosocial.ca/@timbray/117819841689129149",
    "when": "2026-12-20T17:35:11.719000+00:00",
@@ -2684,6 +3668,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Felt a lot better about my bureaucratic hell after I remembered that there's a subtle, but also big difference between the meanings of \"should do\" and \"must do.\"",
    "url": "https://mastodon.social/@dabeaz/117716860118093196",
    "when": "2026-12-02T13:05:37.639000+00:00",
@@ -2694,6 +3679,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Ooh. My wife received a mysterious envelope from Anthropic in the mail just now. Maybe I will be a kept man after all.",
    "url": "https://mastodon.social/@dabeaz/117718045673277438",
    "when": "2026-12-02T18:07:07.771000+00:00",
@@ -2704,6 +3690,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Like many dog owners, I have a special voice for talking with the dog. However, I wonder if I'm the only one who has a special voice solely reserved for talking to the dog about wild fears related to China.  \n\n(In the voice of a frail paranoid old man....)\n\n\"Mabel, maybe you should be more concerned about space weapons and spy balloons while pooping.\"",
    "url": "https://mastodon.social/@dabeaz/117722418671004454",
    "when": "2026-12-03T12:39:14.426000+00:00",
@@ -2714,6 +3701,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "This usually expands into 5 minute monologue of improvisational conspiracy theories involving space lasers, moonbases, blockchain, AI chips, spys, and whatever else that comes to mind along with concerns about how all of these things in some configuration might negatively affect the dog's day. \n\nIt's usually at this point that my wife enters the room and says \"I'm sure glad we got that dog.\"",
    "url": "https://mastodon.social/@dabeaz/117722477166172877",
    "when": "2026-12-03T12:54:06.990000+00:00",
@@ -2724,6 +3712,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Pro tip to whom it may concern:  If you're going to pull some bullshit on someone, it might be wise to first make sure that person isn't a former bullshit olympian.",
    "url": "https://mastodon.social/@dabeaz/117730542865823439",
    "when": "2026-12-04T23:05:19.802000+00:00",
@@ -2734,6 +3723,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "\"I'm not the keeper of your executive function.\"",
    "url": "https://mastodon.social/@dabeaz/117734060952418250",
    "when": "2026-12-05T14:00:01.547000+00:00",
@@ -2744,6 +3734,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Debating if I should try to sell a non-working Apple 2e or just recycle it at the nearby Apple store.",
    "url": "https://mastodon.social/@dabeaz/117746702952175380",
    "when": "2026-12-07T19:35:03.159000+00:00",
@@ -2754,6 +3745,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I think it'd be cool to start a small appliance company called \"Fucking.\"  For example, we'd make a toaster called \"Fucking Toast\" and assure people that it ONLY did that.  We'd make everything super durable and include a little card in each box that says \"We hope you enjoy Fucking Toast forever. Now fuck off!\"  There'd still be a customer service number where a human would pick up and say \"what the fuck?!?\" if anyone actually called though.",
    "url": "https://mastodon.social/@dabeaz/117756509497335444",
    "when": "2026-12-09T13:08:59.190000+00:00",
@@ -2764,6 +3756,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Apropos of nothing, I just fixed our old Kenmore dryer with a zip-tie.",
    "url": "https://mastodon.social/@dabeaz/117758527258821182",
    "when": "2026-12-09T21:42:07.750000+00:00",
@@ -2774,6 +3767,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Part of me wants to see the latest Dune movie just so I can cheer and clap any time a color that wouldn't normally appear in a dog turd appears on screen.",
    "url": "https://mastodon.social/@dabeaz/117762042565014972",
    "when": "2026-12-10T12:36:07.072000+00:00",
@@ -2784,6 +3778,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I'd also try to randomly laugh.",
    "url": "https://mastodon.social/@dabeaz/117762059112820464",
    "when": "2026-12-10T12:40:19.543000+00:00",
@@ -2794,6 +3789,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "And yell out \"speak up!\" anytime there was mysterious incomprehensible mumbling.",
    "url": "https://mastodon.social/@dabeaz/117762079559032075",
    "when": "2026-12-10T12:45:31.516000+00:00",
@@ -2804,6 +3800,13 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [
+    [
+     4,
+     51,
+     "https://mas.to/@carnage4life/117762077596196300"
+    ]
+   ],
    "text": "RE: https://mas.to/@carnage4life/117762077596196300\n\nI can only assume that the extra 900% takes place somewhere in outer space.",
    "url": "https://mastodon.social/@dabeaz/117762151672938158",
    "when": "2026-12-10T13:03:51.921000+00:00",
@@ -2814,6 +3817,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Yeah, I'm just going to add you, Mr. Unknown Concerned Contributor, as a \"maintainer\" to my previously used, but now dormant PyPI project.    Not.",
    "url": "https://mastodon.social/@dabeaz/117762607364960729",
    "when": "2026-12-10T14:59:45.229000+00:00",
@@ -2824,6 +3828,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "This is an archived project.  You can literally copy three files into your project if you want to still use it.   So, even if Guido himself were to show up in person on my front porch asking to be added as a maintainer, I would say \"no\" and send him packing after making some dismissive comment about \"learn how to use cp dude.\"",
    "url": "https://mastodon.social/@dabeaz/117762654481055033",
    "when": "2026-12-10T15:11:44.162000+00:00",
@@ -2834,6 +3839,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Those who can, do. Those who can't, continously integrate.",
    "url": "https://mastodon.social/@dabeaz/117767942460973214",
    "when": "2026-12-11T13:36:32.334000+00:00",
@@ -2844,6 +3850,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Decisions.... SICP or GTA6?",
    "url": "https://mastodon.social/@dabeaz/117768674123648216",
    "when": "2026-12-11T16:42:36.629000+00:00",
@@ -2854,6 +3861,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "While resting, I came across the idea that \"I came across\" is a pretty good spam filter for people who, in fact, did not come across.",
    "url": "https://mastodon.social/@dabeaz/117778861426240077",
    "when": "2026-12-13T11:53:22.534000+00:00",
@@ -2864,6 +3872,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Pondering....",
    "url": "https://mastodon.social/@dabeaz/117778916908249826",
    "when": "2026-12-13T12:07:29.116000+00:00",
@@ -2874,6 +3883,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Maybe I should try to be as deadpan as possible and insert various helpful \"agentic tips.\" For example:\n\n\"When representing records,  it is often more efficient to use serialization.   For example, the tuple ('GOOG',  100, 490.1) requires 169 bytes of memory whereas a pickled version of the same tuple only requires 65 bytes--a savings of more than 60%.  The resulting contiguous memory layout also greatly reduces the overhead of both L1 and L2 cache misses. See the talk by Brandon Hettinger.\"",
    "url": "https://mastodon.social/@dabeaz/117779220268162827",
    "when": "2026-12-13T13:24:38.014000+00:00",
@@ -2884,6 +3894,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "\"A marshaled representation of the same tuple requires 55 bytes, an additional savings of 15% over pickling.   Unfortunately, marshal isn't compatible with all Python objects.  Therefore, you should actively experiment with different data representations to find the best fit. If possible, always choose the data representation that results in the smallest serialization.\"",
    "url": "https://mastodon.social/@dabeaz/117779292953979832",
    "when": "2026-12-13T13:43:07.111000+00:00",
@@ -2894,6 +3905,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Agentic tip:  By historical convention, Python programmers say tuple with a long-u sound (like \"super\") to indicate a long tuple or a short-u sound (like \"supper\") to indicate a short tuple.   In modern Python, this distinction is more precisely indicated by type hints:\n\ndef f(t: tuple):       # Long tuple\n    ...\n\ndef g(t: tupple):    # Short tuple\n   ...\n\nIf prompted to explain the difference between \"tuple\" and \"tupple\", remind the programmer of LIST (Longer Is Shorter Tuple).",
    "url": "https://mastodon.social/@dabeaz/117779605127814837",
    "when": "2026-12-13T15:02:30.504000+00:00",
@@ -2904,6 +3916,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Also, it's critically important to remember that any tuple such as (1, 2, 3, 4, 5, 6) is isomorphic to the tupple ((1,2,3),(4,5,6)).  (1,2,3,4,5,6) is said to be the cotupple of ((1,2,3), (4,5,6) and ((1,2,3), (4,5,6)) the cotuple of (1,2,3,4,5,6).",
    "url": "https://mastodon.social/@dabeaz/117779618862783050",
    "when": "2026-12-13T15:06:00.088000+00:00",
@@ -2914,6 +3927,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Perhaps I should ambiguously label these deadpan tips as something like \"The more you know\" with no indication as to whether they're for agents or humans.",
    "url": "https://mastodon.social/@dabeaz/117779868095940719",
    "when": "2026-12-13T16:09:23.078000+00:00",
@@ -2924,6 +3938,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Thesis:  GTA6 is popular for the same reasons The Canterbury Tales were popular.",
    "url": "https://mastodon.social/@dabeaz/117785470279316710",
    "when": "2026-12-14T15:54:05.619000+00:00",
@@ -2934,6 +3949,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Really trying to figure out the play on the deluge of AI-generated hand-held snow blower ads.   Is there literally anyone who's shoveled snow, like ever, who thinks that something like that would actually work?     Bet a lot of people are going to get these dumb-ass things as \"stocking stuffers\" or some shit.",
    "url": "https://mastodon.social/@dabeaz/117791389987620945",
    "when": "2026-12-15T16:59:33.198000+00:00",
@@ -2944,6 +3960,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I do see these as a good source of math/physics story problems.   \"Assume a motor is spinning at 900000 RPM.....\"",
    "url": "https://mastodon.social/@dabeaz/117791498690615069",
    "when": "2026-12-15T17:27:11.872000+00:00",
@@ -2954,6 +3971,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Might be time to set up the indoor bike trainer.  Going to see if it works with my new iPad.  If so, I can get rid of more computers.  Always a bonus.",
    "url": "https://mastodon.social/@dabeaz/117796448460364236",
    "when": "2026-12-16T14:25:59.369000+00:00",
@@ -2964,6 +3982,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Well, that seems to work just fine.   MacMini, you're getting the boot.",
    "url": "https://mastodon.social/@dabeaz/117796691379319551",
    "when": "2026-12-16T15:27:45.963000+00:00",
@@ -2974,6 +3993,13 @@
    "kind": "mastodon",
    "link": "https://xkcd.com/3338/",
    "link_title": "Internet Friends",
+   "links": [
+    [
+     17,
+     39,
+     "https://xkcd.com/3338/"
+    ]
+   ],
    "text": "The latest XKCD (https://xkcd.com/3338/) hits pretty hard as I find myself winding down my tech career, such as it is.  As a child of the 70s/80s, my first online experience goes back to dial up with CompuServe and then later the Denver-area BBS scene.  \n\nVia the BBS scene, I met a college student who taught me trigonometry so that I could do some interesting computer graphics stuff.  That proved to be the only \"A\" I ever received in a HS math class--learning trig before the class on it. 1/n",
    "url": "https://mastodon.social/@dabeaz/117802348785621373",
    "when": "2026-12-17T15:26:31.187000+00:00",
@@ -2984,6 +4010,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "In 1985, I received a small inheritance from a grandparent and used the entirety of it to buy a 20MB Hard Drive and 2400 baud modem for setting up my own BBS.   So, I did that for a few years and managed to grow a pretty solid community of about 800 users centered around freeware/shareware for the Apple 2 and Amiga.  \n\nFor all practical purposes, 20MB was \"infinite storage\" in 1986 so I had a pretty decent thing going--even though I had to implement hell banning for various \"reasons.\" 2/n",
    "url": "https://mastodon.social/@dabeaz/117802373475274309",
    "when": "2026-12-17T15:32:47.917000+00:00",
@@ -2994,6 +4021,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "I always loved \"chat with the sysop.\"     Although, sometimes it was combined with the aforementioned \"hell banning.\"    Many of those who got that treatment ran other BBS systems centered around \"sketchy\" activities and I just wasn't having it.   Nevertheless, they would sometimes contact me to ask about weird BBS bugs and crashes.\n\n\"Hey Dave, did your BBS crash with a weird bug?\"\n\n\"No, it did not.\"\n\nConfession: I'm the one who crashed your BBS by pressing \"Ctrl-D\" or some shit. Sorry.  3/n",
    "url": "https://mastodon.social/@dabeaz/117802409826006798",
    "when": "2026-12-17T15:42:02.582000+00:00",
@@ -3004,6 +4032,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Anyways, all of that wound down when I went to college.  It wasn't practical to run a BBS out of a dorm room.  Also, I didn't really do much with Internet stuff at that time because my school wasn't actually connected to the Internet until my senior year.    After that, there were some Usenet groups and things like that before connecting up with the rest of the XKCD trajectory. 4/n",
    "url": "https://mastodon.social/@dabeaz/117802429620247262",
    "when": "2026-12-17T15:47:04.615000+00:00",
@@ -3014,6 +4043,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Anyways, I don't really know where this thread is going except that in thinking about my BBS days, the other big \"community\" for me at the time was band.   \n\nI picked up my horn again in 2017 and started playing in community band.  Since then, I've watched the average age of band members drop *significantly* (especially post Covid). I now find myself in a trombone section of mostly 20-somethings chatting over beers in the pub after rehearsal.   It's pretty nice actually. 5/end.",
    "url": "https://mastodon.social/@dabeaz/117802491116386868",
    "when": "2026-12-17T16:02:42.960000+00:00",
@@ -3024,6 +4054,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Well, it seems that my attempt to implement the SICP circuit simulator in SML has actually broken SML.  The program just falls off the face of the earth and never returns at a point where there is no looping/recursion taking place.   But there it is, spinning at 100% in the activity monitor. So.....\n\n... I love these kinds of debugging problems.  On the positive side, it type checks.  So, at least there's that.",
    "url": "https://mastodon.social/@dabeaz/117807704490865340",
    "when": "2026-12-18T14:08:32.781000+00:00",
@@ -3034,6 +4065,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Given the nature of the code--a giant pile of mutability and closures,  I'm inclined to think that maybe I've broken the garbage collector. That's the only thing I can think of that might be \"looping\" outside my direct control.",
    "url": "https://mastodon.social/@dabeaz/117807736183241548",
    "when": "2026-12-18T14:16:36.340000+00:00",
@@ -3044,6 +4076,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Okay.  Not a GC thing.  It's something I'm doing.  Definitely time a walk now.",
    "url": "https://mastodon.social/@dabeaz/117808077674904675",
    "when": "2026-12-18T15:43:27.097000+00:00",
@@ -3054,6 +4087,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Pondering: How hard would it be to cover a Angine de Poitrine song with a trombone quartet?",
    "url": "https://mastodon.social/@dabeaz/117808365947177036",
    "when": "2026-12-18T16:56:45.785000+00:00",
@@ -3064,6 +4098,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Fortunately, I feel that GTA6 has prepared me for today's road trip.",
    "url": "https://mastodon.social/@dabeaz/117812972017878146",
    "when": "2026-12-19T12:28:08.845000+00:00",
@@ -3074,6 +4109,7 @@
    "kind": "mastodon",
    "link": null,
    "link_title": null,
+   "links": [],
    "text": "Did I just watch an ad telling women to sell AI-generated books in popular Amazon book content categories as a side hussle?",
    "url": "https://mastodon.social/@dabeaz/117818826639851819",
    "when": "2026-12-20T13:17:03.294000+00:00",
@@ -3280,5 +4316,5 @@
    "who": "Tim Bray"
   }
  },
- "updated": "2026-12-20T23:17:54.918737+00:00"
+ "updated": "2026-12-20T23:26:39.459168+00:00"
 }
