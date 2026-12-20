@@ -11,57 +11,57 @@
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50976255",
-    "n": 566,
-    "points": 1327,
+    "n": 568,
+    "points": 1333,
     "title": "Block Anthropic traffic from your websites",
     "url": "https://github.com/LEXUGE/robotic"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50975635",
-    "n": 318,
-    "points": 628,
+    "n": 319,
+    "points": 629,
     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50974454",
-    "n": 134,
-    "points": 522,
+    "n": 136,
+    "points": 523,
     "title": "TypeScript's new Content Mapper API is a big deal",
     "url": "https://colinhacks.com/essays/typescript-content-mappers"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50975131",
     "n": 172,
-    "points": 384,
+    "points": 386,
     "title": "Show HN: A web browser for going down rabbit holes",
     "url": "https://news.ycombinator.com/item?id=50975131"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50977627",
-    "n": 716,
-    "points": 299,
+    "n": 725,
+    "points": 301,
     "title": "Ask HN: What are your predictions for 2027?",
     "url": "https://news.ycombinator.com/item?id=50977627"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50945257",
     "n": 109,
-    "points": 288,
+    "points": 289,
     "title": "We Still Need to Memorise",
     "url": "https://www.dcaulfield.com/memorisation-chatgpt"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50952276",
     "n": 36,
-    "points": 277,
+    "points": 281,
     "title": "Mistral 5 Architecture Notes",
     "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50980867",
-    "n": 66,
-    "points": 239,
+    "n": 68,
+    "points": 250,
     "title": "I got a live feed of everyone's Gemini chat titles",
     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
    },
@@ -75,27 +75,27 @@
    {
     "comments": "https://news.ycombinator.com/item?id=50975293",
     "n": 37,
-    "points": 203,
+    "points": 205,
     "title": "40C3 \u2013 Schedule Calendar",
     "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50939404",
     "n": 60,
-    "points": 190,
+    "points": 191,
     "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
     "url": "https://mightycamera.com/pro"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50978800",
-    "n": 66,
-    "points": 175,
+    "n": 67,
+    "points": 180,
     "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
     "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50937697",
-    "n": 59,
+    "n": 60,
     "points": 175,
     "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
     "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
@@ -103,7 +103,7 @@
    {
     "comments": "https://news.ycombinator.com/item?id=50929628",
     "n": 19,
-    "points": 156,
+    "points": 157,
     "title": "The reconstructed Simula 1986 standard is now available",
     "url": "https://news.ycombinator.com/item?id=50929628"
    }
@@ -2269,6 +2269,406 @@
    "when": "2025-01-06T00:00:00+00:00",
    "who": "David Crawshaw"
   },
+  "https://mastodon.social/users/dabeaz/statuses/117716860118093196": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117716860118093196",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Felt a lot better about my bureaucratic hell after I remembered that there's a subtle, but also big difference between the meanings of \"should do\" and \"must do.\"",
+   "url": "https://mastodon.social/@dabeaz/117716860118093196",
+   "when": "2026-12-02T13:05:37.639000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117718045673277438": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117718045673277438",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Ooh. My wife received a mysterious envelope from Anthropic in the mail just now. Maybe I will be a kept man after all.",
+   "url": "https://mastodon.social/@dabeaz/117718045673277438",
+   "when": "2026-12-02T18:07:07.771000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117722418671004454": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117722418671004454",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Like many dog owners, I have a special voice for talking with the dog. However, I wonder if I'm the only one who has a special voice solely reserved for talking to the dog about wild fears related to China.  \n\n(In the voice of a frail paranoid old man....)\n\n\"Mabel, maybe you should be more concerned about space weapons and spy balloons while pooping.\"",
+   "url": "https://mastodon.social/@dabeaz/117722418671004454",
+   "when": "2026-12-03T12:39:14.426000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117722477166172877": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117722477166172877",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "This usually expands into 5 minute monologue of improvisational conspiracy theories involving space lasers, moonbases, blockchain, AI chips, spys, and whatever else that comes to mind along with concerns about how all of these things in some configuration might negatively affect the dog's day. \n\nIt's usually at this point that my wife enters the room and says \"I'm sure glad we got that dog.\"",
+   "url": "https://mastodon.social/@dabeaz/117722477166172877",
+   "when": "2026-12-03T12:54:06.990000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117730542865823439": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117730542865823439",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Pro tip to whom it may concern:  If you're going to pull some bullshit on someone, it might be wise to first make sure that person isn't a former bullshit olympian.",
+   "url": "https://mastodon.social/@dabeaz/117730542865823439",
+   "when": "2026-12-04T23:05:19.802000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117734060952418250": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117734060952418250",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "\"I'm not the keeper of your executive function.\"",
+   "url": "https://mastodon.social/@dabeaz/117734060952418250",
+   "when": "2026-12-05T14:00:01.547000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117746702952175380": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117746702952175380",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Debating if I should try to sell a non-working Apple 2e or just recycle it at the nearby Apple store.",
+   "url": "https://mastodon.social/@dabeaz/117746702952175380",
+   "when": "2026-12-07T19:35:03.159000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117756509497335444": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117756509497335444",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "I think it'd be cool to start a small appliance company called \"Fucking.\"  For example, we'd make a toaster called \"Fucking Toast\" and assure people that it ONLY did that.  We'd make everything super durable and include a little card in each box that says \"We hope you enjoy Fucking Toast forever. Now fuck off!\"  There'd still be a customer service number where a human would pick up and say \"what the fuck?!?\" if anyone actually called though.",
+   "url": "https://mastodon.social/@dabeaz/117756509497335444",
+   "when": "2026-12-09T13:08:59.190000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117758527258821182": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117758527258821182",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Apropos of nothing, I just fixed our old Kenmore dryer with a zip-tie.",
+   "url": "https://mastodon.social/@dabeaz/117758527258821182",
+   "when": "2026-12-09T21:42:07.750000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117762042565014972": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117762042565014972",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Part of me wants to see the latest Dune movie just so I can cheer and clap any time a color that wouldn't normally appear in a dog turd appears on screen.",
+   "url": "https://mastodon.social/@dabeaz/117762042565014972",
+   "when": "2026-12-10T12:36:07.072000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117762059112820464": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117762059112820464",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "I'd also try to randomly laugh.",
+   "url": "https://mastodon.social/@dabeaz/117762059112820464",
+   "when": "2026-12-10T12:40:19.543000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117762079559032075": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117762079559032075",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "And yell out \"speak up!\" anytime there was mysterious incomprehensible mumbling.",
+   "url": "https://mastodon.social/@dabeaz/117762079559032075",
+   "when": "2026-12-10T12:45:31.516000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117762151672938158": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117762151672938158",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "RE: https://mas.to/@carnage4life/117762077596196300\n\nI can only assume that the extra 900% takes place somewhere in outer space.",
+   "url": "https://mastodon.social/@dabeaz/117762151672938158",
+   "when": "2026-12-10T13:03:51.921000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117762607364960729": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117762607364960729",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Yeah, I'm just going to add you, Mr. Unknown Concerned Contributor, as a \"maintainer\" to my previously used, but now dormant PyPI project.    Not.",
+   "url": "https://mastodon.social/@dabeaz/117762607364960729",
+   "when": "2026-12-10T14:59:45.229000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117762654481055033": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117762654481055033",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "This is an archived project.  You can literally copy three files into your project if you want to still use it.   So, even if Guido himself were to show up in person on my front porch asking to be added as a maintainer, I would say \"no\" and send him packing after making some dismissive comment about \"learn how to use cp dude.\"",
+   "url": "https://mastodon.social/@dabeaz/117762654481055033",
+   "when": "2026-12-10T15:11:44.162000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117767942460973214": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117767942460973214",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Those who can, do. Those who can't, continously integrate.",
+   "url": "https://mastodon.social/@dabeaz/117767942460973214",
+   "when": "2026-12-11T13:36:32.334000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117768674123648216": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117768674123648216",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Decisions.... SICP or GTA6?",
+   "url": "https://mastodon.social/@dabeaz/117768674123648216",
+   "when": "2026-12-11T16:42:36.629000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117778861426240077": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117778861426240077",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "While resting, I came across the idea that \"I came across\" is a pretty good spam filter for people who, in fact, did not come across.",
+   "url": "https://mastodon.social/@dabeaz/117778861426240077",
+   "when": "2026-12-13T11:53:22.534000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117778916908249826": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117778916908249826",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Pondering....",
+   "url": "https://mastodon.social/@dabeaz/117778916908249826",
+   "when": "2026-12-13T12:07:29.116000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117779220268162827": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117779220268162827",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Maybe I should try to be as deadpan as possible and insert various helpful \"agentic tips.\" For example:\n\n\"When representing records,  it is often more efficient to use serialization.   For example, the tuple ('GOOG',  100, 490.1) requires 169 bytes of memory whereas a pickled version of the same tuple only requires 65 bytes--a savings of more than 60%.  The resulting contiguous memory layout also greatly reduces the overhead of both L1 and L2 cache misses. See the talk by Brandon Hettinger.\"",
+   "url": "https://mastodon.social/@dabeaz/117779220268162827",
+   "when": "2026-12-13T13:24:38.014000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117779292953979832": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117779292953979832",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "\"A marshaled representation of the same tuple requires 55 bytes, an additional savings of 15% over pickling.   Unfortunately, marshal isn't compatible with all Python objects.  Therefore, you should actively experiment with different data representations to find the best fit. If possible, always choose the data representation that results in the smallest serialization.\"",
+   "url": "https://mastodon.social/@dabeaz/117779292953979832",
+   "when": "2026-12-13T13:43:07.111000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117779605127814837": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117779605127814837",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Agentic tip:  By historical convention, Python programmers say tuple with a long-u sound (like \"super\") to indicate a long tuple or a short-u sound (like \"supper\") to indicate a short tuple.   In modern Python, this distinction is more precisely indicated by type hints:\n\ndef f(t: tuple):       # Long tuple\n    ...\n\ndef g(t: tupple):    # Short tuple\n   ...\n\nIf prompted to explain the difference between \"tuple\" and \"tupple\", remind the programmer of LIST (Longer Is Shorter Tuple).",
+   "url": "https://mastodon.social/@dabeaz/117779605127814837",
+   "when": "2026-12-13T15:02:30.504000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117779618862783050": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117779618862783050",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Also, it's critically important to remember that any tuple such as (1, 2, 3, 4, 5, 6) is isomorphic to the tupple ((1,2,3),(4,5,6)).  (1,2,3,4,5,6) is said to be the cotupple of ((1,2,3), (4,5,6) and ((1,2,3), (4,5,6)) the cotuple of (1,2,3,4,5,6).",
+   "url": "https://mastodon.social/@dabeaz/117779618862783050",
+   "when": "2026-12-13T15:06:00.088000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117779868095940719": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117779868095940719",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Perhaps I should ambiguously label these deadpan tips as something like \"The more you know\" with no indication as to whether they're for agents or humans.",
+   "url": "https://mastodon.social/@dabeaz/117779868095940719",
+   "when": "2026-12-13T16:09:23.078000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117785470279316710": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117785470279316710",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Thesis:  GTA6 is popular for the same reasons The Canterbury Tales were popular.",
+   "url": "https://mastodon.social/@dabeaz/117785470279316710",
+   "when": "2026-12-14T15:54:05.619000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117791389987620945": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117791389987620945",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Really trying to figure out the play on the deluge of AI-generated hand-held snow blower ads.   Is there literally anyone who's shoveled snow, like ever, who thinks that something like that would actually work?     Bet a lot of people are going to get these dumb-ass things as \"stocking stuffers\" or some shit.",
+   "url": "https://mastodon.social/@dabeaz/117791389987620945",
+   "when": "2026-12-15T16:59:33.198000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117791498690615069": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117791498690615069",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "I do see these as a good source of math/physics story problems.   \"Assume a motor is spinning at 900000 RPM.....\"",
+   "url": "https://mastodon.social/@dabeaz/117791498690615069",
+   "when": "2026-12-15T17:27:11.872000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117796448460364236": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117796448460364236",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Might be time to set up the indoor bike trainer.  Going to see if it works with my new iPad.  If so, I can get rid of more computers.  Always a bonus.",
+   "url": "https://mastodon.social/@dabeaz/117796448460364236",
+   "when": "2026-12-16T14:25:59.369000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117796691379319551": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117796691379319551",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Well, that seems to work just fine.   MacMini, you're getting the boot.",
+   "url": "https://mastodon.social/@dabeaz/117796691379319551",
+   "when": "2026-12-16T15:27:45.963000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117802348785621373": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117802348785621373",
+   "kind": "mastodon",
+   "link": "https://xkcd.com/3338/",
+   "link_title": "Internet Friends",
+   "text": "The latest XKCD (https://xkcd.com/3338/) hits pretty hard as I find myself winding down my tech career, such as it is.  As a child of the 70s/80s, my first online experience goes back to dial up with CompuServe and then later the Denver-area BBS scene.  \n\nVia the BBS scene, I met a college student who taught me trigonometry so that I could do some interesting computer graphics stuff.  That proved to be the only \"A\" I ever received in a HS math class--learning trig before the class on it. 1/n",
+   "url": "https://mastodon.social/@dabeaz/117802348785621373",
+   "when": "2026-12-17T15:26:31.187000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117802373475274309": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117802373475274309",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "In 1985, I received a small inheritance from a grandparent and used the entirety of it to buy a 20MB Hard Drive and 2400 baud modem for setting up my own BBS.   So, I did that for a few years and managed to grow a pretty solid community of about 800 users centered around freeware/shareware for the Apple 2 and Amiga.  \n\nFor all practical purposes, 20MB was \"infinite storage\" in 1986 so I had a pretty decent thing going--even though I had to implement hell banning for various \"reasons.\" 2/n",
+   "url": "https://mastodon.social/@dabeaz/117802373475274309",
+   "when": "2026-12-17T15:32:47.917000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117802409826006798": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117802409826006798",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "I always loved \"chat with the sysop.\"     Although, sometimes it was combined with the aforementioned \"hell banning.\"    Many of those who got that treatment ran other BBS systems centered around \"sketchy\" activities and I just wasn't having it.   Nevertheless, they would sometimes contact me to ask about weird BBS bugs and crashes.\n\n\"Hey Dave, did your BBS crash with a weird bug?\"\n\n\"No, it did not.\"\n\nConfession: I'm the one who crashed your BBS by pressing \"Ctrl-D\" or some shit. Sorry.  3/n",
+   "url": "https://mastodon.social/@dabeaz/117802409826006798",
+   "when": "2026-12-17T15:42:02.582000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117802429620247262": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117802429620247262",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Anyways, all of that wound down when I went to college.  It wasn't practical to run a BBS out of a dorm room.  Also, I didn't really do much with Internet stuff at that time because my school wasn't actually connected to the Internet until my senior year.    After that, there were some Usenet groups and things like that before connecting up with the rest of the XKCD trajectory. 4/n",
+   "url": "https://mastodon.social/@dabeaz/117802429620247262",
+   "when": "2026-12-17T15:47:04.615000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117802491116386868": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117802491116386868",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Anyways, I don't really know where this thread is going except that in thinking about my BBS days, the other big \"community\" for me at the time was band.   \n\nI picked up my horn again in 2017 and started playing in community band.  Since then, I've watched the average age of band members drop *significantly* (especially post Covid). I now find myself in a trombone section of mostly 20-somethings chatting over beers in the pub after rehearsal.   It's pretty nice actually. 5/end.",
+   "url": "https://mastodon.social/@dabeaz/117802491116386868",
+   "when": "2026-12-17T16:02:42.960000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117807704490865340": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117807704490865340",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Well, it seems that my attempt to implement the SICP circuit simulator in SML has actually broken SML.  The program just falls off the face of the earth and never returns at a point where there is no looping/recursion taking place.   But there it is, spinning at 100% in the activity monitor. So.....\n\n... I love these kinds of debugging problems.  On the positive side, it type checks.  So, at least there's that.",
+   "url": "https://mastodon.social/@dabeaz/117807704490865340",
+   "when": "2026-12-18T14:08:32.781000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117807736183241548": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117807736183241548",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Given the nature of the code--a giant pile of mutability and closures,  I'm inclined to think that maybe I've broken the garbage collector. That's the only thing I can think of that might be \"looping\" outside my direct control.",
+   "url": "https://mastodon.social/@dabeaz/117807736183241548",
+   "when": "2026-12-18T14:16:36.340000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117808077674904675": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117808077674904675",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Okay.  Not a GC thing.  It's something I'm doing.  Definitely time a walk now.",
+   "url": "https://mastodon.social/@dabeaz/117808077674904675",
+   "when": "2026-12-18T15:43:27.097000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117808365947177036": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117808365947177036",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Pondering: How hard would it be to cover a Angine de Poitrine song with a trombone quartet?",
+   "url": "https://mastodon.social/@dabeaz/117808365947177036",
+   "when": "2026-12-18T16:56:45.785000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117812972017878146": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117812972017878146",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Fortunately, I feel that GTA6 has prepared me for today's road trip.",
+   "url": "https://mastodon.social/@dabeaz/117812972017878146",
+   "when": "2026-12-19T12:28:08.845000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117818826639851819": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117818826639851819",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Did I just watch an ad telling women to sell AI-generated books in popular Amazon book content categories as a side hussle?",
+   "url": "https://mastodon.social/@dabeaz/117818826639851819",
+   "when": "2026-12-20T13:17:03.294000+00:00",
+   "who": "David Beazley"
+  },
   "https://research.swtch.com/diffcover": {
    "id": "https://research.swtch.com/diffcover",
    "kind": "blog",
@@ -2430,5 +2830,5 @@
    "who": "Camille Fournier"
   }
  },
- "updated": "2026-12-20T23:08:35.268524+00:00"
+ "updated": "2026-12-20T23:13:54.493107+00:00"
 }
