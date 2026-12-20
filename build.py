@@ -170,7 +170,7 @@ def stamp(iso, fmt):
 
 def entry(it, color=None, short=False):
     tag = "blog" if it["kind"] == "blog" else "bsky"
-    style = f' style="background:{color}"' if color else ""
+    style = f' style="--c:{color}"' if color else ""
     body = esc(clip(it["text"], 240 if short else 600)) or "<i>(no text)</i>"
     if it["kind"] == "blog":
         body = f'<a class="title" href="{esc(it["url"])}">{body}</a>'
@@ -181,7 +181,7 @@ def entry(it, color=None, short=False):
     name, _, aka = it["who"].partition(" (")
     aka = f' <span class="aka">({esc(aka)}</span>' if aka else ""
     who = "" if short else f'<b>{esc(name)}{aka}</b> · '
-    return (f'<div class="item {tag}"{style}><div class="meta">{who}<span class="kind">{tag} · </span>'
+    return (f'<div class="item {tag}{" tint" if color else ""}"{style}><div class="meta">{who}<span class="kind">{tag} · </span>'
             f'<a href="{esc(it["url"])}">{stamp(it["when"], "time")}</a></div>{body}</div>')
 
 
@@ -200,7 +200,7 @@ def render(people, state):
         last = f'last seen {stamp(mine[0]["when"], "ago")}' if mine else "nothing yet"
         inner = "".join(entry(i, short=True) for i in blog + sky) or '<p class="quiet">—</p>'
         cards.append(
-            f'<section class="card" id="{slug(p["name"])}" style="background:{p["color"]}">'
+            f'<section class="card tint" id="{slug(p["name"])}" style="--c:{p["color"]}">'
             f'<h2>{esc(p["name"])}</h2><div class="links">{" · ".join(links)} · <span>{last}</span></div>'
             f'{inner}</section>')
 
@@ -218,7 +218,7 @@ def render(people, state):
     errs = "".join(f"<li>{esc(k)}: {esc(v)}</li>" for k, v in sorted(state["errors"].items()))
     errs = f'<details class="errs"><summary>{len(state["errors"])} feeds failed last run</summary><ul>{errs}</ul></details>' if errs else ""
 
-    strip = "".join(f'<a href="#{slug(p["name"])}" style="background:{p["color"]}">{esc(p["name"].split(" (")[0])}</a>'
+    strip = "".join(f'<a class="tint" href="#{slug(p["name"])}" style="--c:{p["color"]}">{esc(p["name"].split(" (")[0])}</a>'
                     for p in people)
     front = []
     for name, home in (("Hacker News", "https://news.ycombinator.com"), ("Lobsters", "https://lobste.rs")):
@@ -239,42 +239,50 @@ TEMPLATE = """<!DOCTYPE html>
 <title>The Reading Room</title>
 <meta name="claude:search" content="A personal reading index that gathers recent blog posts and Bluesky posts from a handful of writers. Each person gets a pastel square with their latest posts, followed by a day-by-day river of the last week. Plain Times New Roman, black borders, like a hand-made feed reader or planet page.">
 <style>
+  :root {{ color-scheme: light dark; --bg: #fbfaf6; --ink: #1a1a1a; --line: #1a1a1a; --paper: #fffdf8;
+           --panel: #f4f3ef; --rule: #999; --front: #333; --mute: #444; --soft: #777; }}
+  @media (prefers-color-scheme: dark) {{
+    :root {{ --bg: #1b1a18; --ink: #e8e3d8; --line: #8a8478; --paper: #24221f;
+             --panel: #222120; --rule: #5c5850; --front: #d2ccbf; --mute: #b5afa2; --soft: #8f897d; }}
+  }}
+  .tint, .item.tint {{ background: var(--c); }}
+  @media (prefers-color-scheme: dark) {{ .tint, .item.tint {{ background: color-mix(in srgb, var(--c) 34%, var(--bg)); }} }}
   body {{ font-family: "Times New Roman", Times, serif; font-size: 21px; line-height: 1.35;
-         background: #fbfaf6; color: #1a1a1a; margin: 0 auto; padding: 1.5em 1em 4em; max-width: 1200px; }}
-  a {{ color: #1a1a1a; }}
+         background: var(--bg); color: var(--ink); margin: 0 auto; padding: 1.5em 1em 4em; max-width: 1200px; }}
+  a {{ color: var(--ink); }}
   h1 {{ font-size: 2.6em; font-weight: normal; margin: 0; }}
-  h1 + p {{ margin: .2em 0 1.5em; color: #555; }}
+  h1 + p {{ margin: .2em 0 1.5em; color: var(--mute); }}
   h2 {{ font-size: 1.35em; font-weight: normal; margin: 0 0 .1em; }}
-  h3 {{ font-weight: normal; font-style: italic; font-size: 1.2em; margin: 1.2em 0 .4em; border-bottom: 1px solid #1a1a1a; }}
+  h3 {{ font-weight: normal; font-style: italic; font-size: 1.2em; margin: 1.2em 0 .4em; border-bottom: 1px solid var(--line); }}
   .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }}
-  .card {{ border: 1px solid #1a1a1a; padding: .8em 1em; min-height: 340px; }}
-  .links {{ font-size: .8em; margin-bottom: .6em; color: #444; }}
-  .item {{ border: 1px solid #1a1a1a; background: #fffdf8; padding: .45em .7em; margin: 0 0 8px; }}
+  .card {{ border: 1px solid var(--line); padding: .8em 1em; min-height: 340px; }}
+  .links {{ font-size: .8em; margin-bottom: .6em; color: var(--mute); }}
+  .item {{ border: 1px solid var(--line); background: var(--paper); padding: .45em .7em; margin: 0 0 8px; }}
   .card .item {{ font-size: .85em; }}
   .item p {{ margin: .15em 0; white-space: pre-wrap; overflow-wrap: anywhere; }}
   .item .title {{ font-size: 1.1em; }}
   .item.blog {{ border-width: 2px; }}
-  .meta {{ font-size: .75em; color: #444; font-variant: small-caps; letter-spacing: .03em; }}
-  .meta a {{ color: #444; }}
+  .meta {{ font-size: .75em; color: var(--mute); font-variant: small-caps; letter-spacing: .03em; }}
+  .meta a {{ color: var(--mute); }}
   .ext {{ font-size: .85em; }}
   .cols {{ display: grid; grid-template-columns: minmax(0, 820px) minmax(0, 1fr); gap: 36px; align-items: start; }}
-  .strip a.jump {{ display: none; background: #f4f3ef; border-color: #999; }}
+  .strip a.jump {{ display: none; background: var(--panel); border-color: var(--rule); }}
   @media (max-width: 1000px) {{
     .cols {{ grid-template-columns: minmax(0, 1fr); }}
     .strip a.jump {{ display: inline-block; }}
   }}
-  .front {{ font-size: .8em; color: #333; border: 1px solid #999; padding: .4em 1em 1em; margin-top: 1.2em; background: #f4f3ef; }}
+  .front {{ font-size: .8em; color: var(--front); border: 1px solid var(--rule); padding: .4em 1em 1em; margin-top: 1.2em; background: var(--panel); }}
   .front h2 {{ font-size: 1.3em; margin: .3em 0 0; }}
-  .front h3 {{ font-style: normal; font-size: 1.15em; border-bottom: 1px solid #999; margin-top: 1em; }}
+  .front h3 {{ font-style: normal; font-size: 1.15em; border-bottom: 1px solid var(--rule); margin-top: 1em; }}
   .front ol {{ padding-left: 1.6em; margin: .3em 0; }}
   .front li {{ margin-bottom: .45em; }}
-  .front li span, .front li span a {{ display: block; font-size: .8em; color: #777; }}
-  .quiet {{ color: #888; }}
-  .errs {{ font-size: .75em; color: #666; margin-top: 2em; }}
+  .front li span, .front li span a {{ display: block; font-size: .8em; color: var(--soft); }}
+  .quiet {{ color: var(--soft); }}
+  .errs {{ font-size: .75em; color: var(--soft); margin-top: 2em; }}
   .strip {{ display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 1em; }}
-  .strip a {{ border: 1px solid #1a1a1a; padding: .15em .55em; font-size: .85em; text-decoration: none; }}
+  .strip a {{ border: 1px solid var(--line); padding: .15em .55em; font-size: .85em; text-decoration: none; }}
   .strip a:hover {{ text-decoration: underline; }}
-  .by {{ margin: 2.5em 0 .6em; border-bottom: 1px solid #1a1a1a; }}
+  .by {{ margin: 2.5em 0 .6em; border-bottom: 1px solid var(--line); }}
   @media (max-width: 600px) {{
     body {{ font-size: 19px; padding: 1em .8em 3em; }}
     h1 {{ font-size: 2em; }}
