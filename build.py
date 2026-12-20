@@ -5,6 +5,7 @@ public/index.html. Standard library only."""
 
 import html
 import json
+import re
 import sys
 import urllib.parse
 import urllib.request
@@ -67,6 +68,29 @@ def fetch_blog(person):
     return out
 
 
+def strip_html(s):
+    s = re.sub(r"</p>\s*<p>", "\n\n", s or "")
+    s = re.sub(r"<br\s*/?>", "\n", s)
+    return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
+
+
+def fetch_mastodon(person):
+    user, host = person["mastodon"].lstrip("@").split("@")
+    acct = json.loads(get(f"https://{host}/api/v1/accounts/lookup?acct={urllib.parse.quote(user)}"))
+    q = urllib.parse.urlencode({"exclude_replies": "true", "exclude_reblogs": "true", "limit": 40})
+    out = []
+    for st in json.loads(get(f"https://{host}/api/v1/accounts/{acct['id']}/statuses?{q}")):
+        d = parse_date(st.get("created_at"))
+        if not d:
+            continue
+        card = st.get("card") or {}
+        out.append({"id": st["uri"], "kind": "mastodon", "url": st.get("url") or st["uri"],
+                    "text": strip_html(st.get("content")),
+                    "link": card.get("url"), "link_title": card.get("title"),
+                    "when": d.isoformat()})
+    return out
+
+
 def fetch_bsky(person):
     q = urllib.parse.urlencode({"actor": person["bsky"], "filter": "posts_no_replies", "limit": 40})
     data = json.loads(get(f"{BSKY}?{q}"))
@@ -113,7 +137,8 @@ def refresh():
     state = json.loads(STATE.read_text()) if STATE.exists() else {"items": {}, "errors": {}}
     state["errors"] = {}
     for p in people:
-        for kind, fn, key in (("blog", fetch_blog, "feed"), ("bsky", fetch_bsky, "bsky")):
+        for kind, fn, key in (("blog", fetch_blog, "feed"), ("bsky", fetch_bsky, "bsky"),
+                               ("mastodon", fetch_mastodon, "mastodon")):
             if not p.get(key):
                 continue
             try:
@@ -169,7 +194,7 @@ def stamp(iso, fmt):
 
 
 def entry(it, color=None, short=False):
-    tag = "blog" if it["kind"] == "blog" else "bsky"
+    tag = it["kind"]
     style = f' style="--c:{color}"' if color else ""
     body = esc(clip(it["text"], 240 if short else 600)) or "<i>(no text)</i>"
     if it["kind"] == "blog":
@@ -193,10 +218,13 @@ def render(people, state):
     for p in people:
         mine = [i for i in items if i["who"] == p["name"]]
         blog = [i for i in mine if i["kind"] == "blog"][:2]
-        sky = [i for i in mine if i["kind"] == "bsky"][:3]
+        sky = [i for i in mine if i["kind"] != "blog"][:3]
         links = [f'<a href="{esc(p["site"])}">site</a>'] if p.get("site") else []
         if p.get("bsky"):
             links.append(f'<a href="https://bsky.app/profile/{esc(p["bsky"])}">bsky</a>')
+        if p.get("mastodon"):
+            user, host = p["mastodon"].lstrip("@").split("@")
+            links.append(f'<a href="https://{esc(host)}/@{esc(user)}">mastodon</a>')
         last = f'last seen {stamp(mine[0]["when"], "ago")}' if mine else "nothing yet"
         inner = "".join(entry(i, short=True) for i in blog + sky) or '<p class="quiet">—</p>'
         cards.append(
