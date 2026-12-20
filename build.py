@@ -178,8 +178,10 @@ def entry(it, color=None, short=False):
         body = f'<p>{body}</p>'
         if it.get("link"):
             body += f'<p class="ext">↳ <a href="{esc(it["link"])}">{esc(clip(it.get("link_title") or it["link"], 90))}</a></p>'
-    who = "" if short else f'<b>{esc(it["who"])}</b> · '
-    return (f'<div class="item {tag}"{style}><div class="meta">{who}{tag} · '
+    name, _, aka = it["who"].partition(" (")
+    aka = f' <span class="aka">({esc(aka)}</span>' if aka else ""
+    who = "" if short else f'<b>{esc(name)}{aka}</b> · '
+    return (f'<div class="item {tag}"{style}><div class="meta">{who}<span class="kind">{tag} · </span>'
             f'<a href="{esc(it["url"])}">{stamp(it["when"], "time")}</a></div>{body}</div>')
 
 
@@ -256,7 +258,11 @@ TEMPLATE = """<!DOCTYPE html>
   .meta a {{ color: #444; }}
   .ext {{ font-size: .85em; }}
   .cols {{ display: grid; grid-template-columns: minmax(0, 820px) minmax(0, 1fr); gap: 36px; align-items: start; }}
-  @media (max-width: 1000px) {{ .cols {{ grid-template-columns: minmax(0, 1fr); }} }}
+  .strip a.jump {{ display: none; background: #f4f3ef; border-color: #999; }}
+  @media (max-width: 1000px) {{
+    .cols {{ grid-template-columns: minmax(0, 1fr); }}
+    .strip a.jump {{ display: inline-block; }}
+  }}
   .front {{ font-size: .8em; color: #333; border: 1px solid #999; padding: .4em 1em 1em; margin-top: 1.2em; background: #f4f3ef; }}
   .front h2 {{ font-size: 1.3em; margin: .3em 0 0; }}
   .front h3 {{ font-style: normal; font-size: 1.15em; border-bottom: 1px solid #999; margin-top: 1em; }}
@@ -269,11 +275,21 @@ TEMPLATE = """<!DOCTYPE html>
   .strip a {{ border: 1px solid #1a1a1a; padding: .15em .55em; font-size: .85em; text-decoration: none; }}
   .strip a:hover {{ text-decoration: underline; }}
   .by {{ margin: 2.5em 0 .6em; border-bottom: 1px solid #1a1a1a; }}
+  @media (max-width: 600px) {{
+    body {{ font-size: 19px; padding: 1em .8em 3em; }}
+    h1 {{ font-size: 2em; }}
+    h1 + p {{ margin-bottom: .8em; font-size: .9em; }}
+    .strip {{ flex-wrap: nowrap; overflow-x: auto; margin: 0 -.8em .5em; padding: 0 .8em 6px; }}
+    .strip a {{ flex: none; }}
+    .meta .aka, .item:not(.card .item) .kind {{ display: none; }}
+    .card {{ min-height: 0; }}
+    h3 {{ margin-top: .9em; }}
+  }}
 </style></head>
 <body>
 <h1>The Reading Room</h1>
 <p>The last {days} days of everyone, newest first. Updated {updated}.</p>
-<nav class="strip">{strip}</nav>
+<nav class="strip"><a class="jump" href="#front">Front pages ↓</a>{strip}</nav>
 
 <div class="cols">
 <div class="river" id="river">
