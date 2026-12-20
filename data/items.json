@@ -1619,6 +1619,16 @@
    "when": "2026-12-18T23:24:25.823000+00:00",
    "who": "Simon Willison"
   },
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n555pt2hvk2p": {
+   "id": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n555pt2hvk2p",
+   "kind": "bsky",
+   "link": "https://datasette.io/videos/day-20-datasette-lite-web-component",
+   "link_title": "The <datasette-lite> Web Component",
+   "text": "I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as a <datasette-lite> web Component, making it trivial to drop into any web page with any data - here's a video demo datasette.io/videos/day-2...",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n555pt2hvk2p",
+   "when": "2026-12-20T23:15:42.726000+00:00",
+   "who": "Simon Willison"
+  },
   "at://did:plc:nvfposmpmhegtyvhbs75s3pw/app.bsky.feed.post/3n4gqb3j7bc2q": {
    "id": "at://did:plc:nvfposmpmhegtyvhbs75s3pw/app.bsky.feed.post/3n4gqb3j7bc2q",
    "kind": "bsky",
@@ -2229,6 +2239,406 @@
    "when": "2026-09-27T00:00:00+00:00",
    "who": "Bryan Cantrill"
   },
+  "https://cosocial.ca/users/timbray/statuses/117690620945493232": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117690620945493232",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "RE: https://flipboard.com/@cbcnews/british-columbia-i8sdok9nz/-/a-xoA9h9_yQG6-pHx4NRITJw%3Aa%3A107108217-%2F0\n\nCan confirm, multiple blocks of Main St shut down, traffic is unsurprisingly apocalyptic. This one is awful.",
+   "url": "https://cosocial.ca/@timbray/117690620945493232",
+   "when": "2026-11-27T21:52:39.643000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117700713637788830": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117700713637788830",
+   "kind": "mastodon",
+   "link": "https://cirg.org/statements/1/",
+   "link_title": "Initial Assessment of Anthropic\u2019s Findings on Lattice Cryptography \u2014 CIRG",
+   "text": "Might want to keep an eye on this.\n\n    Statement \u2014 CIRG\n    https://cirg.org/statements/1/\n\n#cryptography",
+   "url": "https://cosocial.ca/@timbray/117700713637788830",
+   "when": "2026-11-29T16:39:21.909000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117702135194059289": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117702135194059289",
+   "kind": "mastodon",
+   "link": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
+   "link_title": "Can AI Be Made Ethical?",
+   "text": "Since it looks like people are filtering back from the weekend, here\u2019s something to put you in the mood: Can AI be made ethical?  https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical\n\n#ai",
+   "url": "https://cosocial.ca/@timbray/117702135194059289",
+   "when": "2026-11-29T22:40:53.139000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117707283283290327": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117707283283290327",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Anthropic has found a theoretical way to crack advanced encryption : NPR\nhttps://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption?utm_source=flipboard&utm_medium=activitypub",
+   "url": "https://cosocial.ca/@timbray/117707283283290327",
+   "when": "2026-11-30T20:30:06.861000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117712036626222700": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117712036626222700",
+   "kind": "mastodon",
+   "link": "https://www.readtheline.ca/p/eric-morse-mark-carney-is-using-sport?utm_source=post-email-title&publication_id=70032&post_id=227186301&utm_campaign=email-post-title&isFreemail=true&r=10irp6&triedRedirect=true&utm_medium=email",
+   "link_title": "Eric Morse: Mark Carney is using sport to send a message to Russia. We have been here before",
+   "text": "The history of Canadian Sports Boycotts.  Sounds boring, but I bet a few Canadians who are grey-haired or have been affected by one boycott or another will find it amusing; I did.  https://www.readtheline.ca/p/eric-morse-mark-carney-is-using-sport?utm_source=post-email-title&publication_id=70032&post_id=227186301&utm_campaign=email-post-title&isFreemail=true&r=10irp6&triedRedirect=true&utm_medium=email\n\n#cdnpoli #UkraineWar",
+   "url": "https://cosocial.ca/@timbray/117712036626222700",
+   "when": "2026-12-01T16:38:57.002000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117712481991162087": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117712481991162087",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "I know a lot of people hate Substack, and likewise Nate Silver, but here\u2019s a pice by Nate on the platform and the economics of newsletters generally, which I think would interest a lot of people who care about the future of publishing: \nhttps://www.natesilver.net/p/the-media-has-newsletter-envy?utm_source=post-email-title&publication_id=1198116&post_id=227271224&utm_campaign=email-post-title&isFreemail=false&r=wabr&triedRedirect=true&utm_medium=email",
+   "url": "https://cosocial.ca/@timbray/117712481991162087",
+   "when": "2026-12-01T18:32:12.727000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117713002888925398": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117713002888925398",
+   "kind": "mastodon",
+   "link": "https://www.arqbackup.com/",
+   "link_title": "Cloud backup software for Mac and Windows : Arq",
+   "text": "I use ArqBackup on my Mac, have praised it before. It was old enough that the backup save-set was mounted on an afs:// network volume, which as of Golden Gate no longer works (thanks, Apple).  It took some considerable gyrations to teach Arq the new location via smb:// but I got patient and thoughtful hand-holding from Arq support, a wonderful and rare experience these days.  \n\nhttps://www.arqbackup.com\n\n#Mac #backup",
+   "url": "https://cosocial.ca/@timbray/117713002888925398",
+   "when": "2026-12-01T20:44:41.002000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117717862578291049": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117717862578291049",
+   "kind": "mastodon",
+   "link": "https://blog.joinmastodon.org/2026/12/mastodon-5.0/",
+   "link_title": "Mastodon 5.0",
+   "text": "https://blog.joinmastodon.org/2026/12/mastodon-5.0/",
+   "url": "https://cosocial.ca/@timbray/117717862578291049",
+   "when": "2026-12-02T17:20:33.972000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117717896192788152": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117717896192788152",
+   "kind": "mastodon",
+   "link": "https://en.wikipedia.org/wiki/Carrington_Event",
+   "link_title": "Carrington Event - Wikipedia",
+   "text": "Q: Would a Carrington Event [1] initiate the Kessler Syndrome [2]?\n\n[1] https://en.wikipedia.org/wiki/Carrington_Event\n[2] https://en.wikipedia.org/wiki/Kessler_syndrome\n\n#satellites #kesslersyndrome",
+   "url": "https://cosocial.ca/@timbray/117717896192788152",
+   "when": "2026-12-02T17:29:06.893000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117720151400261096": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117720151400261096",
+   "kind": "mastodon",
+   "link": "https://words.filippo.io/nsa-advisory/",
+   "link_title": "What to Make of the NSA Advisory",
+   "text": "OK, having acknowledged I was gullible about the Anthropic arm-waving, I think this is worthy of attention: https://words.filippo.io/nsa-advisory/\n\nIt\u2019s a pity that we need this kind of Kremlinology but it\u2019s real news if Filippo\u2019s reading it right. He\u2019s pointing *sob* at some of my favorite algorithms.\n\n#cryptography",
+   "url": "https://cosocial.ca/@timbray/117720151400261096",
+   "when": "2026-12-03T03:02:38.630000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117723303186608675": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117723303186608675",
+   "kind": "mastodon",
+   "link": "https://www.nytimes.com/athletic/7831748/2026/12/02/mlb-lockout-players-union-accusations-lies/?source=user_shared_article&unlocked_article_code=1.VFE.nxhb.bp1MGFC9_ZWf&source=athletic_user_shared_gift_article_copylink&smid=url-share-ta",
+   "link_title": "\u2018We\u2019re being told lies\u2019: On Day 1 of lockout, MLB players question league\u2019s credibility",
+   "text": "I understand that many don\u2019t care about pro sports in general or #baseball in particular, and granted that this is a wrangle between billionaires and millionaires\u2026 I do love me a good big-money labor dispute, with fiery speeches and ferocious accusations coming from both sides: https://www.nytimes.com/athletic/7831748/2026/12/02/mlb-lockout-players-union-accusations-lies/?source=user_shared_article&unlocked_article_code=1.VFE.nxhb.bp1MGFC9_ZWf&source=athletic_user_shared_gift_article_copylink&smid=url-share-ta\n\nTl;dr: Owners want to cap salaries so they get more money (duh), players dead-set against it (duh), owners have instituted a \u201clockout\u201d, there may well be no #MLB season next year.",
+   "url": "https://cosocial.ca/@timbray/117723303186608675",
+   "when": "2026-12-03T16:24:11.072000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117723443487163872": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117723443487163872",
+   "kind": "mastodon",
+   "link": "https://www.nytimes.com/athletic/7834166/2026/12/03/mlb-lockout-reasons-salary-cap-the-windup/",
+   "link_title": "Three reasons owners want a salary cap, and why they\u2019re unjustified",
+   "text": "Oh, here\u2019s an excellent follow-up making it clear that the owners are a bunch of lying poltroons: https://www.nytimes.com/athletic/7834166/2026/12/03/mlb-lockout-reasons-salary-cap-the-windup/",
+   "url": "https://cosocial.ca/@timbray/117723443487163872",
+   "when": "2026-12-03T16:59:51.878000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117730230043048226": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117730230043048226",
+   "kind": "mastodon",
+   "link": "https://p256.we-have-a-problem.com/",
+   "link_title": "Is your key exchange post-quantum?",
+   "text": "I suppose everybody else is also posting this but just in case: https://p256.we-have-a-problem.com/",
+   "url": "https://cosocial.ca/@timbray/117730230043048226",
+   "when": "2026-12-04T21:45:46.511000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117730398829435198": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117730398829435198",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "I\u2019m curious; do you have a public-library card? (Including the mobile-app form).  \n\nIf you\u2019re curious too, please boost.\n\n#library",
+   "url": "https://cosocial.ca/@timbray/117730398829435198",
+   "when": "2026-12-04T22:28:41.991000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117732182662775664": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117732182662775664",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "CRQC stands for Cat Related Quantum Computing obvs\n#quantum",
+   "url": "https://cosocial.ca/@timbray/117732182662775664",
+   "when": "2026-12-05T06:02:21.122000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117737693090996772": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117737693090996772",
+   "kind": "mastodon",
+   "link": "https://www.concacaf.com/competitions/w-championship/news/canada-claims-its-third-w-championship-crown",
+   "link_title": "Canada claims its third W Championship crown | Concacaf",
+   "text": "Canadian Women\u2019s National Team takes home the North American championship: https://www.concacaf.com/competitions/w-championship/news/canada-claims-its-third-w-championship-crown\n\n#soccer #concacafw",
+   "url": "https://cosocial.ca/@timbray/117737693090996772",
+   "when": "2026-12-06T05:23:43.586000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117740727320027442": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117740727320027442",
+   "kind": "mastodon",
+   "link": "https://hackernoon.com/the-last-human-release-of-sqlite",
+   "link_title": "The Last Human Release of SQLite | HackerNoon",
+   "text": "Very thoughtful: https://hackernoon.com/the-last-human-release-of-sqlite\n\n#sqlite",
+   "url": "https://cosocial.ca/@timbray/117740727320027442",
+   "when": "2026-12-06T18:15:22.247000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117740776026075206": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117740776026075206",
+   "kind": "mastodon",
+   "link": "https://www.cbc.ca/news2/health/features/ratemyhospital/hospitalratings.html",
+   "link_title": "Canadian hospitals rated by CBC - CBC News",
+   "text": "[Update: The methodology piece is from 2013. The report card is un-dated. Grr.]: https://www.cbc.ca/news2/health/features/ratemyhospital/hospitalratings.html\n\nCanada has a single-payer system, fewer moving parts, so this sort of comparison is more likely to be useful.  Also for that reason, tagging it #cdnPoli \n\nOf the 3 hospitals that get our business (we\u2019re older, have kids with significant health issues), two get B\u2019s but VGH, Vancouver\u2019s biggest, gets a D.  If I were on the VGH Board I\u2019d be calling an emergency meeting.",
+   "url": "https://cosocial.ca/@timbray/117740776026075206",
+   "when": "2026-12-06T18:27:45.445000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117740894967024836": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117740894967024836",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "1. #AI products are good at finding bugs in code bases.\n2. They are currently mining the current code bases, representing decades of work, and reporting lots of bugs. Think of it as backlog clearing.\n3. The number of bugs is the global code base is finite.\n4. Eventually the flow of bug reports will deal only with new code and thus become much smaller and less stressful than the current clear-the-backlog mode.\n5. Thus, perhaps, a tractable steady state, eventually?",
+   "url": "https://cosocial.ca/@timbray/117740894967024836",
+   "when": "2026-12-06T18:58:00.442000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117746385578841567": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117746385578841567",
+   "kind": "mastodon",
+   "link": "https://www.tbray.org/ongoing/When/202x/2026/12/02/YouTube-Is-Abusive",
+   "link_title": "YouTube Is Abusive",
+   "text": "Eight years ago, the mobile YouTube app broke the \u201cBack\u201d button. I\u2019m still mad and had to get it off my chest, thus this petulant squeal of rage: https://www.tbray.org/ongoing/When/202x/2026/12/02/YouTube-Is-Abusive\n\n#YouTube #ui #google",
+   "url": "https://cosocial.ca/@timbray/117746385578841567",
+   "when": "2026-12-07T18:14:20.427000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117747249346490496": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117747249346490496",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "I've had this M2 MBP since 203 and in that time I've never once pushed it to audible and continuous fan noise.  Until this afternoon when I put a DVD in to rip\u2026 that puppy is cookin'",
+   "url": "https://cosocial.ca/@timbray/117747249346490496",
+   "when": "2026-12-07T21:54:00.469000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117757334718267899": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117757334718267899",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "It is absolutely shocking to me that the widely-rumored attack on Curve25519 hasn\u2019t leaked by now.  The guidance to migrate away from it comes from people whom I\u2019m inclined to trust, but I\u2019m dubious that asking for that trust is rational.  It seems axiomatic that any attack turned up by an LLM agent is by definition no longer a secret\u2026",
+   "url": "https://cosocial.ca/@timbray/117757334718267899",
+   "when": "2026-12-09T16:38:51.031000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117758055957699099": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117758055957699099",
+   "kind": "mastodon",
+   "link": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+   "link_title": "How Anthropic\u2019s AI Discovery Ignited a Race to Protect the Internet",
+   "text": "A few more crumbs here: https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+   "url": "https://cosocial.ca/@timbray/117758055957699099",
+   "when": "2026-12-09T19:42:16.266000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117766187223466065": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117766187223466065",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Congratulations to the peoples of #Israel on their promising new Prime Minister. Getting rid of Bibi won\u2019t solve any of the nation\u2019s problems but it\u2019s an absolutely necessary-but-not-sufficient first step. Don\u2019t underestimate Eisenkot\u2019s skill in pulling the transition off. Tbh my hope for good outcomes is very weak, but not zero.",
+   "url": "https://cosocial.ca/@timbray/117766187223466065",
+   "when": "2026-12-11T06:10:09.544000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117769527308301702": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117769527308301702",
+   "kind": "mastodon",
+   "link": "https://aws.amazon.com/step-functions/",
+   "link_title": "Workflow Orchestration - AWS Step Functions - AWS",
+   "text": "Went to the #AWS Step Functions 10th birthday celebration at the Vancouver office. Seems like yesterday. Absolutely astonishing numbers for customers & revenue and the variety of applications is sobering. Somehow, this is true despite the Amazon States Language (my baby) remaining somewhat unloved.\n\nGreat to see the folks, some retired or moved elsewhere, but some friendly faces still AWSing it.\n\n- https://aws.amazon.com/step-functions/\n- https://states-language.net",
+   "url": "https://cosocial.ca/@timbray/117769527308301702",
+   "when": "2026-12-11T20:19:35.194000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117776598106188110": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117776598106188110",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Here with 47,000 friends for the #MLS Western Conference Final featuring Vancouver's #whitecaps. Good fun.",
+   "url": "https://cosocial.ca/@timbray/117776598106188110",
+   "when": "2026-12-13T02:17:47.009000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117781507868784659": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117781507868784659",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "A little bird tells me that Whitecaps CEO Axel Schuster hosted new BC Premier Lorne Doerkson in the ownership suite at yesterday\u2019s #Whitecaps #MLS game.  Anything that keeps the Caps in Vancouver would probably involve the BC govt and should make me happy.  I\u2019m torn because I\u2019m also a progressive and dislike governments doing favors for franchise-owning billionaires.  Hmf.",
+   "url": "https://cosocial.ca/@timbray/117781507868784659",
+   "when": "2026-12-13T23:06:24.039000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117782911713238689": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117782911713238689",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "There\u2019s another trailer out. IYKYK.\n\n[Actually, found the trailer a little flat. Please AppleTV, don\u2019t fuck this up.]",
+   "url": "https://cosocial.ca/@timbray/117782911713238689",
+   "when": "2026-12-14T05:03:25.004000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117786025279654439": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117786025279654439",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "#Israel - What the man said.\n\nhttps://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/new-economy-minister-says-israel-cant-survive-sanctions-regime/000001a2-74f4-de8a-abe2-7cf4dabd0000",
+   "url": "https://cosocial.ca/@timbray/117786025279654439",
+   "when": "2026-12-14T18:15:14.268000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117786055567472699": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117786055567472699",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "RE: https://mastodon.social/@daringfireball/117786020610569574\n\nI installed this and it\u2019s absolutely ridiculous but irresistibly cute.",
+   "url": "https://cosocial.ca/@timbray/117786055567472699",
+   "when": "2026-12-14T18:22:56.418000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117797587847372565": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117797587847372565",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Latest XKCD wow. Brace for emotional impact.",
+   "url": "https://cosocial.ca/@timbray/117797587847372565",
+   "when": "2026-12-16T19:15:45.040000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117802809456043820": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117802809456043820",
+   "kind": "mastodon",
+   "link": "https://ftrain.com/aboard-the-ai-interface-mess",
+   "link_title": "The AI Interface Mess, by Paul Ford",
+   "text": "Paul Ford rains hellfire on a little-discussed aspect of the #AI world - the user interfaces: https://ftrain.com/aboard-the-ai-interface-mess",
+   "url": "https://cosocial.ca/@timbray/117802809456043820",
+   "when": "2026-12-17T17:23:40.462000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117803501215097899": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117803501215097899",
+   "kind": "mastodon",
+   "link": "https://www.youtube.com/watch?v=9XLiFdyejv8",
+   "link_title": "Why Dune: Part Three Needed to be Shot on 65mm Film",
+   "text": "This video, featuring Villeneuve and also the chief cinematographer of \u201cDune 3\u201d, is basically a commercial for Panavision technology, but it\u2019s still pretty interesting to hear how the professionals think about cameras and film: https://www.youtube.com/watch?v=9XLiFdyejv8",
+   "url": "https://cosocial.ca/@timbray/117803501215097899",
+   "when": "2026-12-17T20:19:35.866000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117808410383294809": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117808410383294809",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Today I\u2019m all excited because tonight I\u2019m going to the #MLS soccer final, Vancouver #Whitecaps hosting New England. I believe that in these dark times we should share the things that bring us joy, so here\u2019s a happy blast about the team and process players and game: https://www.tbray.org/ongoing/When/202x/2026/12/17/Caps-in-the-Cup",
+   "url": "https://cosocial.ca/@timbray/117808410383294809",
+   "when": "2026-12-18T17:08:03.833000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117808574213220736": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117808574213220736",
+   "kind": "mastodon",
+   "link": "https://talkingpointsmemo.com/news/a-neo-nazi-attack-on-a-mosque-brought-to-you-by-x-the-everything-app",
+   "link_title": "A Neo-Nazi Attack on a Mosque, Brought to You by X, the Everything App",
+   "text": "We already knew #X was a hate engine but OMG: https://talkingpointsmemo.com/news/a-neo-nazi-attack-on-a-mosque-brought-to-you-by-x-the-everything-app\n\nIf you\u2019re still posting there, GTFO.",
+   "url": "https://cosocial.ca/@timbray/117808574213220736",
+   "when": "2026-12-18T17:49:43.681000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117809288942128629": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117809288942128629",
+   "kind": "mastodon",
+   "link": "https://github.com/liam-roche/activitypub-public-content-expectations",
+   "link_title": "GitHub - liam-roche/activitypub-public-content-expectations: Explainer on expectations around opt-in and opt-out for public ActivityPub content",
+   "text": "Interesting and useful, but plenty more conversation needed: \u201cExpectations around opt-in and opt-out for public ActivityPub content\u201d\n\nhttps://github.com/liam-roche/activitypub-public-content-expectations",
+   "url": "https://cosocial.ca/@timbray/117809288942128629",
+   "when": "2026-12-18T20:51:29.573000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117810257467594855": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117810257467594855",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "#Vancouver is putting on truly miserable weather to welcome the crowds coming for the MLS Cup final. Oh well, it's nice and comfy inside.",
+   "url": "https://cosocial.ca/@timbray/117810257467594855",
+   "when": "2026-12-19T00:57:48.103000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117815229239857707": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117815229239857707",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "You are under observation.  #caturday",
+   "url": "https://cosocial.ca/@timbray/117815229239857707",
+   "when": "2026-12-19T22:02:11.329000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117819758071135720": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117819758071135720",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "RE: https://flipboard.social/@newsguyusa/117819061085252979\n\nYay! Now let\u2019s just ban the bastards nationwide. This is purposeful tearing away at the fabric of our society.",
+   "url": "https://cosocial.ca/@timbray/117819758071135720",
+   "when": "2026-12-20T17:13:55.804000+00:00",
+   "who": "Tim Bray"
+  },
+  "https://cosocial.ca/users/timbray/statuses/117819841689129149": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117819841689129149",
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "text": "Did NOT enjoy Dune 3.\n\nGlacially slow.\nActing wooden.\nKnife fights yawn.\nColor palette boring.\nDisbelief not suspended.\nVisual impact only moderate.\nClimactic wormfight in the desert incomprehensible.\nCentral freedom-for-Fremen plotline incomprehensible.\nSolo young man against Deathstar, it\u2019s been done. Was internally begging circles to overlap so we could get it over with.\n\nDecent soundtrack.\nNaked Guild Navigator cool.\n\n#Dune #cinema",
+   "url": "https://cosocial.ca/@timbray/117819841689129149",
+   "when": "2026-12-20T17:35:11.719000+00:00",
+   "who": "Tim Bray"
+  },
   "https://crawshaw.io/blog/agent-principal-agent": {
    "id": "https://crawshaw.io/blog/agent-principal-agent",
    "kind": "blog",
@@ -2828,7 +3238,47 @@
    "url": "https://www.elidedbranches.com/2026/05/guidelines-for-respectful-use-of-ai.html",
    "when": "2026-05-31T16:53:48.164000+00:00",
    "who": "Camille Fournier"
+  },
+  "https://www.tbray.org/ongoing/When/202x/2026/11/08/Long-Links": {
+   "id": "https://www.tbray.org/ongoing/When/202x/2026/11/08/Long-Links",
+   "kind": "blog",
+   "text": "Long Links (with Pangram)",
+   "url": "https://www.tbray.org/ongoing/When/202x/2026/11/08/Long-Links",
+   "when": "2026-11-08T20:00:00+00:00",
+   "who": "Tim Bray"
+  },
+  "https://www.tbray.org/ongoing/When/202x/2026/11/18/AI-Patterns": {
+   "id": "https://www.tbray.org/ongoing/When/202x/2026/11/18/AI-Patterns",
+   "kind": "blog",
+   "text": "Q4 2026 AI Patterns",
+   "url": "https://www.tbray.org/ongoing/When/202x/2026/11/18/AI-Patterns",
+   "when": "2026-11-18T20:00:00+00:00",
+   "who": "Tim Bray"
+  },
+  "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical": {
+   "id": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
+   "kind": "blog",
+   "text": "Can AI Be Made Ethical?",
+   "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
+   "when": "2026-11-24T20:00:00+00:00",
+   "who": "Tim Bray"
+  },
+  "https://www.tbray.org/ongoing/When/202x/2026/12/02/YouTube-Is-Abusive": {
+   "id": "https://www.tbray.org/ongoing/When/202x/2026/12/02/YouTube-Is-Abusive",
+   "kind": "blog",
+   "text": "YouTube Is Abusive",
+   "url": "https://www.tbray.org/ongoing/When/202x/2026/12/02/YouTube-Is-Abusive",
+   "when": "2026-12-02T20:00:00+00:00",
+   "who": "Tim Bray"
+  },
+  "https://www.tbray.org/ongoing/When/202x/2026/12/17/Caps-in-the-Cup": {
+   "id": "https://www.tbray.org/ongoing/When/202x/2026/12/17/Caps-in-the-Cup",
+   "kind": "blog",
+   "text": "Caps in the Cup",
+   "url": "https://www.tbray.org/ongoing/When/202x/2026/12/17/Caps-in-the-Cup",
+   "when": "2026-12-17T20:00:00+00:00",
+   "who": "Tim Bray"
   }
  },
- "updated": "2026-12-20T23:13:54.493107+00:00"
+ "updated": "2026-12-20T23:17:54.918737+00:00"
 }
