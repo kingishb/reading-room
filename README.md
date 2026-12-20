@@ -1,6 +1,6 @@
 # The Reading Room
 
-A static page that collects recent blog posts and Bluesky posts from the people listed in `sources.json`, with the Hacker News and Lobsters front pages alongside. A GitHub Action runs `build.py` hourly, saves new posts to `data/items.json`, and deploys the page to GitHub Pages at https://kingishb.github.io/reading-room/. Written by Claude; it uses only the Python standard library.
+A static page that collects recent blog, Bluesky and Mastodon posts from the people listed in `sources.json`, with the Hacker News and Lobsters front pages alongside. A GitHub Action runs `build.py` hourly, saves new posts to `data/items.json`, and deploys the page to GitHub Pages at https://kingishb.github.io/reading-room/. Written by Claude; it uses only the Python standard library.
 
 ## Build
 
