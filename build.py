@@ -6,12 +6,14 @@ public/index.html. Standard library only."""
 import html
 import json
 import re
+import shutil
 import sys
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -25,7 +27,7 @@ ATOM = "{http://www.w3.org/2005/Atom}"
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read()
 
@@ -68,10 +70,51 @@ def fetch_blog(person):
     return out
 
 
-def strip_html(s):
-    s = re.sub(r"</p>\s*<p>", "\n\n", s or "")
-    s = re.sub(r"<br\s*/?>", "\n", s)
-    return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
+class _Text(HTMLParser):
+    """Mastodon post HTML -> plain text plus [start, end, href] link spans."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out, self.links, self.open = [], [], None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "br":
+            self.out.append("\n")
+        elif tag == "p" and self.out:
+            self.out.append("\n\n")
+        elif tag == "a":
+            self.open = (len("".join(self.out)), dict(attrs).get("href"))
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self.open:
+            start, href = self.open
+            if href:
+                self.links.append([start, len("".join(self.out)), href])
+            self.open = None
+
+    def handle_data(self, data):
+        self.out.append(data)
+
+
+def mastodon_text(s):
+    p = _Text()
+    p.feed(s or "")
+    text = "".join(p.out)
+    lead = len(text) - len(text.lstrip())
+    return text.strip(), [[a - lead, b - lead, h] for a, b, h in p.links]
+
+
+def bsky_links(rec):
+    raw = rec.get("text", "").encode("utf-8")
+    out = []
+    for f in rec.get("facets") or []:
+        uri = next((x.get("uri") for x in f.get("features", []) if x.get("uri")), None)
+        i = f.get("index", {})
+        if uri and "byteStart" in i:
+            a = len(raw[: i["byteStart"]].decode("utf-8", "ignore"))
+            b = len(raw[: i["byteEnd"]].decode("utf-8", "ignore"))
+            out.append([a, b, uri])
+    return out
 
 
 def fetch_mastodon(person):
@@ -84,8 +127,9 @@ def fetch_mastodon(person):
         if not d:
             continue
         card = st.get("card") or {}
+        text, links = mastodon_text(st.get("content"))
         out.append({"id": st["uri"], "kind": "mastodon", "url": st.get("url") or st["uri"],
-                    "text": strip_html(st.get("content")),
+                    "text": text, "links": links,
                     "link": card.get("url"), "link_title": card.get("title"),
                     "when": d.isoformat()})
     return out
@@ -107,7 +151,7 @@ def fetch_bsky(person):
         if not d:
             continue
         out.append({"id": post["uri"], "kind": "bsky", "url": url,
-                    "text": rec.get("text", "").strip(),
+                    "text": rec.get("text", ""), "links": bsky_links(rec),
                     "link": ext.get("uri"), "link_title": ext.get("title"),
                     "when": d.isoformat()})
     return out
@@ -123,6 +167,13 @@ def fetch_hn():
              "url": h.get("url") or f"https://news.ycombinator.com/item?id={h['objectID']}",
              "comments": f"https://news.ycombinator.com/item?id={h['objectID']}",
              "points": h.get("points") or 0, "n": h.get("num_comments") or 0} for h in hits]
+
+
+def fetch_npr():
+    root = ET.fromstring(get("https://feeds.npr.org/1002/rss.xml"))  # NPR top stories
+    return [{"title": (e.findtext("title") or "").strip(), "url": (e.findtext("link") or "").strip(),
+             "when": (parse_date(e.findtext("pubDate")) or datetime.now(timezone.utc)).isoformat()}
+            for e in root.iter("item")][:FRONT_N]
 
 
 def fetch_lobsters():
@@ -162,7 +213,7 @@ def refresh():
     state["items"] = keep
     # front pages are a snapshot, not history
     state.setdefault("front", {})
-    for name, fn in (("Hacker News", fetch_hn), ("Lobsters", fetch_lobsters)):
+    for name, fn in (("Hacker News", fetch_hn), ("Lobsters", fetch_lobsters), ("NPR", fetch_npr)):
         try:
             state["front"][name] = fn()
         except Exception as e:
@@ -184,6 +235,28 @@ def slug(s):
     return "".join(c if c.isalnum() else "-" for c in s.lower()).strip("-")
 
 
+URL = re.compile(r"https?://[^\s<>\"']+[^\s<>\"'.,;:!?)]")
+
+
+def linkify(it, n):
+    """Escape post text, turning its links into <a> tags, clipped to n characters."""
+    text = it["text"]
+    links = it.get("links")
+    if links is None:
+        links = [[m.start(), m.end(), m.group()] for m in URL.finditer(text)]
+    cut = len(text) if len(text) <= n else n - 1
+    out, pos = [], 0
+    for a, b, href in sorted(links):
+        if a < pos or a >= cut or not href.startswith(("http://", "https://")):
+            continue
+        b = min(b, cut)
+        out.append(esc(text[pos:a]))
+        out.append(f'<a href="{esc(href)}">{esc(text[a:b])}</a>')
+        pos = b
+    out.append(esc(text[pos:cut]))
+    return ("".join(out) + ("…" if cut < len(text) else "")).strip()
+
+
 def clip(s, n):
     return s if len(s) <= n else s[: n - 1].rstrip() + "…"
 
@@ -196,7 +269,8 @@ def stamp(iso, fmt):
 def entry(it, color=None, short=False):
     tag = it["kind"]
     style = f' style="--c:{color}"' if color else ""
-    body = esc(clip(it["text"], 240 if short else 600)) or "<i>(no text)</i>"
+    n = 240 if short else 600
+    body = (esc(clip(it["text"], n)) if it["kind"] == "blog" else linkify(it, n)) or "<i>(no text)</i>"
     if it["kind"] == "blog":
         body = f'<a class="title" href="{esc(it["url"])}">{body}</a>'
     else:
@@ -249,12 +323,17 @@ def render(people, state):
     strip = "".join(f'<a class="tint" href="#{slug(p["name"])}" style="--c:{p["color"]}">{esc(p["name"].split(" (")[0])}</a>'
                     for p in people)
     front = []
-    for name, home in (("Hacker News", "https://news.ycombinator.com"), ("Lobsters", "https://lobste.rs")):
+    for name, home in (("Hacker News", "https://news.ycombinator.com"), ("Lobsters", "https://lobste.rs"),
+                       ("NPR", "https://www.npr.org")):
         rows = state.get("front", {}).get(name, [])
-        lis = "".join(
-            f'<li><a href="{esc(r["url"])}">{esc(r["title"])}</a> '
-            f'<span><a href="{esc(r["comments"])}">{r["points"]} pts · {r["n"]} comments</a>'
-            f'{" · " + esc(", ".join(r.get("tags", []))) if r.get("tags") else ""}</span></li>' for r in rows)
+        if name == "NPR":
+            lis = "".join(f'<li><a href="{esc(r["url"])}">{esc(r["title"])}</a> '
+                          f'<span>{stamp(r["when"], "ago")}</span></li>' for r in rows)
+        else:
+            lis = "".join(
+                f'<li><a href="{esc(r["url"])}">{esc(r["title"])}</a> '
+                f'<span><a href="{esc(r["comments"])}">{r["points"]} pts · {r["n"]} comments</a>'
+                f'{" · " + esc(", ".join(r.get("tags", []))) if r.get("tags") else ""}</span></li>' for r in rows)
         front.append(f'<h3><a href="{home}">{name}</a></h3><ol>{lis or "<li>unavailable</li>"}</ol>')
     return TEMPLATE.format(front="".join(front), strip=strip, updated=stamp(state["updated"], "time"), cards="\n".join(cards),
                            river="\n".join(river) or "<p>Quiet week.</p>", errs=errs, front_n=FRONT_N,
@@ -264,6 +343,9 @@ def render(people, state):
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Last 7 days</title>
 <meta name="claude:search" content="A personal reading index that gathers recent blog posts and Bluesky posts from a handful of writers. Each person gets a pastel square with their latest posts, followed by a day-by-day river of the last week. Pastel colours, plain Times New Roman, black borders, like a hand-made feed reader or planet page.">
 <style>
@@ -330,7 +412,7 @@ TEMPLATE = """<!DOCTYPE html>
 </div>
 <aside class="front" id="front">
 <h2>Front pages</h2>
-<p class="quiet">Right now, top {front_n} each.</p>
+<p class="quiet">As of the last update.</p>
 {front}
 </aside>
 </div>
@@ -360,5 +442,6 @@ TEMPLATE = """<!DOCTYPE html>
 if __name__ == "__main__":
     people, state = refresh()
     OUT.parent.mkdir(exist_ok=True)
+    shutil.copytree(ROOT / "static", OUT.parent, dirs_exist_ok=True)
     OUT.write_text(render(people, state))
     print(f"wrote {OUT} with {len(state['items'])} items, {len(state['errors'])} errors")
