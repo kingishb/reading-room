@@ -12,14 +12,14 @@
    {
     "comments": "https://news.ycombinator.com/item?id=50976255",
     "n": 566,
-    "points": 1321,
+    "points": 1327,
     "title": "Block Anthropic traffic from your websites",
     "url": "https://github.com/LEXUGE/robotic"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50975635",
     "n": 318,
-    "points": 623,
+    "points": 628,
     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
    },
@@ -33,14 +33,14 @@
    {
     "comments": "https://news.ycombinator.com/item?id=50975131",
     "n": 172,
-    "points": 383,
+    "points": 384,
     "title": "Show HN: A web browser for going down rabbit holes",
     "url": "https://news.ycombinator.com/item?id=50975131"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50977627",
-    "n": 702,
-    "points": 296,
+    "n": 716,
+    "points": 299,
     "title": "Ask HN: What are your predictions for 2027?",
     "url": "https://news.ycombinator.com/item?id=50977627"
    },
@@ -54,28 +54,28 @@
    {
     "comments": "https://news.ycombinator.com/item?id=50952276",
     "n": 36,
-    "points": 275,
+    "points": 277,
     "title": "Mistral 5 Architecture Notes",
     "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50980867",
-    "n": 63,
-    "points": 228,
+    "n": 66,
+    "points": 239,
     "title": "I got a live feed of everyone's Gemini chat titles",
     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50979897",
     "n": 46,
-    "points": 225,
+    "points": 226,
     "title": "3FS: High Performance Distributed Filesystem",
     "url": "https://github.com/deepseek-ai/3fs"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50975293",
-    "n": 36,
-    "points": 201,
+    "n": 37,
+    "points": 203,
     "title": "40C3 \u2013 Schedule Calendar",
     "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
    },
@@ -89,21 +89,21 @@
    {
     "comments": "https://news.ycombinator.com/item?id=50978800",
     "n": 66,
-    "points": 174,
+    "points": 175,
     "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
     "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50937697",
     "n": 59,
-    "points": 173,
+    "points": 175,
     "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
     "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50929628",
     "n": 19,
-    "points": 155,
+    "points": 156,
     "title": "The reconstructed Simula 1986 standard is now available",
     "url": "https://news.ycombinator.com/item?id=50929628"
    }
@@ -2430,5 +2430,5 @@
    "who": "Camille Fournier"
   }
  },
- "updated": "2026-12-20T23:06:02.216817+00:00"
+ "updated": "2026-12-20T23:08:35.268524+00:00"
 }
