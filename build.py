@@ -89,6 +89,25 @@ def fetch_bsky(person):
     return out
 
 
+FRONT_N = 15
+
+
+def fetch_hn():
+    data = json.loads(get("https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=50"))
+    hits = sorted(data["hits"], key=lambda h: h.get("points") or 0, reverse=True)[:FRONT_N]
+    return [{"title": h["title"],
+             "url": h.get("url") or f"https://news.ycombinator.com/item?id={h['objectID']}",
+             "comments": f"https://news.ycombinator.com/item?id={h['objectID']}",
+             "points": h.get("points") or 0, "n": h.get("num_comments") or 0} for h in hits]
+
+
+def fetch_lobsters():
+    data = json.loads(get("https://lobste.rs/hottest.json"))[:FRONT_N]
+    return [{"title": h["title"], "url": h.get("url") or h["comments_url"],
+             "comments": h["comments_url"], "points": h.get("score", 0),
+             "n": h.get("comment_count", 0), "tags": h.get("tags", [])} for h in data]
+
+
 def refresh():
     people = json.loads((ROOT / "sources.json").read_text())
     state = json.loads(STATE.read_text()) if STATE.exists() else {"items": {}, "errors": {}}
@@ -116,6 +135,14 @@ def refresh():
         elif parse_date(it["when"]) >= cutoff:
             keep[it["id"]] = it
     state["items"] = keep
+    # front pages are a snapshot, not history
+    state.setdefault("front", {})
+    for name, fn in (("Hacker News", fetch_hn), ("Lobsters", fetch_lobsters)):
+        try:
+            state["front"][name] = fn()
+        except Exception as e:
+            state["errors"][name] = str(e)[:200]
+            print(f"warn: {name}: {e}", file=sys.stderr)
     state["updated"] = datetime.now(timezone.utc).isoformat()
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(json.dumps(state, indent=1, sort_keys=True))
@@ -191,8 +218,16 @@ def render(people, state):
 
     strip = "".join(f'<a href="#{slug(p["name"])}" style="background:{p["color"]}">{esc(p["name"].split(" (")[0])}</a>'
                     for p in people)
-    return TEMPLATE.format(strip=strip, updated=stamp(state["updated"], "time"), cards="\n".join(cards),
-                           river="\n".join(river) or "<p>Quiet week.</p>", errs=errs,
+    front = []
+    for name, home in (("Hacker News", "https://news.ycombinator.com"), ("Lobsters", "https://lobste.rs")):
+        rows = state.get("front", {}).get(name, [])
+        lis = "".join(
+            f'<li><a href="{esc(r["url"])}">{esc(r["title"])}</a> '
+            f'<span><a href="{esc(r["comments"])}">{r["points"]} pts · {r["n"]} comments</a>'
+            f'{" · " + esc(", ".join(r.get("tags", []))) if r.get("tags") else ""}</span></li>' for r in rows)
+        front.append(f'<h3><a href="{home}">{name}</a></h3><ol>{lis or "<li>unavailable</li>"}</ol>')
+    return TEMPLATE.format(front="".join(front), strip=strip, updated=stamp(state["updated"], "time"), cards="\n".join(cards),
+                           river="\n".join(river) or "<p>Quiet week.</p>", errs=errs, front_n=FRONT_N,
                            days=RIVER_DAYS)
 
 
@@ -220,7 +255,14 @@ TEMPLATE = """<!DOCTYPE html>
   .meta {{ font-size: .75em; color: #444; font-variant: small-caps; letter-spacing: .03em; }}
   .meta a {{ color: #444; }}
   .ext {{ font-size: .85em; }}
-  .river {{ max-width: 820px; }}
+  .cols {{ display: grid; grid-template-columns: minmax(0, 820px) minmax(0, 1fr); gap: 36px; align-items: start; }}
+  @media (max-width: 1000px) {{ .cols {{ grid-template-columns: minmax(0, 1fr); }} }}
+  .front {{ font-size: .8em; color: #333; border: 1px solid #999; padding: .4em 1em 1em; margin-top: 1.2em; background: #f4f3ef; }}
+  .front h2 {{ font-size: 1.3em; margin: .3em 0 0; }}
+  .front h3 {{ font-style: normal; font-size: 1.15em; border-bottom: 1px solid #999; margin-top: 1em; }}
+  .front ol {{ padding-left: 1.6em; margin: .3em 0; }}
+  .front li {{ margin-bottom: .45em; }}
+  .front li span, .front li span a {{ display: block; font-size: .8em; color: #777; }}
   .quiet {{ color: #888; }}
   .errs {{ font-size: .75em; color: #666; margin-top: 2em; }}
   .strip {{ display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 1em; }}
@@ -233,8 +275,15 @@ TEMPLATE = """<!DOCTYPE html>
 <p>The last {days} days of everyone, newest first. Updated {updated}.</p>
 <nav class="strip">{strip}</nav>
 
+<div class="cols">
 <div class="river" id="river">
 {river}
+</div>
+<aside class="front" id="front">
+<h2>Front pages</h2>
+<p class="quiet">Right now, top {front_n} each.</p>
+{front}
+</aside>
 </div>
 
 <h2 class="by">By person</h2>

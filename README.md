@@ -21,6 +21,12 @@ No dependencies: Python 3 standard library only.
 If step 4 fails at "deploy", go to Settings → Environments → `github-pages` and
 make sure `main` is allowed to deploy (it is by default).
 
+## Front pages
+
+The grey "Front pages" column is a live snapshot of the top 15 stories on
+Hacker News (via its official Algolia API) and Lobsters, refreshed each run.
+It is not kept as history. Change `FRONT_N` in `build.py` to show more or fewer.
+
 ## Adding or changing people
 
 Edit `sources.json`. Each entry takes:
