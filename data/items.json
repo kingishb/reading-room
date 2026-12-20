@@ -112,7 +112,7 @@
    {
     "comments": "https://lobste.rs/s/r0swnt/adobe_must_die",
     "n": 22,
-    "points": 90,
+    "points": 92,
     "tags": [
      "finance",
      "law",
@@ -134,7 +134,7 @@
    },
    {
     "comments": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home",
-    "n": 1,
+    "n": 2,
     "points": 11,
     "tags": [
      "c",
@@ -146,7 +146,7 @@
    {
     "comments": "https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks",
     "n": 2,
-    "points": 31,
+    "points": 32,
     "tags": [
      "security"
     ],
@@ -189,7 +189,7 @@
    {
     "comments": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
     "n": 51,
-    "points": 48,
+    "points": 49,
     "tags": [
      "javascript",
      "web"
@@ -211,7 +211,7 @@
    {
     "comments": "https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind",
     "n": 43,
-    "points": 196,
+    "points": 197,
     "tags": [
      "a11y"
     ],
@@ -242,6 +242,18 @@
     "url": "https://johnlian.net/posts/wingdex/"
    },
    {
+    "comments": "https://lobste.rs/s/x1sqit/you_can_tell",
+    "n": 4,
+    "points": 11,
+    "tags": [
+     "ai",
+     "art",
+     "culture"
+    ],
+    "title": "You can tell",
+    "url": "https://asciipr0n.com/bonnie/art.html"
+   },
+   {
     "comments": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
     "n": 39,
     "points": 107,
@@ -251,18 +263,6 @@
     ],
     "title": "Three bugs in Anthropic's verified Rattle parser",
     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
-   },
-   {
-    "comments": "https://lobste.rs/s/x1sqit/you_can_tell",
-    "n": 4,
-    "points": 10,
-    "tags": [
-     "ai",
-     "art",
-     "culture"
-    ],
-    "title": "You can tell",
-    "url": "https://asciipr0n.com/bonnie/art.html"
    },
    {
     "comments": "https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified",
@@ -2430,5 +2430,5 @@
    "who": "Camille Fournier"
   }
  },
- "updated": "2026-12-20T22:59:50.021494+00:00"
+ "updated": "2026-12-20T23:03:18.873767+00:00"
 }
