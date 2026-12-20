@@ -1,13 +1,14 @@
 [
-  {"name": "Camille Fournier", "color": "#f6e3d4", "bsky": "skamille.themanagerswrath.com", "site": "https://www.elidedbranches.com", "feed": "https://www.elidedbranches.com/feeds/posts/default"},
-  {"name": "Liz Fong-Jones", "color": "#e6e0f3", "bsky": "lizthegrey.com", "site": "https://lizthegrey.com"},
-  {"name": "Avery Pennarun (apenwarr)", "color": "#dcebdc", "bsky": "apenwarr.ca", "site": "https://apenwarr.ca/log/", "feed": "https://apenwarr.ca/log/rss.php"},
-  {"name": "Steve Klabnik", "color": "#f3e9c6", "bsky": "steveklabnik.com", "site": "https://steveklabnik.com/writing", "feed": "https://steveklabnik.com/feed.xml"},
-  {"name": "Brad Fitzpatrick", "color": "#d9e7f0", "bsky": "bradfitz.com", "site": "https://bradfitz.com"},
-  {"name": "Russ Cox", "color": "#efdbe0", "bsky": "swtch.com", "site": "https://research.swtch.com", "feed": "https://research.swtch.com/feed.atom"},
-  {"name": "Jamelle Bouie", "color": "#e4ead2", "bsky": "jamellebouie.net", "site": "https://www.nytimes.com/by/jamelle-bouie"},
-  {"name": "Bryan Cantrill", "color": "#f0dfcf", "bsky": "bcantrill.bsky.social", "site": "https://bcantrill.dtrace.org", "feed": "https://bcantrill.dtrace.org/index.xml"},
-  {"name": "David Crawshaw", "color": "#dfe5ee", "bsky": "crawshaw.io", "site": "https://crawshaw.io", "feed": "https://crawshaw.io/atom.xml"},
-  {"name": "Simon Willison", "color": "#eae3d6", "bsky": "simonwillison.net", "site": "https://simonwillison.net", "feed": "https://simonwillison.net/atom/entries/"},
-  {"name": "David Beazley", "color": "#d5ebe7", "mastodon": "dabeaz@mastodon.social", "site": "https://www.dabeaz.com"}
+  {"name": "Camille Fournier", "color": "#f4c7a1", "bsky": "skamille.themanagerswrath.com", "site": "https://www.elidedbranches.com", "feed": "https://www.elidedbranches.com/feeds/posts/default"},
+  {"name": "Liz Fong-Jones", "color": "#cdbff0", "bsky": "lizthegrey.com", "site": "https://lizthegrey.com"},
+  {"name": "Avery Pennarun (apenwarr)", "color": "#b9dfb5", "bsky": "apenwarr.ca", "site": "https://apenwarr.ca/log/", "feed": "https://apenwarr.ca/log/rss.php"},
+  {"name": "Steve Klabnik", "color": "#f3dc8a", "bsky": "steveklabnik.com", "site": "https://steveklabnik.com/writing", "feed": "https://steveklabnik.com/feed.xml"},
+  {"name": "Brad Fitzpatrick", "color": "#b3d4ec", "bsky": "bradfitz.com", "site": "https://bradfitz.com"},
+  {"name": "Russ Cox", "color": "#f1b9c6", "bsky": "swtch.com", "site": "https://research.swtch.com", "feed": "https://research.swtch.com/feed.atom"},
+  {"name": "Jamelle Bouie", "color": "#d5e19b", "bsky": "jamellebouie.net", "site": "https://www.nytimes.com/by/jamelle-bouie"},
+  {"name": "Bryan Cantrill", "color": "#e9c19b", "bsky": "bcantrill.bsky.social", "site": "https://bcantrill.dtrace.org", "feed": "https://bcantrill.dtrace.org/index.xml"},
+  {"name": "David Crawshaw", "color": "#c3cbe8", "bsky": "crawshaw.io", "site": "https://crawshaw.io", "feed": "https://crawshaw.io/atom.xml"},
+  {"name": "Simon Willison", "color": "#ddd0b4", "bsky": "simonwillison.net", "site": "https://simonwillison.net", "feed": "https://simonwillison.net/atom/entries/"},
+  {"name": "David Beazley", "color": "#a9dcd3", "mastodon": "dabeaz@mastodon.social", "site": "https://www.dabeaz.com"},
+  {"name": "Tim Bray", "color": "#e8b7e0", "mastodon": "timbray@cosocial.ca", "site": "https://www.tbray.org/ongoing/", "feed": "https://www.tbray.org/ongoing/ongoing.atom"}
 ]

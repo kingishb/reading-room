@@ -264,11 +264,11 @@ def render(people, state):
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Reading Room</title>
-<meta name="claude:search" content="A personal reading index that gathers recent blog posts and Bluesky posts from a handful of writers. Each person gets a pastel square with their latest posts, followed by a day-by-day river of the last week. Plain Times New Roman, black borders, like a hand-made feed reader or planet page.">
+<title>Last 7 days</title>
+<meta name="claude:search" content="A personal reading index that gathers recent blog posts and Bluesky posts from a handful of writers. Each person gets a pastel square with their latest posts, followed by a day-by-day river of the last week. Pastel colours, plain Times New Roman, black borders, like a hand-made feed reader or planet page.">
 <style>
   :root {{ color-scheme: light dark; --bg: #fbfaf6; --ink: #1a1a1a; --line: #1a1a1a; --paper: #fffdf8;
-           --panel: #f4f3ef; --rule: #999; --front: #333; --mute: #444; --soft: #777; }}
+           --panel: #f4f3ef; --rule: #999; --front: #333; --mute: #333; --soft: #5f5f5f; }}
   @media (prefers-color-scheme: dark) {{
     :root {{ --bg: #1b1a18; --ink: #e8e3d8; --line: #8a8478; --paper: #24221f;
              --panel: #222120; --rule: #5c5850; --front: #d2ccbf; --mute: #b5afa2; --soft: #8f897d; }}
@@ -278,8 +278,7 @@ TEMPLATE = """<!DOCTYPE html>
   body {{ font-family: "Times New Roman", Times, serif; font-size: 21px; line-height: 1.35;
          background: var(--bg); color: var(--ink); margin: 0 auto; padding: 1.5em 1em 4em; max-width: 1200px; }}
   a {{ color: var(--ink); }}
-  h1 {{ font-size: 2.6em; font-weight: normal; margin: 0; }}
-  h1 + p {{ margin: .2em 0 1.5em; color: var(--mute); }}
+  .top {{ margin: 0 0 .8em; color: var(--mute); }}
   h2 {{ font-size: 1.35em; font-weight: normal; margin: 0 0 .1em; }}
   h3 {{ font-weight: normal; font-style: italic; font-size: 1.2em; margin: 1.2em 0 .4em; border-bottom: 1px solid var(--line); }}
   .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }}
@@ -313,8 +312,7 @@ TEMPLATE = """<!DOCTYPE html>
   .by {{ margin: 2.5em 0 .6em; border-bottom: 1px solid var(--line); }}
   @media (max-width: 600px) {{
     body {{ font-size: 19px; padding: 1em .8em 3em; }}
-    h1 {{ font-size: 2em; }}
-    h1 + p {{ margin-bottom: .8em; font-size: .9em; }}
+    .top {{ font-size: .9em; }}
     .strip {{ flex-wrap: nowrap; overflow-x: auto; margin: 0 -.8em .5em; padding: 0 .8em 6px; }}
     .strip a {{ flex: none; }}
     .meta .aka, .item:not(.card .item) .kind {{ display: none; }}
@@ -323,8 +321,7 @@ TEMPLATE = """<!DOCTYPE html>
   }}
 </style></head>
 <body>
-<h1>The Reading Room</h1>
-<p>The last {days} days of everyone, newest first. Updated {updated}.</p>
+<p class="top">The last {days} days, newest first. Updated {updated}.</p>
 <nav class="strip"><a class="jump" href="#front">Front pages ↓</a>{strip}</nav>
 
 <div class="cols">
