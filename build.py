@@ -335,7 +335,7 @@ def render(people, state):
                 f'<span><a href="{esc(r["comments"])}">{r["points"]} pts · {r["n"]} comments</a>'
                 f'{" · " + esc(", ".join(r.get("tags", []))) if r.get("tags") else ""}</span></li>' for r in rows)
         front.append(f'<h3><a href="{home}">{name}</a></h3><ol>{lis or "<li>unavailable</li>"}</ol>')
-    return TEMPLATE.format(front="".join(front), strip=strip, updated=stamp(state["updated"], "time"), cards="\n".join(cards),
+    return TEMPLATE.format(front="".join(front), strip=strip, updated=stamp(state["updated"], "time"), newest=stamp(items[0]["when"], "ago") if items else "never", cards="\n".join(cards),
                            river="\n".join(river) or "<p>Quiet week.</p>", errs=errs, front_n=FRONT_N,
                            days=RIVER_DAYS)
 
@@ -403,7 +403,7 @@ TEMPLATE = """<!DOCTYPE html>
   }}
 </style></head>
 <body>
-<p class="top">The last {days} days, newest first. Updated {updated}.</p>
+<p class="top">The last {days} days, newest first. Checked {updated}; newest post {newest}.</p>
 <nav class="strip"><a class="jump" href="#front">Front pages ↓</a>{strip}</nav>
 
 <div class="cols">
