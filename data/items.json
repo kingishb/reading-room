@@ -4,106 +4,106 @@
   "Hacker News": [
    {
     "comments": "https://news.ycombinator.com/item?id=50976255",
-    "n": 611,
-    "points": 1466,
+    "n": 619,
+    "points": 1542,
     "title": "Block Anthropic traffic from your websites",
     "url": "https://github.com/LEXUGE/robotic"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50983207",
-    "n": 298,
-    "points": 642,
+    "n": 618,
+    "points": 1266,
     "title": "Goodbye, Anthropic",
     "url": "https://verne.sh/goodbye-anthropic/"
    },
    {
+    "comments": "https://news.ycombinator.com/item?id=50978627",
+    "n": 714,
+    "points": 769,
+    "title": "It's already too late",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+   },
+   {
     "comments": "https://news.ycombinator.com/item?id=50980867",
-    "n": 171,
-    "points": 570,
+    "n": 187,
+    "points": 751,
     "title": "I got a live feed of everyone's Gemini chat titles",
     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50977627",
-    "n": 1006,
-    "points": 434,
+    "n": 1149,
+    "points": 550,
     "title": "Ask HN: What are your predictions for 2027?",
     "url": "https://news.ycombinator.com/item?id=50977627"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50952276",
-    "n": 49,
-    "points": 385,
-    "title": "Mistral 5 Architecture Notes",
-    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50945257",
-    "n": 117,
-    "points": 320,
-    "title": "We Still Need to Memorise",
-    "url": "https://www.dcaulfield.com/memorisation-chatgpt"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50983657",
-    "n": 91,
-    "points": 319,
-    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50983734",
-    "n": 155,
-    "points": 306,
-    "title": "Anthropic's developer backlash has officially broken a GitHub record",
-    "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50979897",
-    "n": 58,
-    "points": 274,
-    "title": "3FS: High Performance Distributed Filesystem",
-    "url": "https://github.com/deepseek-ai/3fs"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50975293",
-    "n": 44,
-    "points": 233,
-    "title": "40C3 \u2013 Schedule Calendar",
-    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=50984048",
-    "n": 45,
-    "points": 217,
+    "n": 106,
+    "points": 526,
     "title": "Anthropic to block Claude from being used to pretrain new AI models",
     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
    },
    {
+    "comments": "https://news.ycombinator.com/item?id=50983734",
+    "n": 209,
+    "points": 488,
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50952276",
+    "n": 52,
+    "points": 447,
+    "title": "Mistral 5 Architecture Notes",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50982847",
+    "n": 228,
+    "points": 263,
+    "title": "Unexpected goal drift during use of an internal model",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50984235",
+    "n": 127,
+    "points": 254,
+    "title": "EY study finds AI value is lost where work hasn\u2019t been redesigned",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50975293",
+    "n": 48,
+    "points": 252,
+    "title": "40C3 \u2013 Schedule Calendar",
+    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
+   },
+   {
     "comments": "https://news.ycombinator.com/item?id=50937697",
-    "n": 67,
-    "points": 197,
+    "n": 75,
+    "points": 213,
     "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
     "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50979750",
-    "n": 20,
-    "points": 178,
+    "n": 24,
+    "points": 210,
     "title": "A 17 year old macOS bug",
     "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50935846",
-    "n": 64,
-    "points": 164,
+    "n": 69,
+    "points": 196,
     "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
     "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50982994",
-    "n": 85,
-    "points": 151,
+    "n": 96,
+    "points": 189,
     "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
     "url": "https://www.petervijeh.com/projects/hacks-and-outages"
    }
@@ -111,8 +111,8 @@
   "Lobsters": [
    {
     "comments": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home",
-    "n": 3,
-    "points": 19,
+    "n": 4,
+    "points": 29,
     "tags": [
      "c",
      "programming"
@@ -121,20 +121,20 @@
     "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/"
    },
    {
-    "comments": "https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it",
-    "n": 4,
-    "points": 58,
+    "comments": "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh",
+    "n": 1,
+    "points": 20,
     "tags": [
-     "design",
-     "historical"
+     "release",
+     "security"
     ],
-    "title": "The idea was so cool, I just had to try it",
-    "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/"
+    "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+    "url": "https://words.filippo.io/yubikey-agent-pqc/"
    },
    {
     "comments": "https://lobste.rs/s/r0swnt/adobe_must_die",
-    "n": 25,
-    "points": 98,
+    "n": 29,
+    "points": 108,
     "tags": [
      "finance",
      "law",
@@ -144,9 +144,20 @@
     "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w"
    },
    {
+    "comments": "https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it",
+    "n": 4,
+    "points": 60,
+    "tags": [
+     "design",
+     "historical"
+    ],
+    "title": "The idea was so cool, I just had to try it",
+    "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/"
+   },
+   {
     "comments": "https://lobste.rs/s/prxzq7/17_year_old_macos_bug",
     "n": 1,
-    "points": 15,
+    "points": 20,
     "tags": [
      "c",
      "osdev"
@@ -156,8 +167,8 @@
    },
    {
     "comments": "https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks",
-    "n": 2,
-    "points": 38,
+    "n": 4,
+    "points": 42,
     "tags": [
      "security"
     ],
@@ -165,30 +176,9 @@
     "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593"
    },
    {
-    "comments": "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh",
-    "n": 0,
-    "points": 11,
-    "tags": [
-     "release",
-     "security"
-    ],
-    "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-    "url": "https://words.filippo.io/yubikey-agent-pqc/"
-   },
-   {
-    "comments": "https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version",
-    "n": 11,
-    "points": 30,
-    "tags": [
-     "ruby"
-    ],
-    "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-    "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
-   },
-   {
     "comments": "https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my",
-    "n": 0,
-    "points": 4,
+    "n": 1,
+    "points": 8,
     "tags": [
      "c++",
      "games",
@@ -199,9 +189,29 @@
     "url": "https://www.youtube.com/watch?v=vgLJN18-FWI"
    },
    {
+    "comments": "https://lobste.rs/s/v42p9p/pattern_matching_for_c_29",
+    "n": 2,
+    "points": 6,
+    "tags": [
+     "c++"
+    ],
+    "title": "Pattern Matching for C++29",
+    "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/"
+   },
+   {
+    "comments": "https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version",
+    "n": 11,
+    "points": 36,
+    "tags": [
+     "ruby"
+    ],
+    "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+    "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
+   },
+   {
     "comments": "https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb",
     "n": 0,
-    "points": 29,
+    "points": 34,
     "tags": [
      "assembly",
      "hardware",
@@ -211,31 +221,9 @@
     "url": "https://layle.me/posts/contentbomb/"
    },
    {
-    "comments": "https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with",
-    "n": 7,
-    "points": 5,
-    "tags": [
-     "design",
-     "linux"
-    ],
-    "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
-    "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling"
-   },
-   {
-    "comments": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
-    "n": 53,
-    "points": 51,
-    "tags": [
-     "javascript",
-     "web"
-    ],
-    "title": "Are we over Electron yet?",
-    "url": "https://areweoverelectronyet.com"
-   },
-   {
     "comments": "https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running",
-    "n": 3,
-    "points": 4,
+    "n": 7,
+    "points": 8,
     "tags": [
      "culture",
      "programming",
@@ -245,40 +233,60 @@
     "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore"
    },
    {
-    "comments": "https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind",
-    "n": 43,
-    "points": 206,
+    "comments": "https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with",
+    "n": 9,
+    "points": 6,
     "tags": [
-     "a11y"
+     "design",
+     "linux"
     ],
-    "title": "What code looks like when you're blind",
-    "url": "https://quin.fyi/posts/what-code-looks-like.html"
-   },
-   {
-    "comments": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving",
-    "n": 1,
-    "points": 36,
-    "tags": [
-     "art",
-     "hardware",
-     "historical"
-    ],
-    "title": "Brilliant Computer Chip Din\u00e9 Weaving",
-    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+    "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+    "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling"
    },
    {
     "comments": "https://lobste.rs/s/kwsiyu/invisible_prison",
     "n": 0,
-    "points": 1,
+    "points": 2,
     "tags": [
      "art",
      "video"
     ],
     "title": "The Invisible Prison",
     "url": "https://www.youtube.com/watch?v=8v0lqe8j58Y"
+   },
+   {
+    "comments": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
+    "n": 55,
+    "points": 51,
+    "tags": [
+     "javascript",
+     "web"
+    ],
+    "title": "Are we over Electron yet?",
+    "url": "https://areweoverelectronyet.com"
+   },
+   {
+    "comments": "https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind",
+    "n": 43,
+    "points": 208,
+    "tags": [
+     "a11y"
+    ],
+    "title": "What code looks like when you're blind",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html"
    }
   ],
   "NPR": [
+   {
+    "title": "Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92",
+    "url": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary",
+    "when": "2026-12-21T05:25:31+00:00"
+   },
+   {
+    "title": "Many Americans balk at AI in a new poll; Timoth\u00e9e Chalamet is right there with them",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+    "when": "2026-12-21T00:08:55+00:00"
+   },
    {
     "title": "The Bad Plus says goodbye after 27 years, on the stage where it all began",
     "url": "https://www.npr.org/2026/12/20/nx-s1-6080253/the-bad-plus-goodbye-dakota",
@@ -305,29 +313,19 @@
     "when": "2026-12-20T13:41:34+00:00"
    },
    {
-    "title": "What to know about Trump Accounts \u2014 and their $1,000 gift",
-    "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
     "when": "2026-12-20T10:00:00+00:00"
    },
    {
-    "title": "4 million Americans have no vote in Congress. Who represents them?",
-    "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "title": "What to know about Trump Accounts \u2014 and their $1,000 gift",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
     "when": "2026-12-20T10:00:00+00:00"
    },
    {
     "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
     "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
     "when": "2026-12-20T08:27:10+00:00"
-   },
-   {
-    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-    "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-    "when": "2026-12-20T06:27:11+00:00"
-   },
-   {
-    "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-    "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-    "when": "2026-12-20T00:38:41+00:00"
    }
   ]
  },
@@ -643,6 +641,19 @@
    "thread": false,
    "url": "https://bsky.app/profile/steveklabnik.com/post/3n55mogkn2c2j",
    "when": "2026-12-21T03:43:22.196000+00:00",
+   "who": "Steve Klabnik"
+  },
+  "at://did:plc:3danwc67lo7obz2fmdg6jxcr/app.bsky.feed.post/3n55suqzv222j": {
+   "id": "at://did:plc:3danwc67lo7obz2fmdg6jxcr/app.bsky.feed.post/3n55suqzv222j",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "I\u2019m baaaaaaack",
+   "thread": true,
+   "url": "https://bsky.app/profile/steveklabnik.com/post/3n55suqzv222j",
+   "when": "2026-12-21T05:34:16.960000+00:00",
    "who": "Steve Klabnik"
   },
   "at://did:plc:7dudjk2uag3q4wb7l6vfe5yk/app.bsky.feed.post/3n43kcqsfo22u": {
@@ -2196,6 +2207,19 @@
    "when": "2026-12-20T20:58:31.121000+00:00",
    "who": "Liz Fong-Jones"
   },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n55tr7lvzs2n": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n55tr7lvzs2n",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "in the PARANOIA RPG, every player character is a mutant and a secret society member yet is as a Troubleshooter sworn to destroy mutants and secret society members...",
+   "thread": false,
+   "url": "https://bsky.app/profile/lizthegrey.com/post/3n55tr7lvzs2n",
+   "when": "2026-12-21T05:50:11.755000+00:00",
+   "who": "Liz Fong-Jones"
+  },
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2k4j57tg22m": {
    "id": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2k4j57tg22m",
    "kind": "bsky",
@@ -3016,6 +3040,38 @@
    "thread": true,
    "url": "https://bsky.app/profile/simonwillison.net/post/3n55bs2obis2c",
    "when": "2026-12-21T00:28:32.790000+00:00",
+   "who": "Simon Willison"
+  },
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e": {
+   "id": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://ey.com",
+   "link_title": "EY US - Home | Building a better working world",
+   "links": [
+    [
+     84,
+     90,
+     "https://ey.com"
+    ]
+   ],
+   "text": "TIL Ernst & Young call themselves \"EY\" these days - after I landed on an article on ey.com and then spent five minutes hunting around trying to figure out if that was a company with any kind of a reputation\n\nEven their \"About\" page didn't help",
+   "thread": false,
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n55qchksac2e",
+   "when": "2026-12-21T04:48:15.566000+00:00",
+   "who": "Simon Willison"
+  },
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qd4zlrk2e": {
+   "id": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qd4zlrk2e",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "... and apparently they rebranded in 2013, so my knowledge of the Big Four brand identities is 13 years out of date",
+   "thread": true,
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n55qd4zlrk2e",
+   "when": "2026-12-21T04:48:38.071000+00:00",
    "who": "Simon Willison"
   },
   "at://did:plc:nvfposmpmhegtyvhbs75s3pw/app.bsky.feed.post/3n4gqb3j7bc2q": {
@@ -5642,5 +5698,5 @@
    "who": "Tim Bray"
   }
  },
- "updated": "2026-12-21T04:38:42.935681+00:00"
+ "updated": "2026-12-21T08:57:24.230431+00:00"
 }
