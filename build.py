@@ -136,7 +136,7 @@ def fetch_mastodon(person):
 
 
 def fetch_bsky(person):
-    q = urllib.parse.urlencode({"actor": person["bsky"], "filter": "posts_no_replies", "limit": 40})
+    q = urllib.parse.urlencode({"actor": person["bsky"], "filter": "posts_and_author_threads", "limit": 40})
     data = json.loads(get(f"{BSKY}?{q}"))
     out = []
     for item in data.get("feed", []):
@@ -151,7 +151,7 @@ def fetch_bsky(person):
         if not d:
             continue
         out.append({"id": post["uri"], "kind": "bsky", "url": url,
-                    "text": rec.get("text", ""), "links": bsky_links(rec),
+                    "text": rec.get("text", ""), "links": bsky_links(rec), "thread": bool(rec.get("reply")),
                     "link": ext.get("uri"), "link_title": ext.get("title"),
                     "when": d.isoformat()})
     return out
@@ -280,7 +280,7 @@ def entry(it, color=None, short=False):
     name, _, aka = it["who"].partition(" (")
     aka = f' <span class="aka">({esc(aka)}</span>' if aka else ""
     who = "" if short else f'<b>{esc(name)}{aka}</b> · '
-    return (f'<div class="item {tag}{" tint" if color else ""}"{style}><div class="meta">{who}<span class="kind">{tag} · </span>'
+    return (f'<div class="item {tag}{" tint" if color else ""}"{style}><div class="meta">{who}<span class="kind">{tag}{" thread" if it.get("thread") else ""} · </span>'
             f'<a href="{esc(it["url"])}">{stamp(it["when"], "time")}</a></div>{body}</div>')
 
 
