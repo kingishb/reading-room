@@ -104,6 +104,25 @@ def mastodon_text(s):
     return text.strip(), [[a - lead, b - lead, h] for a, b, h in p.links]
 
 
+def bsky_images(embed):
+    e = embed or {}
+    if "recordWithMedia" in e.get("$type", ""):
+        e = e.get("media") or {}
+    t = e.get("$type", "")
+    if "images" in t:
+        return [{"thumb": i["thumb"], "full": i.get("fullsize") or i["thumb"], "alt": i.get("alt", "")}
+                for i in e.get("images", []) if i.get("thumb")]
+    if "video" in t and e.get("thumbnail"):
+        return [{"thumb": e["thumbnail"], "full": None, "alt": e.get("alt", ""), "video": True}]
+    return []
+
+
+def mastodon_images(st):
+    return [{"thumb": m["preview_url"], "full": m.get("url"), "alt": m.get("description") or "",
+             "video": m.get("type") != "image"}
+            for m in st.get("media_attachments", []) if m.get("preview_url")]
+
+
 def bsky_links(rec):
     raw = rec.get("text", "").encode("utf-8")
     out = []
@@ -129,7 +148,7 @@ def fetch_mastodon(person):
         card = st.get("card") or {}
         text, links = mastodon_text(st.get("content"))
         out.append({"id": st["uri"], "kind": "mastodon", "url": st.get("url") or st["uri"],
-                    "text": text, "links": links,
+                    "text": text, "links": links, "images": mastodon_images(st),
                     "link": card.get("url"), "link_title": card.get("title"),
                     "when": d.isoformat()})
     return out
@@ -152,6 +171,7 @@ def fetch_bsky(person):
             continue
         out.append({"id": post["uri"], "kind": "bsky", "url": url,
                     "text": rec.get("text", ""), "links": bsky_links(rec), "thread": bool(rec.get("reply")),
+                    "images": bsky_images(post.get("embed")),
                     "link": ext.get("uri"), "link_title": ext.get("title"),
                     "when": d.isoformat()})
     return out
@@ -275,6 +295,11 @@ def entry(it, color=None, short=False):
         body = f'<a class="title" href="{esc(it["url"])}">{body}</a>'
     else:
         body = f'<p>{body}</p>'
+        imgs = (it.get("images") or [])[: 1 if short else 4]
+        if imgs:
+            body += f'<div class="imgs{" one" if len(imgs) == 1 else ""}">' + "".join(
+                f'<a{" class=vid" if im.get("video") else ""} href="{esc(im.get("full") or it["url"])}">'
+                f'<img src="{esc(im["thumb"])}" alt="{esc(im.get("alt"))}" loading="lazy"></a>' for im in imgs) + "</div>"
         if it.get("link"):
             body += f'<p class="ext">↳ <a href="{esc(it["link"])}">{esc(clip(it.get("link_title") or it["link"], 90))}</a></p>'
     name, _, aka = it["who"].partition(" (")
@@ -373,6 +398,14 @@ TEMPLATE = """<!DOCTYPE html>
   .item.blog {{ border-width: 2px; }}
   .meta {{ font-size: .75em; color: var(--mute); font-variant: small-caps; letter-spacing: .03em; }}
   .meta a {{ color: var(--mute); }}
+  .imgs {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 6px; margin: .45em 0 .2em; }}
+  .imgs a {{ position: relative; display: block; }}
+  .imgs img {{ display: block; width: 100%; height: 220px; object-fit: cover; border: 1px solid var(--line); background: var(--paper); }}
+  .imgs.one {{ grid-template-columns: minmax(0, 1fr); }}
+  .imgs.one img {{ width: auto; max-width: 100%; height: auto; max-height: 460px; object-fit: contain; }}
+  .card .imgs img {{ height: auto; max-height: 200px; }}
+  .imgs a.vid::after {{ content: "▶ video"; position: absolute; left: 6px; bottom: 6px; font-size: .7em; padding: 0 .35em;
+                        background: var(--bg); color: var(--ink); border: 1px solid var(--line); }}
   .ext {{ font-size: .85em; }}
   .cols {{ display: grid; grid-template-columns: minmax(0, 820px) minmax(0, 1fr); gap: 36px; align-items: start; }}
   .strip a.jump {{ display: none; background: var(--panel); border-color: var(--rule); }}
@@ -385,7 +418,8 @@ TEMPLATE = """<!DOCTYPE html>
   .front h3 {{ font-style: normal; font-size: 1.15em; border-bottom: 1px solid var(--rule); margin-top: 1em; }}
   .front ol {{ padding-left: 1.6em; margin: .3em 0; }}
   .front li {{ margin-bottom: .45em; }}
-  .front li span, .front li span a {{ display: block; font-size: .8em; color: var(--soft); }}
+  .front li span {{ display: block; font-size: .8em; color: var(--soft); }}
+  .front li span a {{ color: var(--soft); }}
   .quiet {{ color: var(--soft); }}
   .errs {{ font-size: .75em; color: var(--soft); margin-top: 2em; }}
   .strip {{ display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 1em; }}
