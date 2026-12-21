@@ -4,115 +4,115 @@
   "Hacker News": [
    {
     "comments": "https://news.ycombinator.com/item?id=50976255",
-    "n": 601,
-    "points": 1388,
+    "n": 602,
+    "points": 1399,
     "title": "Block Anthropic traffic from your websites",
     "url": "https://github.com/LEXUGE/robotic"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50975635",
-    "n": 339,
-    "points": 676,
-    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50974454",
-    "n": 140,
-    "points": 544,
-    "title": "TypeScript's new Content Mapper API is a big deal",
-    "url": "https://colinhacks.com/essays/typescript-content-mappers"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=50980867",
-    "n": 141,
-    "points": 449,
+    "n": 153,
+    "points": 483,
     "title": "I got a live feed of everyone's Gemini chat titles",
     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50975131",
-    "n": 188,
-    "points": 416,
+    "n": 190,
+    "points": 426,
     "title": "Show HN: A web browser for going down rabbit holes",
     "url": "https://news.ycombinator.com/item?id=50975131"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50977627",
-    "n": 892,
-    "points": 378,
+    "n": 925,
+    "points": 393,
     "title": "Ask HN: What are your predictions for 2027?",
     "url": "https://news.ycombinator.com/item?id=50977627"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50952276",
     "n": 45,
-    "points": 342,
+    "points": 353,
     "title": "Mistral 5 Architecture Notes",
     "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50945257",
-    "n": 115,
-    "points": 308,
+    "n": 116,
+    "points": 309,
     "title": "We Still Need to Memorise",
     "url": "https://www.dcaulfield.com/memorisation-chatgpt"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50979897",
-    "n": 52,
-    "points": 251,
+    "n": 54,
+    "points": 255,
     "title": "3FS: High Performance Distributed Filesystem",
     "url": "https://github.com/deepseek-ai/3fs"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50975293",
-    "n": 40,
-    "points": 223,
+    "n": 41,
+    "points": 226,
     "title": "40C3 \u2013 Schedule Calendar",
     "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50978800",
-    "n": 72,
-    "points": 216,
-    "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-    "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=50939404",
-    "n": 63,
-    "points": 207,
+    "n": 65,
+    "points": 208,
     "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
     "url": "https://mightycamera.com/pro"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50937697",
-    "n": 62,
-    "points": 189,
+    "n": 64,
+    "points": 190,
     "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
     "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50929628",
-    "n": 21,
-    "points": 164,
-    "title": "The reconstructed Simula 1986 standard is now available",
-    "url": "https://news.ycombinator.com/item?id=50929628"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=50979750",
     "n": 19,
-    "points": 149,
+    "points": 154,
     "title": "A 17 year old macOS bug",
     "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50935846",
+    "n": 50,
+    "points": 144,
+    "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+    "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50982994",
+    "n": 73,
+    "points": 127,
+    "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
+    "url": "https://www.petervijeh.com/projects/hacks-and-outages"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50965179",
+    "n": 15,
+    "points": 121,
+    "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+    "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50979538",
+    "n": 19,
+    "points": 115,
+    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+    "url": "https://luxir.org/"
    }
   ],
   "Lobsters": [
    {
     "comments": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home",
     "n": 3,
-    "points": 16,
+    "points": 17,
     "tags": [
      "c",
      "programming"
@@ -146,7 +146,7 @@
    {
     "comments": "https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks",
     "n": 2,
-    "points": 35,
+    "points": 37,
     "tags": [
      "security"
     ],
@@ -156,7 +156,7 @@
    {
     "comments": "https://lobste.rs/s/prxzq7/17_year_old_macos_bug",
     "n": 1,
-    "points": 11,
+    "points": 12,
     "tags": [
      "c",
      "osdev"
@@ -180,7 +180,7 @@
    {
     "comments": "https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version",
     "n": 11,
-    "points": 26,
+    "points": 27,
     "tags": [
      "ruby"
     ],
@@ -200,6 +200,17 @@
     "url": "https://layle.me/posts/contentbomb/"
    },
    {
+    "comments": "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh",
+    "n": 0,
+    "points": 3,
+    "tags": [
+     "release",
+     "security"
+    ],
+    "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+    "url": "https://words.filippo.io/yubikey-agent-pqc/"
+   },
+   {
     "comments": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
     "n": 53,
     "points": 51,
@@ -211,20 +222,9 @@
     "url": "https://areweoverelectronyet.com"
    },
    {
-    "comments": "https://lobste.rs/s/dqpj18/built_it_own_it",
-    "n": 0,
-    "points": 9,
-    "tags": [
-     "ai",
-     "culture"
-    ],
-    "title": "Built it, own it",
-    "url": "https://carette.xyz/posts/one_project_all_responsible/"
-   },
-   {
     "comments": "https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with",
-    "n": 3,
-    "points": 3,
+    "n": 4,
+    "points": 4,
     "tags": [
      "design",
      "linux"
@@ -235,24 +235,12 @@
    {
     "comments": "https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind",
     "n": 43,
-    "points": 202,
+    "points": 203,
     "tags": [
      "a11y"
     ],
     "title": "What code looks like when you're blind",
     "url": "https://quin.fyi/posts/what-code-looks-like.html"
-   },
-   {
-    "comments": "https://lobste.rs/s/x1sqit/you_can_tell",
-    "n": 7,
-    "points": 15,
-    "tags": [
-     "ai",
-     "art",
-     "culture"
-    ],
-    "title": "You can tell",
-    "url": "https://asciipr0n.com/bonnie/art.html"
    },
    {
     "comments": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving",
@@ -276,6 +264,17 @@
     ],
     "title": "Is this a pigeon? (\u00d7300)",
     "url": "https://johnlian.net/posts/wingdex/"
+   },
+   {
+    "comments": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
+    "n": 39,
+    "points": 108,
+    "tags": [
+     "compilers",
+     "formalmethods"
+    ],
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
    }
   ],
   "NPR": [
@@ -305,13 +304,13 @@
     "when": "2026-12-20T13:41:34+00:00"
    },
    {
-    "title": "4 million Americans have no vote in Congress. Who represents them?",
-    "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "title": "What to know about Trump Accounts \u2014 and their $1,000 gift",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
     "when": "2026-12-20T10:00:00+00:00"
    },
    {
-    "title": "What to know about Trump Accounts \u2014 and their $1,000 gift",
-    "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
     "when": "2026-12-20T10:00:00+00:00"
    },
    {
@@ -4329,5 +4328,5 @@
    "who": "Tim Bray"
   }
  },
- "updated": "2026-12-21T01:33:55.598923+00:00"
+ "updated": "2026-12-21T02:08:18.176148+00:00"
 }
