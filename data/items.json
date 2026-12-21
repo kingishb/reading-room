@@ -3,116 +3,127 @@
  "front": {
   "Hacker News": [
    {
-    "comments": "https://news.ycombinator.com/item?id=50968353",
-    "n": 541,
-    "points": 1808,
-    "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
-    "url": "https://news.ycombinator.com/item?id=50968353"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=50976255",
-    "n": 568,
-    "points": 1339,
+    "n": 601,
+    "points": 1388,
     "title": "Block Anthropic traffic from your websites",
     "url": "https://github.com/LEXUGE/robotic"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50975635",
-    "n": 319,
-    "points": 631,
+    "n": 339,
+    "points": 676,
     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50974454",
-    "n": 136,
-    "points": 525,
+    "n": 140,
+    "points": 544,
     "title": "TypeScript's new Content Mapper API is a big deal",
     "url": "https://colinhacks.com/essays/typescript-content-mappers"
    },
    {
+    "comments": "https://news.ycombinator.com/item?id=50980867",
+    "n": 141,
+    "points": 449,
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+   },
+   {
     "comments": "https://news.ycombinator.com/item?id=50975131",
-    "n": 172,
-    "points": 389,
+    "n": 188,
+    "points": 416,
     "title": "Show HN: A web browser for going down rabbit holes",
     "url": "https://news.ycombinator.com/item?id=50975131"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50977627",
-    "n": 740,
-    "points": 311,
+    "n": 892,
+    "points": 378,
     "title": "Ask HN: What are your predictions for 2027?",
     "url": "https://news.ycombinator.com/item?id=50977627"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50945257",
-    "n": 109,
-    "points": 289,
-    "title": "We Still Need to Memorise",
-    "url": "https://www.dcaulfield.com/memorisation-chatgpt"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=50952276",
-    "n": 38,
-    "points": 286,
+    "n": 45,
+    "points": 342,
     "title": "Mistral 5 Architecture Notes",
     "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50980867",
-    "n": 74,
-    "points": 263,
-    "title": "I got a live feed of everyone's Gemini chat titles",
-    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    "comments": "https://news.ycombinator.com/item?id=50945257",
+    "n": 115,
+    "points": 308,
+    "title": "We Still Need to Memorise",
+    "url": "https://www.dcaulfield.com/memorisation-chatgpt"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50979897",
-    "n": 47,
-    "points": 227,
+    "n": 52,
+    "points": 251,
     "title": "3FS: High Performance Distributed Filesystem",
     "url": "https://github.com/deepseek-ai/3fs"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50975293",
-    "n": 38,
-    "points": 207,
+    "n": 40,
+    "points": 223,
     "title": "40C3 \u2013 Schedule Calendar",
     "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50939404",
-    "n": 60,
-    "points": 194,
-    "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-    "url": "https://mightycamera.com/pro"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=50978800",
-    "n": 67,
-    "points": 184,
+    "n": 72,
+    "points": 216,
     "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
     "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
    },
    {
+    "comments": "https://news.ycombinator.com/item?id=50939404",
+    "n": 63,
+    "points": 207,
+    "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+    "url": "https://mightycamera.com/pro"
+   },
+   {
     "comments": "https://news.ycombinator.com/item?id=50937697",
-    "n": 60,
-    "points": 177,
+    "n": 62,
+    "points": 189,
     "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
     "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50929628",
-    "n": 19,
-    "points": 157,
+    "n": 21,
+    "points": 164,
     "title": "The reconstructed Simula 1986 standard is now available",
     "url": "https://news.ycombinator.com/item?id=50929628"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50979750",
+    "n": 19,
+    "points": 149,
+    "title": "A 17 year old macOS bug",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
    }
   ],
   "Lobsters": [
    {
+    "comments": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home",
+    "n": 3,
+    "points": 16,
+    "tags": [
+     "c",
+     "programming"
+    ],
+    "title": "We have protobuf at home",
+    "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/"
+   },
+   {
     "comments": "https://lobste.rs/s/r0swnt/adobe_must_die",
-    "n": 23,
-    "points": 92,
+    "n": 24,
+    "points": 94,
     "tags": [
      "finance",
      "law",
@@ -124,7 +135,7 @@
    {
     "comments": "https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it",
     "n": 4,
-    "points": 51,
+    "points": 55,
     "tags": [
      "design",
      "historical"
@@ -133,20 +144,9 @@
     "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/"
    },
    {
-    "comments": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home",
-    "n": 2,
-    "points": 11,
-    "tags": [
-     "c",
-     "programming"
-    ],
-    "title": "We have protobuf at home",
-    "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/"
-   },
-   {
     "comments": "https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks",
     "n": 2,
-    "points": 32,
+    "points": 35,
     "tags": [
      "security"
     ],
@@ -156,7 +156,7 @@
    {
     "comments": "https://lobste.rs/s/prxzq7/17_year_old_macos_bug",
     "n": 1,
-    "points": 8,
+    "points": 11,
     "tags": [
      "c",
      "osdev"
@@ -165,9 +165,22 @@
     "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
    },
    {
+    "comments": "https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my",
+    "n": 0,
+    "points": 4,
+    "tags": [
+     "c++",
+     "games",
+     "graphics",
+     "video"
+    ],
+    "title": "How I made a custom game engine and released my first indie game",
+    "url": "https://www.youtube.com/watch?v=vgLJN18-FWI"
+   },
+   {
     "comments": "https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version",
-    "n": 12,
-    "points": 23,
+    "n": 11,
+    "points": 26,
     "tags": [
      "ruby"
     ],
@@ -177,7 +190,7 @@
    {
     "comments": "https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb",
     "n": 0,
-    "points": 25,
+    "points": 26,
     "tags": [
      "assembly",
      "hardware",
@@ -188,8 +201,8 @@
    },
    {
     "comments": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
-    "n": 51,
-    "points": 49,
+    "n": 53,
+    "points": 51,
     "tags": [
      "javascript",
      "web"
@@ -200,7 +213,7 @@
    {
     "comments": "https://lobste.rs/s/dqpj18/built_it_own_it",
     "n": 0,
-    "points": 8,
+    "points": 9,
     "tags": [
      "ai",
      "culture"
@@ -209,9 +222,20 @@
     "url": "https://carette.xyz/posts/one_project_all_responsible/"
    },
    {
+    "comments": "https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with",
+    "n": 3,
+    "points": 3,
+    "tags": [
+     "design",
+     "linux"
+    ],
+    "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+    "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling"
+   },
+   {
     "comments": "https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind",
     "n": 43,
-    "points": 198,
+    "points": 202,
     "tags": [
      "a11y"
     ],
@@ -219,9 +243,21 @@
     "url": "https://quin.fyi/posts/what-code-looks-like.html"
    },
    {
+    "comments": "https://lobste.rs/s/x1sqit/you_can_tell",
+    "n": 7,
+    "points": 15,
+    "tags": [
+     "ai",
+     "art",
+     "culture"
+    ],
+    "title": "You can tell",
+    "url": "https://asciipr0n.com/bonnie/art.html"
+   },
+   {
     "comments": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving",
     "n": 1,
-    "points": 35,
+    "points": 36,
     "tags": [
      "art",
      "hardware",
@@ -233,47 +269,13 @@
    {
     "comments": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
     "n": 1,
-    "points": 22,
+    "points": 23,
     "tags": [
      "ai",
      "mobile"
     ],
     "title": "Is this a pigeon? (\u00d7300)",
     "url": "https://johnlian.net/posts/wingdex/"
-   },
-   {
-    "comments": "https://lobste.rs/s/x1sqit/you_can_tell",
-    "n": 6,
-    "points": 11,
-    "tags": [
-     "ai",
-     "art",
-     "culture"
-    ],
-    "title": "You can tell",
-    "url": "https://asciipr0n.com/bonnie/art.html"
-   },
-   {
-    "comments": "https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with",
-    "n": 1,
-    "points": 3,
-    "tags": [
-     "design",
-     "linux"
-    ],
-    "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
-    "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling"
-   },
-   {
-    "comments": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
-    "n": 39,
-    "points": 108,
-    "tags": [
-     "compilers",
-     "formalmethods"
-    ],
-    "title": "Three bugs in Anthropic's verified Rattle parser",
-    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
    }
   ],
   "NPR": [
@@ -303,13 +305,13 @@
     "when": "2026-12-20T13:41:34+00:00"
    },
    {
-    "title": "What to know about Trump Accounts \u2014 and their $1,000 gift",
-    "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
     "when": "2026-12-20T10:00:00+00:00"
    },
    {
-    "title": "4 million Americans have no vote in Congress. Who represents them?",
-    "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "title": "What to know about Trump Accounts \u2014 and their $1,000 gift",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
     "when": "2026-12-20T10:00:00+00:00"
    },
    {
@@ -1427,6 +1429,17 @@
    "text": "Wearing a pair of Big Baby Jeans and walking around singing \"big baby jeans\" to the tune of pink pony club\nYes, they make you look like an overgrown toddler, link for the curious\nrudyjude.com/collections/...",
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n52bbnbiss25",
    "when": "2026-12-19T19:41:22.656000+00:00",
+   "who": "Camille Fournier"
+  },
+  "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n55b7mt2o22z": {
+   "id": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n55b7mt2o22z",
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Woims woims woims woims",
+   "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n55b7mt2o22z",
+   "when": "2026-12-21T00:18:14.289000+00:00",
    "who": "Camille Fournier"
   },
   "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n4yew4wpj22k": {
@@ -4316,5 +4329,5 @@
    "who": "Tim Bray"
   }
  },
- "updated": "2026-12-20T23:26:39.459168+00:00"
+ "updated": "2026-12-21T01:33:55.598923+00:00"
 }
