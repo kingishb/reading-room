@@ -3,117 +3,118 @@
  "front": {
   "Hacker News": [
    {
-    "comments": "https://news.ycombinator.com/item?id=50999227",
-    "n": 719,
-    "points": 2631,
-    "title": "\"I can't give you that tokenizer\"",
-    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51002442",
-    "n": 408,
-    "points": 1366,
-    "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51002983",
-    "n": 287,
-    "points": 1077,
-    "title": "I'm canceling my Anthropic Max subscription",
-    "url": "https://news.ycombinator.com/item?id=51002983"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51000839",
-    "n": 519,
-    "points": 1040,
-    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51004044",
-    "n": 436,
-    "points": 991,
-    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-    "url": "https://news.ycombinator.com/item?id=51004044"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50996047",
-    "n": 260,
-    "points": 894,
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "url": "https://commontraces.org/"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=51002896",
-    "n": 384,
-    "points": 865,
+    "n": 491,
+    "points": 1195,
     "title": "Ask HN: Where did you move to from Claude Code",
     "url": "https://news.ycombinator.com/item?id=51002896"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51000756",
-    "n": 156,
-    "points": 826,
-    "title": "Kimi K3.2 Flash",
-    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51000903",
-    "n": 114,
-    "points": 735,
-    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-    "url": "https://news.ycombinator.com/item?id=51000903"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50999634",
-    "n": 97,
-    "points": 643,
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    "comments": "https://news.ycombinator.com/item?id=51008586",
+    "n": 221,
+    "points": 1086,
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51006486",
-    "n": 277,
-    "points": 396,
+    "n": 558,
+    "points": 656,
     "title": "Linux on Apple Silicon M1-M6",
     "url": "https://aurorasilicon.org/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50987780",
-    "n": 49,
-    "points": 290,
-    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-    "url": "https://sparcero.com/apis/eu-uk-exchanges/"
+    "comments": "https://news.ycombinator.com/item?id=51009951",
+    "n": 252,
+    "points": 567,
+    "title": "Claude Opus 5.6 requires data retention by default",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51012156",
+    "n": 280,
+    "points": 552,
+    "title": "Starship Caught",
+    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51006911",
+    "n": 137,
+    "points": 447,
+    "title": "Endometriosis: A cancer-like phenomenon",
+    "url": "https://www.intechopen.com/chapters/1241764"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51005157",
-    "n": 141,
-    "points": 266,
+    "n": 233,
+    "points": 424,
     "title": "Bosch launches official heat pump APIs for local and remote access",
     "url": "https://developer.bosch-homecomfortgroup.com/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51004152",
-    "n": 105,
-    "points": 249,
-    "title": "Astra Refuses to Write Code",
-    "url": "https://news.ycombinator.com/item?id=51004152"
+    "comments": "https://news.ycombinator.com/item?id=51010557",
+    "n": 96,
+    "points": 190,
+    "title": "Anthropic is speedrunning the \"trust\" problem",
+    "url": "https://news.ycombinator.com/item?id=51010557"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51006911",
-    "n": 66,
-    "points": 245,
-    "title": "Endometriosis: A Cancer-Like Phenomenon",
-    "url": "https://www.intechopen.com/chapters/1241764"
+    "comments": "https://news.ycombinator.com/item?id=51008888",
+    "n": 21,
+    "points": 189,
+    "title": "Tell HN: Upvote interesting stories on /newest",
+    "url": "https://news.ycombinator.com/item?id=51008888"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50975459",
+    "n": 102,
+    "points": 188,
+    "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+    "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51012951",
+    "n": 50,
+    "points": 155,
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51013015",
+    "n": 51,
+    "points": 149,
+    "title": "Blood \u2013 Programming Language",
+    "url": "https://github.com/anomalyco/blood"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50998293",
+    "n": 20,
+    "points": 145,
+    "title": "New York governor vetoes threat to the open web",
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51006467",
+    "n": 74,
+    "points": 143,
+    "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+    "url": "https://lwn.net/Articles/1115634/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51009503",
+    "n": 27,
+    "points": 122,
+    "title": "You probably want to train your own decision model",
+    "url": "https://www.gradiated.com/library/train-your-own-decision-model/"
    }
   ],
   "Lobsters": [
    {
     "comments": "https://lobste.rs/s/azcrgi/ai_programming_languages_theory",
-    "n": 7,
-    "points": 22,
+    "n": 14,
+    "points": 39,
     "tags": [
+     "ai",
      "pdf",
      "plt"
     ],
@@ -121,9 +122,20 @@
     "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf"
    },
    {
+    "comments": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
+    "n": 10,
+    "points": 37,
+    "tags": [
+     "rust",
+     "security"
+    ],
+    "title": "The Rising Cost of Securing hyper",
+    "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/"
+   },
+   {
     "comments": "https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid",
-    "n": 16,
-    "points": 66,
+    "n": 21,
+    "points": 80,
     "tags": [
      "css"
     ],
@@ -131,19 +143,9 @@
     "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/"
    },
    {
-    "comments": "https://lobste.rs/s/e5wpnr/death_flash",
-    "n": 19,
-    "points": 41,
-    "tags": [
-     "web"
-    ],
-    "title": "The Death of Flash",
-    "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/"
-   },
-   {
     "comments": "https://lobste.rs/s/givqzm/joy_missing_out",
-    "n": 5,
-    "points": 25,
+    "n": 10,
+    "points": 32,
     "tags": [
      "philosophy"
     ],
@@ -152,8 +154,8 @@
    },
    {
     "comments": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives",
-    "n": 6,
-    "points": 15,
+    "n": 8,
+    "points": 22,
     "tags": [
      "ai"
     ],
@@ -161,30 +163,19 @@
     "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
    },
    {
-    "comments": "https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs",
-    "n": 2,
-    "points": 27,
+    "comments": "https://lobste.rs/s/e5wpnr/death_flash",
+    "n": 30,
+    "points": 51,
     "tags": [
-     "programming"
+     "web"
     ],
-    "title": "Curl 2026 unwrapped with graphs",
-    "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/"
-   },
-   {
-    "comments": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
-    "n": 49,
-    "points": 86,
-    "tags": [
-     "ask",
-     "practices"
-    ],
-    "title": "I want to write good documentation, how do I become a better technical writer?",
-    "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i"
+    "title": "The Death of Flash",
+    "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/"
    },
    {
     "comments": "https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request",
-    "n": 2,
-    "points": 5,
+    "n": 3,
+    "points": 13,
     "tags": [
      "clojure"
     ],
@@ -192,9 +183,49 @@
     "url": "https://www.alexvear.com/blog/dirigo/"
    },
    {
-    "comments": "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023",
-    "n": 4,
+    "comments": "https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust",
+    "n": 12,
+    "points": 7,
+    "tags": [
+     "rust"
+    ],
+    "title": "2027 will be a pivotal year for Rust",
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/"
+   },
+   {
+    "comments": "https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs",
+    "n": 2,
     "points": 34,
+    "tags": [
+     "programming"
+    ],
+    "title": "Curl 2026 unwrapped with graphs",
+    "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/"
+   },
+   {
+    "comments": "https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal",
+    "n": 2,
+    "points": 4,
+    "tags": [
+     "historical"
+    ],
+    "title": "Farewell ETAOIN SHRDLU \u2013 The last day of hot metal typesetting at the NYT (1978)",
+    "url": "https://vimeo.com/127605643"
+   },
+   {
+    "comments": "https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis",
+    "n": 9,
+    "points": 35,
+    "tags": [
+     "culture"
+    ],
+    "title": "The Small Website Discoverability Crisis",
+    "url": "https://www.marginalia.nu/log/19-website-discoverability-crisis"
+   },
+   {
+    "comments": "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023",
+    "n": 7,
+    "points": 39,
     "tags": [
      "compsci",
      "performance"
@@ -203,69 +234,50 @@
     "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html"
    },
    {
-    "comments": "https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform",
-    "n": 18,
-    "points": 95,
+    "comments": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+    "n": 50,
+    "points": 89,
     "tags": [
-     "browsers"
+     "ask",
+     "practices"
     ],
-    "title": "Working on Servo and improving the web platform for everyone",
-    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"
+    "title": "I want to write good documentation, how do I become a better technical writer?",
+    "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i"
    },
    {
-    "comments": "https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database",
-    "n": 7,
-    "points": 27,
-    "tags": [
-     "databases"
-    ],
-    "title": "How well does your favorite database simplify a WHERE filter?",
-    "url": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1"
-   },
-   {
-    "comments": "https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis",
-    "n": 5,
-    "points": 17,
-    "tags": [
-     "culture"
-    ],
-    "title": "The Small Website Discoverability Crisis",
-    "url": "https://www.marginalia.nu/log/19-website-discoverability-crisis"
-   },
-   {
-    "comments": "https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust",
-    "n": 4,
-    "points": 2,
-    "tags": [
-     "rust"
-    ],
-    "title": "2027 will be a pivotal year for Rust",
-    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/"
-   },
-   {
-    "comments": "https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression",
+    "comments": "https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with",
     "n": 0,
-    "points": 16,
+    "points": 6,
     "tags": [
-     "zig"
+     "plt"
     ],
-    "title": "More Permissive Assignment Expression Grammar",
-    "url": "https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21"
+    "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
+    "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html"
    },
    {
-    "comments": "https://lobste.rs/s/m8pr2h/c_appreciation_curl",
-    "n": 2,
-    "points": 11,
+    "comments": "https://lobste.rs/s/09rm6i/only_1024_bytes_reveal_your_character",
+    "n": 1,
+    "points": 3,
     "tags": [
-     "c"
+     "web"
     ],
-    "title": "C Appreciation: curl",
-    "url": "https://aartaka.me/curl.html"
+    "title": "Only 1024 bytes to reveal your character encoding",
+    "url": "https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/"
    }
   ],
   "NPR": [
    {
-    "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
+    "title": "CDC releases a measles-response plan, but it's short on specifics",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+    "when": "2026-12-22T17:51:18+00:00"
+   },
+   {
+    "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+    "when": "2026-12-22T16:12:09+00:00"
+   },
+   {
+    "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
     "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
     "when": "2026-12-22T15:48:40+00:00"
    },
@@ -303,16 +315,6 @@
     "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
     "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
     "when": "2026-12-22T12:20:54+00:00"
-   },
-   {
-    "title": "Feel the love with these romantic tales from 2026",
-    "url": "https://www.npr.org/2026/12/22/nx-s1-6044795/romance-2026",
-    "when": "2026-12-22T12:00:00+00:00"
-   },
-   {
-    "title": "How 'compute' went from a verb to the tech industry's favorite noun",
-    "url": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
-    "when": "2026-12-22T11:00:00+00:00"
    }
   ]
  },
@@ -1040,6 +1042,25 @@
    "thread": false,
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n56r42urhk2m",
    "when": "2026-12-21T14:35:14.413000+00:00",
+   "who": "Avery Pennarun (apenwarr)"
+  },
+  "at://did:plc:7dudjk2uag3q4wb7l6vfe5yk/app.bsky.feed.post/3n5bx3kjaic2c": {
+   "id": "at://did:plc:7dudjk2uag3q4wb7l6vfe5yk/app.bsky.feed.post/3n5bx3kjaic2c",
+   "images": [
+    {
+     "alt": "\"Happy holidays from ICE\"",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7dudjk2uag3q4wb7l6vfe5yk/bafkreighepkbk2kowgtahtsnuagrvrdwzhhuhsmxbqlmt4hmhgp6jslyz4",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7dudjk2uag3q4wb7l6vfe5yk/bafkreighepkbk2kowgtahtsnuagrvrdwzhhuhsmxbqlmt4hmhgp6jslyz4"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Uhhhhhhh wait",
+   "thread": false,
+   "url": "https://bsky.app/profile/apenwarr.ca/post/3n5bx3kjaic2c",
+   "when": "2026-12-22T21:00:18.925000+00:00",
    "who": "Avery Pennarun (apenwarr)"
   },
   "at://did:plc:7r2fy3b4u7mmnhgbdxnflovv/app.bsky.feed.post/3mz4orqmld22g": {
@@ -2444,6 +2465,32 @@
    "thread": true,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n5bgmizguc2x",
    "when": "2026-12-22T16:05:34.174000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5bm4juxos2n": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5bm4juxos2n",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "where have we heard \"population immunity\" before? oh right, COVID let 'er rip policies.",
+   "thread": false,
+   "url": "https://bsky.app/profile/lizthegrey.com/post/3n5bm4juxos2n",
+   "when": "2026-12-22T17:44:00.655000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5btq6dxoc2n": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5btq6dxoc2n",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "my mental health is *so* much better since I became an Australian citizen. I have essentially stopped stressing about whether my right to live outside the US is conditional, and about whether the US govt could trap me without identity documents.",
+   "thread": false,
+   "url": "https://bsky.app/profile/lizthegrey.com/post/3n5btq6dxoc2n",
+   "when": "2026-12-22T20:00:15.845000+00:00",
    "who": "Liz Fong-Jones"
   },
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2k4j57tg22m": {
@@ -5285,6 +5332,31 @@
    "when": "2026-12-21T19:08:32.557000+00:00",
    "who": "Tim Bray"
   },
+  "https://cosocial.ca/users/timbray/statuses/117831373684612412": {
+   "id": "https://cosocial.ca/users/timbray/statuses/117831373684612412",
+   "images": [
+    {
+     "alt": "Tech Support: congrats on your promotion!\non being happy for other people as the world burns. plus i went to SF",
+     "full": "https://m.f-h.co/cosocial-ca/media_attachments/files/117/831/376/902/426/510/original/dfd3abf390fcaf25.png",
+     "thumb": "https://m.f-h.co/cosocial-ca/media_attachments/files/117/831/376/902/426/510/small/dfd3abf390fcaf25.png",
+     "video": false
+    }
+   ],
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "links": [
+    [
+     123,
+     197,
+     "https://techsupport.substack.com/p/tech-support-congrats-on-your-promotion"
+    ]
+   ],
+   "text": "Claire Stapleton with as good a narrative of technology\u2019s vibe cancer as I\u2019ve ever read from anyone. Not cheery, but deep: https://techsupport.substack.com/p/tech-support-congrats-on-your-promotion",
+   "url": "https://cosocial.ca/@timbray/117831373684612412",
+   "when": "2026-12-22T18:27:56.003000+00:00",
+   "who": "Tim Bray"
+  },
   "https://crawshaw.io/blog/agent-principal-agent": {
    "id": "https://crawshaw.io/blog/agent-principal-agent",
    "kind": "blog",
@@ -6042,5 +6114,5 @@
    "who": "Tim Bray"
   }
  },
- "updated": "2026-12-22T16:48:56.893869+00:00"
+ "updated": "2026-12-22T21:59:26.013402+00:00"
 }
