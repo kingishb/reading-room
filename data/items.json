@@ -4,126 +4,126 @@
   "Hacker News": [
    {
     "comments": "https://news.ycombinator.com/item?id=50999227",
-    "n": 560,
-    "points": 1911,
+    "n": 719,
+    "points": 2631,
     "title": "\"I can't give you that tokenizer\"",
     "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50995718",
-    "n": 1266,
-    "points": 1164,
-    "title": "Opus 5.6 and Sonnet 5.6",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50993391",
-    "n": 228,
-    "points": 809,
-    "title": "Pi Roam",
-    "url": "https://pi.dev/roam"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50996047",
-    "n": 247,
-    "points": 697,
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "url": "https://commontraces.org/"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51000839",
-    "n": 233,
-    "points": 592,
-    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51000756",
-    "n": 110,
-    "points": 537,
-    "title": "Kimi K3.2 Flash",
-    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50999499",
-    "n": 93,
-    "points": 496,
-    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-    "url": "https://twitter.com/littmath/status/2135122318204526837"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50994007",
-    "n": 155,
-    "points": 476,
-    "title": "Google Antigravity on Android and iOS",
-    "url": "https://antigravity.google/blog/antigravity-mobile/"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=51002442",
-    "n": 120,
-    "points": 415,
+    "n": 408,
+    "points": 1366,
     "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
     "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50999634",
-    "n": 65,
-    "points": 403,
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    "comments": "https://news.ycombinator.com/item?id=51002983",
+    "n": 287,
+    "points": 1077,
+    "title": "I'm canceling my Anthropic Max subscription",
+    "url": "https://news.ycombinator.com/item?id=51002983"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51000839",
+    "n": 519,
+    "points": 1040,
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51004044",
+    "n": 436,
+    "points": 991,
+    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "url": "https://news.ycombinator.com/item?id=51004044"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50996047",
+    "n": 260,
+    "points": 894,
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "url": "https://commontraces.org/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51002896",
+    "n": 384,
+    "points": 865,
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "url": "https://news.ycombinator.com/item?id=51002896"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51000756",
+    "n": 156,
+    "points": 826,
+    "title": "Kimi K3.2 Flash",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51000903",
-    "n": 57,
-    "points": 358,
+    "n": 114,
+    "points": 735,
     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
     "url": "https://news.ycombinator.com/item?id=51000903"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50992330",
-    "n": 91,
-    "points": 308,
-    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    "comments": "https://news.ycombinator.com/item?id=50999634",
+    "n": 97,
+    "points": 643,
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50994523",
-    "n": 62,
-    "points": 213,
-    "title": "Git 2.98",
-    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+    "comments": "https://news.ycombinator.com/item?id=51006486",
+    "n": 277,
+    "points": 396,
+    "title": "Linux on Apple Silicon M1-M6",
+    "url": "https://aurorasilicon.org/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50999318",
-    "n": 42,
-    "points": 205,
-    "title": "Apple Container (2025)",
-    "url": "https://github.com/apple/container"
+    "comments": "https://news.ycombinator.com/item?id=50987780",
+    "n": 49,
+    "points": 290,
+    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+    "url": "https://sparcero.com/apis/eu-uk-exchanges/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50995231",
-    "n": 101,
-    "points": 168,
-    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"
+    "comments": "https://news.ycombinator.com/item?id=51005157",
+    "n": 141,
+    "points": 266,
+    "title": "Bosch launches official heat pump APIs for local and remote access",
+    "url": "https://developer.bosch-homecomfortgroup.com/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51004152",
+    "n": 105,
+    "points": 249,
+    "title": "Astra Refuses to Write Code",
+    "url": "https://news.ycombinator.com/item?id=51004152"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51006911",
+    "n": 66,
+    "points": 245,
+    "title": "Endometriosis: A Cancer-Like Phenomenon",
+    "url": "https://www.intechopen.com/chapters/1241764"
    }
   ],
   "Lobsters": [
    {
-    "comments": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
-    "n": 41,
-    "points": 83,
+    "comments": "https://lobste.rs/s/azcrgi/ai_programming_languages_theory",
+    "n": 7,
+    "points": 22,
     "tags": [
-     "ask",
-     "practices"
+     "pdf",
+     "plt"
     ],
-    "title": "I want to write good documentation, how do I become a better technical writer?",
-    "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i"
+    "title": "AI in programming languages theory: a position paper",
+    "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf"
    },
    {
     "comments": "https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid",
-    "n": 3,
-    "points": 34,
+    "n": 16,
+    "points": 66,
     "tags": [
      "css"
     ],
@@ -132,8 +132,8 @@
    },
    {
     "comments": "https://lobste.rs/s/e5wpnr/death_flash",
-    "n": 7,
-    "points": 24,
+    "n": 19,
+    "points": 41,
     "tags": [
      "web"
     ],
@@ -141,19 +141,60 @@
     "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/"
    },
    {
-    "comments": "https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform",
-    "n": 12,
-    "points": 85,
+    "comments": "https://lobste.rs/s/givqzm/joy_missing_out",
+    "n": 5,
+    "points": 25,
     "tags": [
-     "browsers"
+     "philosophy"
     ],
-    "title": "Working on Servo and improving the web platform for everyone",
-    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"
+    "title": "The Joy of Missing Out",
+    "url": "https://luminousmen.com/post/the-joy-of-missing-out/"
+   },
+   {
+    "comments": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives",
+    "n": 6,
+    "points": 15,
+    "tags": [
+     "ai"
+    ],
+    "title": "Investigating Pangram's false positives and building my own AI detector",
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
+   },
+   {
+    "comments": "https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs",
+    "n": 2,
+    "points": 27,
+    "tags": [
+     "programming"
+    ],
+    "title": "Curl 2026 unwrapped with graphs",
+    "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/"
+   },
+   {
+    "comments": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+    "n": 49,
+    "points": 86,
+    "tags": [
+     "ask",
+     "practices"
+    ],
+    "title": "I want to write good documentation, how do I become a better technical writer?",
+    "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i"
+   },
+   {
+    "comments": "https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request",
+    "n": 2,
+    "points": 5,
+    "tags": [
+     "clojure"
+    ],
+    "title": "Dirigo: A fast and small Clojure HTTP request router engine",
+    "url": "https://www.alexvear.com/blog/dirigo/"
    },
    {
     "comments": "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023",
-    "n": 3,
-    "points": 26,
+    "n": 4,
+    "points": 34,
     "tags": [
      "compsci",
      "performance"
@@ -162,19 +203,19 @@
     "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html"
    },
    {
-    "comments": "https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs",
-    "n": 0,
-    "points": 11,
+    "comments": "https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform",
+    "n": 18,
+    "points": 95,
     "tags": [
-     "programming"
+     "browsers"
     ],
-    "title": "Curl 2026 unwrapped with graphs",
-    "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/"
+    "title": "Working on Servo and improving the web platform for everyone",
+    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"
    },
    {
     "comments": "https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database",
-    "n": 3,
-    "points": 20,
+    "n": 7,
+    "points": 27,
     "tags": [
      "databases"
     ],
@@ -182,19 +223,29 @@
     "url": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1"
    },
    {
-    "comments": "https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer",
-    "n": 6,
-    "points": 49,
+    "comments": "https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis",
+    "n": 5,
+    "points": 17,
     "tags": [
-     "nix"
+     "culture"
     ],
-    "title": "Guix deployed on Top-500 supercomputer Adastra",
-    "url": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/"
+    "title": "The Small Website Discoverability Crisis",
+    "url": "https://www.marginalia.nu/log/19-website-discoverability-crisis"
+   },
+   {
+    "comments": "https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust",
+    "n": 4,
+    "points": 2,
+    "tags": [
+     "rust"
+    ],
+    "title": "2027 will be a pivotal year for Rust",
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/"
    },
    {
     "comments": "https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression",
     "n": 0,
-    "points": 10,
+    "points": 16,
     "tags": [
      "zig"
     ],
@@ -202,122 +253,66 @@
     "url": "https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21"
    },
    {
-    "comments": "https://lobste.rs/s/givqzm/joy_missing_out",
-    "n": 0,
-    "points": 5,
-    "tags": [
-     "philosophy"
-    ],
-    "title": "The Joy of Missing Out",
-    "url": "https://luminousmen.com/post/the-joy-of-missing-out/"
-   },
-   {
-    "comments": "https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release",
-    "n": 0,
-    "points": 18,
-    "tags": [
-     "linux",
-     "networking",
-     "release"
-    ],
-    "title": "OpenWrt 25.12.7 - Service Release",
-    "url": "https://openwrt.org/releases/25.12/notes-25.12.7"
-   },
-   {
     "comments": "https://lobste.rs/s/m8pr2h/c_appreciation_curl",
     "n": 2,
-    "points": 4,
+    "points": 11,
     "tags": [
      "c"
     ],
     "title": "C Appreciation: curl",
     "url": "https://aartaka.me/curl.html"
-   },
-   {
-    "comments": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home",
-    "n": 13,
-    "points": 62,
-    "tags": [
-     "c",
-     "programming"
-    ],
-    "title": "We have protobuf at home",
-    "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/"
-   },
-   {
-    "comments": "https://lobste.rs/s/b5710m/rammux_why_we_wrote_our_own_tcp",
-    "n": 0,
-    "points": 2,
-    "tags": [
-     "distributed",
-     "networking",
-     "rust"
-    ],
-    "title": "rammux: Why We Wrote Our Own TCP Multiplexer",
-    "url": "https://metalbear.com/blog/rammux/"
-   },
-   {
-    "comments": "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh",
-    "n": 12,
-    "points": 44,
-    "tags": [
-     "release",
-     "security"
-    ],
-    "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-    "url": "https://words.filippo.io/yubikey-agent-pqc/"
    }
   ],
   "NPR": [
    {
-    "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-    "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
-    "when": "2026-12-22T07:19:02+00:00"
+    "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+    "when": "2026-12-22T15:48:40+00:00"
    },
    {
-    "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-    "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-    "when": "2026-12-21T22:29:58+00:00"
+    "title": "As famine looms, the people of the world's youngest nation are losing hope",
+    "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+    "when": "2026-12-22T14:43:21+00:00"
    },
    {
-    "title": "What to know about the next U.S. men's soccer coach",
-    "url": "https://www.npr.org/2026/12/21/nx-s1-6087858/what-to-know-about-the-next-u-s-mens-soccer-coach",
-    "when": "2026-12-21T22:02:45+00:00"
+    "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+    "when": "2026-12-22T13:30:00+00:00"
    },
    {
-    "title": "2026: The images that stayed with us",
-    "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
-    "when": "2026-12-21T20:36:21+00:00"
+    "title": "Joy Oladokun considers the weight of hope on her latest album",
+    "url": "https://www.npr.org/sections/world-cafe/2026/12/22/nx-s1-6070853/joy-oladokun-album-hope-is-a-heavy-thing",
+    "when": "2026-12-22T13:30:00+00:00"
    },
    {
-    "title": "The lawsuits are starting. When could we see more Epstein files?",
-    "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
-    "when": "2026-12-21T20:23:58+00:00"
+    "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+    "when": "2026-12-22T13:19:50+00:00"
    },
    {
-    "title": "U.S. Soccer names Roberto Mart\u00ednez as head coach of the men's national team",
-    "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
-    "when": "2026-12-21T14:02:39+00:00"
+    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+    "when": "2026-12-22T13:13:23+00:00"
    },
    {
-    "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-    "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-    "when": "2026-12-21T12:00:25+00:00"
+    "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+    "when": "2026-12-22T13:10:33+00:00"
    },
    {
-    "title": "Doomsday prepping is having a mainstream moment. Here's why",
-    "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
-    "when": "2026-12-21T10:00:00+00:00"
+    "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+    "when": "2026-12-22T12:20:54+00:00"
    },
    {
-    "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
-    "url": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
-    "when": "2026-12-21T10:00:00+00:00"
+    "title": "Feel the love with these romantic tales from 2026",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6044795/romance-2026",
+    "when": "2026-12-22T12:00:00+00:00"
    },
    {
-    "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
-    "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
-    "when": "2026-12-21T10:00:00+00:00"
+    "title": "How 'compute' went from a verb to the tech industry's favorite noun",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
+    "when": "2026-12-22T11:00:00+00:00"
    }
   ]
  },
@@ -646,6 +641,19 @@
    "thread": true,
    "url": "https://bsky.app/profile/steveklabnik.com/post/3n55suqzv222j",
    "when": "2026-12-21T05:34:16.960000+00:00",
+   "who": "Steve Klabnik"
+  },
+  "at://did:plc:3danwc67lo7obz2fmdg6jxcr/app.bsky.feed.post/3n5be77vids22": {
+   "id": "at://did:plc:3danwc67lo7obz2fmdg6jxcr/app.bsky.feed.post/3n5be77vids22",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "12 years later, letting rustforrubyists expire",
+   "thread": false,
+   "url": "https://bsky.app/profile/steveklabnik.com/post/3n5be77vids22",
+   "when": "2026-12-22T15:22:20.915000+00:00",
    "who": "Steve Klabnik"
   },
   "at://did:plc:7dudjk2uag3q4wb7l6vfe5yk/app.bsky.feed.post/3n43kcqsfo22u": {
@@ -2385,6 +2393,57 @@
    "thread": false,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n5a3no6g5s26",
    "when": "2026-12-22T03:16:42.235000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5bg7ajxxk2x": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5bg7ajxxk2x",
+   "images": [
+    {
+     "alt": "-s' < opfb.sh\nlily\nsessions 25\nfirst assistant msg after flag by model: {'claude-opus-5': 25}\nall assistant msgs after flag by model: {'claude-opus-5': 1374}\n25 Opus 5.5's safeguards stopped the response above \u00b7 continuing once with that noted\n25 Opus 5.5's safeguards flagged this message. This sometimes happens with safe, normal conversations. Switched to Opus 5. You can learn more: \ndaisy\nsessions 10\nfirst assistant msg after flag by model: {'claude-opus-5': 10}\nall assistant msgs after flag by model: {'claude-opus-5': 609}\n10 Opus 5.5's safeguards stopped the response above \u00b7 continuing once with that noted\n10 Opus 5.5's safeguards flagged this message. This sometimes happens with safe, normal conversations. Switched to Opus 5. You can learn more: \nIt fell back to Opus 5, the older Opus model, on every flagged session.\n\nEach flagged Opus 5.5 session shows the notice \"Opus 5.5's safeguards flagged this message\u2026 Switched to Opus 5\". After that, every later assistant message in the same session came from Opus 5, with no exceptions:\n\nNode\tFlagged sessions\tAssistant messages after the flag\nNode\tFlagged sessions\tAssistant messages after the flag\nlily\t25\t1,374, all Opus 5\ndaisy\t10\t609, all Opus 5\nThe session carried on from the flag on that fallback model, which matches the earlier result that flagged sessions kept working and mostly handed in.",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:i4tfenpfog244rxry5uz4vtk/bafkreic4sfgkssjnbf7gpo2xvwe2n3hsvdhjjzbodz5xv243uxjnujwyxu",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i4tfenpfog244rxry5uz4vtk/bafkreic4sfgkssjnbf7gpo2xvwe2n3hsvdhjjzbodz5xv243uxjnujwyxu"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "retroactively breaking 2/3 of my workflow runs is not cool, anthropic. let alone falling back to opus 5 and billing me at opus rates for sonnet 5.5 intelligence.\n\nopus 5.5 didn't used to be like this! I understand new model release being hobbled but you don't break customers post-facto like this.",
+   "thread": false,
+   "url": "https://bsky.app/profile/lizthegrey.com/post/3n5bg7ajxxk2x",
+   "when": "2026-12-22T15:58:09.070000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5bggit4cs2x": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5bggit4cs2x",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "sonnet 5.6 literally refused to work on making the fleet stop using opus 5.5, claimed it was unsafe to do so / a safeguards violation. aaaaaaagh",
+   "thread": true,
+   "url": "https://bsky.app/profile/lizthegrey.com/post/3n5bggit4cs2x",
+   "when": "2026-12-22T16:02:12.640000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5bgmizguc2x": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5bgmizguc2x",
+   "images": [
+    {
+     "alt": "3 thread messages\n\n Message from [Apollo strategy and knowledge](/threads/T-01a2952b-8ed2-75bb-8d9a-865c699b77ae?at=tool:TU-035JBOiOyGg3IWNeVEDEyS)\n\nFrom apollo, on Liz's instruction (she asked for this directly).\n\nObservation: when an Opus 5.5 worker session gets switched mid-session, the CLI moves it to Opus 5 and it carries on there. In the last 24h that happened to 25 lily and 10 daisy sessions. Every later assistant message in those sessions came from Opus 5 (1,374 on lily, 609 on daisy). Those sessions still did their work and mostly handed in.\n\nLiz's decision: Opus 5 as the fallback is not worth its price. Please make the fallback Sonnet 5.5 at xhigh effort instead of Opus 5, on both lily and daisy.\n\nPlease tell me:\n\n- what you changed and where (wrapper, CLI flag, or settings), and whether it applies to new sessions only or to running ones too;\n- whether the poller log still shows which model a session started on, and whether the switch is still visible in the session log, so I can keep counting it;\n- if the fallback model or effort can't be set the way Liz wants, what the nearest option is, before you apply it.\n\nUse the usual change process and note it in ~/og-upkeep/RESUME.md. No need to look into what triggers the switch. Reply to this thread ([T-01a2952b-8ed2-75bb-8d9a-865c699b77aeApollo strategy and knowledge, Idle](/threads/T-01a2952b-8ed2-75bb-8d9a-865c699b77ae)) when done.\n\n Message from [opengoat](/threads/T-01a29526-9c7a-720c-96f5-8032de17cebc?at=tool:TU-035JBPxpfod7xVkJPU3aTP)\n\n Message from [Apollo strategy and knowledge](/threads/T-01a2952b-8ed2-75bb-8d9a-865c699b77ae?at=tool:TU-035JBQ56cItGxkzALMPpYs)\n\n\n\nSwitched to Claude Sonnet 5.5 after Claude Sonnet 5.6 declined\n\nChecking where the fleet names Opus or 5.6 models.",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:i4tfenpfog244rxry5uz4vtk/bafkreiglmqfsra5v2o7k672pkhkkf24o2hobvshjuxvm4jdwvbzgu4rdxm",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i4tfenpfog244rxry5uz4vtk/bafkreiglmqfsra5v2o7k672pkhkkf24o2hobvshjuxvm4jdwvbzgu4rdxm"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "like literally look at this shit",
+   "thread": true,
+   "url": "https://bsky.app/profile/lizthegrey.com/post/3n5bgmizguc2x",
+   "when": "2026-12-22T16:05:34.174000+00:00",
    "who": "Liz Fong-Jones"
   },
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2k4j57tg22m": {
@@ -5983,5 +6042,5 @@
    "who": "Tim Bray"
   }
  },
- "updated": "2026-12-22T08:57:02.010996+00:00"
+ "updated": "2026-12-22T16:48:56.893869+00:00"
 }
