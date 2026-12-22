@@ -3,116 +3,116 @@
  "front": {
   "Hacker News": [
    {
+    "comments": "https://news.ycombinator.com/item?id=50999227",
+    "n": 560,
+    "points": 1911,
+    "title": "\"I can't give you that tokenizer\"",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+   },
+   {
     "comments": "https://news.ycombinator.com/item?id=50995718",
-    "n": 1128,
-    "points": 961,
+    "n": 1266,
+    "points": 1164,
     "title": "Opus 5.6 and Sonnet 5.6",
     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50993391",
-    "n": 199,
-    "points": 691,
+    "n": 228,
+    "points": 809,
     "title": "Pi Roam",
     "url": "https://pi.dev/roam"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50999227",
-    "n": 197,
-    "points": 616,
-    "title": "Opus 5.6 can't write a tokenizer",
-    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50997088",
-    "n": 133,
-    "points": 600,
-    "title": "Don't cancel your subscriptions, open-source your traces",
-    "url": "https://www.jonat.li/writing/share-your-traces"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50990681",
-    "n": 389,
-    "points": 534,
-    "title": "OpenAI Voyager",
-    "url": "https://openai.com/index/voyager/"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50988234",
-    "n": 130,
-    "points": 419,
-    "title": "Working on Servo and improving the web platform for everyone",
-    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=50996047",
-    "n": 46,
-    "points": 410,
+    "n": 247,
+    "points": 697,
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "url": "https://commontraces.org/"
    },
    {
+    "comments": "https://news.ycombinator.com/item?id=51000839",
+    "n": 233,
+    "points": 592,
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51000756",
+    "n": 110,
+    "points": 537,
+    "title": "Kimi K3.2 Flash",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=50999499",
+    "n": 93,
+    "points": 496,
+    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+    "url": "https://twitter.com/littmath/status/2135122318204526837"
+   },
+   {
     "comments": "https://news.ycombinator.com/item?id=50994007",
-    "n": 123,
-    "points": 371,
+    "n": 155,
+    "points": 476,
     "title": "Google Antigravity on Android and iOS",
     "url": "https://antigravity.google/blog/antigravity-mobile/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50990663",
-    "n": 152,
-    "points": 331,
-    "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
-    "url": "https://openai.com/index/gpt-ada-physics/"
+    "comments": "https://news.ycombinator.com/item?id=51002442",
+    "n": 120,
+    "points": 415,
+    "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50989948",
-    "n": 120,
-    "points": 320,
-    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds"
+    "comments": "https://news.ycombinator.com/item?id=50999634",
+    "n": 65,
+    "points": 403,
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51000903",
+    "n": 57,
+    "points": 358,
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "url": "https://news.ycombinator.com/item?id=51000903"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=50992330",
-    "n": 86,
-    "points": 272,
+    "n": 91,
+    "points": 308,
     "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50991037",
-    "n": 67,
-    "points": 267,
-    "title": "Darktable 5.8",
-    "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/"
+    "comments": "https://news.ycombinator.com/item?id=50994523",
+    "n": 62,
+    "points": 213,
+    "title": "Git 2.98",
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50991112",
-    "n": 138,
-    "points": 214,
-    "title": "A protein-folding expert would like a word with mathematicians",
-    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
+    "comments": "https://news.ycombinator.com/item?id=50999318",
+    "n": 42,
+    "points": 205,
+    "title": "Apple Container (2025)",
+    "url": "https://github.com/apple/container"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=50997451",
-    "n": 82,
-    "points": 210,
-    "title": "Starship Flight 16",
-    "url": "https://www.spacex.com/launches/starship-flight-16"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50998128",
-    "n": 55,
-    "points": 135,
-    "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months"
+    "comments": "https://news.ycombinator.com/item?id=50995231",
+    "n": 101,
+    "points": 168,
+    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"
    }
   ],
   "Lobsters": [
    {
     "comments": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
-    "n": 39,
-    "points": 72,
+    "n": 41,
+    "points": 83,
     "tags": [
      "ask",
      "practices"
@@ -121,9 +121,29 @@
     "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i"
    },
    {
+    "comments": "https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid",
+    "n": 3,
+    "points": 34,
+    "tags": [
+     "css"
+    ],
+    "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+    "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/"
+   },
+   {
+    "comments": "https://lobste.rs/s/e5wpnr/death_flash",
+    "n": 7,
+    "points": 24,
+    "tags": [
+     "web"
+    ],
+    "title": "The Death of Flash",
+    "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/"
+   },
+   {
     "comments": "https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform",
-    "n": 10,
-    "points": 74,
+    "n": 12,
+    "points": 85,
     "tags": [
      "browsers"
     ],
@@ -131,9 +151,30 @@
     "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"
    },
    {
+    "comments": "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023",
+    "n": 3,
+    "points": 26,
+    "tags": [
+     "compsci",
+     "performance"
+    ],
+    "title": "Lockfree Programming: A Mental Model (2023)",
+    "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html"
+   },
+   {
+    "comments": "https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs",
+    "n": 0,
+    "points": 11,
+    "tags": [
+     "programming"
+    ],
+    "title": "Curl 2026 unwrapped with graphs",
+    "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/"
+   },
+   {
     "comments": "https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database",
-    "n": 2,
-    "points": 17,
+    "n": 3,
+    "points": 20,
     "tags": [
      "databases"
     ],
@@ -143,7 +184,7 @@
    {
     "comments": "https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer",
     "n": 6,
-    "points": 39,
+    "points": 49,
     "tags": [
      "nix"
     ],
@@ -151,41 +192,29 @@
     "url": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/"
    },
    {
-    "comments": "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023",
-    "n": 1,
-    "points": 13,
-    "tags": [
-     "compsci",
-     "performance"
-    ],
-    "title": "Lockfree Programming: A Mental Model (2023)",
-    "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html"
-   },
-   {
-    "comments": "https://lobste.rs/s/e5wpnr/death_flash",
+    "comments": "https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression",
     "n": 0,
-    "points": 11,
+    "points": 10,
     "tags": [
-     "web"
+     "zig"
     ],
-    "title": "The Death of Flash",
-    "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/"
+    "title": "More Permissive Assignment Expression Grammar",
+    "url": "https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21"
    },
    {
-    "comments": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home",
-    "n": 13,
-    "points": 60,
+    "comments": "https://lobste.rs/s/givqzm/joy_missing_out",
+    "n": 0,
+    "points": 5,
     "tags": [
-     "c",
-     "programming"
+     "philosophy"
     ],
-    "title": "We have protobuf at home",
-    "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/"
+    "title": "The Joy of Missing Out",
+    "url": "https://luminousmen.com/post/the-joy-of-missing-out/"
    },
    {
     "comments": "https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release",
     "n": 0,
-    "points": 14,
+    "points": 18,
     "tags": [
      "linux",
      "networking",
@@ -195,80 +224,56 @@
     "url": "https://openwrt.org/releases/25.12/notes-25.12.7"
    },
    {
+    "comments": "https://lobste.rs/s/m8pr2h/c_appreciation_curl",
+    "n": 2,
+    "points": 4,
+    "tags": [
+     "c"
+    ],
+    "title": "C Appreciation: curl",
+    "url": "https://aartaka.me/curl.html"
+   },
+   {
+    "comments": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home",
+    "n": 13,
+    "points": 62,
+    "tags": [
+     "c",
+     "programming"
+    ],
+    "title": "We have protobuf at home",
+    "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/"
+   },
+   {
+    "comments": "https://lobste.rs/s/b5710m/rammux_why_we_wrote_our_own_tcp",
+    "n": 0,
+    "points": 2,
+    "tags": [
+     "distributed",
+     "networking",
+     "rust"
+    ],
+    "title": "rammux: Why We Wrote Our Own TCP Multiplexer",
+    "url": "https://metalbear.com/blog/rammux/"
+   },
+   {
     "comments": "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh",
-    "n": 11,
-    "points": 41,
+    "n": 12,
+    "points": 44,
     "tags": [
      "release",
      "security"
     ],
     "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
     "url": "https://words.filippo.io/yubikey-agent-pqc/"
-   },
-   {
-    "comments": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
-    "n": 26,
-    "points": 14,
-    "tags": [
-     "ask",
-     "programming"
-    ],
-    "title": "What are you doing this week?",
-    "url": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week"
-   },
-   {
-    "comments": "https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs",
-    "n": 0,
-    "points": 14,
-    "tags": [
-     "netbsd"
-    ],
-    "title": "The NetBSD Underneath Xen, NVMM and ZFS",
-    "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/"
-   },
-   {
-    "comments": "https://lobste.rs/s/vcymlg/migrating_from_hcp_terraform_opentofu",
-    "n": 6,
-    "points": 19,
-    "tags": [
-     "devops"
-    ],
-    "title": "Migrating from HCP Terraform to OpenTofu: What We Learned",
-    "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/"
-   },
-   {
-    "comments": "https://lobste.rs/s/v42p9p/pattern_matching_for_c_29",
-    "n": 9,
-    "points": 20,
-    "tags": [
-     "c++"
-    ],
-    "title": "Pattern Matching for C++29",
-    "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/"
-   },
-   {
-    "comments": "https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal",
-    "n": 3,
-    "points": 13,
-    "tags": [
-     "compilers",
-     "javascript"
-    ],
-    "title": "Temporal v1.0: temporal_rs is now temporal",
-    "url": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0"
-   },
-   {
-    "comments": "https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid",
-    "n": 0,
-    "points": 3,
-    "tags": [
-     "css"
-    ],
-    "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
-    "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/"
    }
   ],
   "NPR": [
+   {
+    "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+    "when": "2026-12-22T07:19:02+00:00"
+   },
    {
     "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
     "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
@@ -312,11 +317,6 @@
    {
     "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
     "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
-    "when": "2026-12-21T10:00:00+00:00"
-   },
-   {
-    "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-    "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
     "when": "2026-12-21T10:00:00+00:00"
    }
   ]
@@ -1789,6 +1789,25 @@
    "when": "2026-12-18T14:41:59.947000+00:00",
    "who": "Russ Cox"
   },
+  "at://did:plc:a4slcmeql3w6vsdbjbcgxd3m/app.bsky.feed.post/3n5a42lkkws2h": {
+   "id": "at://did:plc:a4slcmeql3w6vsdbjbcgxd3m/app.bsky.feed.post/3n5a42lkkws2h",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://www.wired.com/story/an-undercover-google-analyst-infiltrated-a-notorious-supply-chain-hacking-gang/",
+   "link_title": "An Undercover Google Analyst Infiltrated a Notorious Supply-Chain Hacking Gang",
+   "links": [
+    [
+     217,
+     246,
+     "https://www.wired.com/story/an-undercover-google-analyst-infiltrated-a-notorious-supply-chain-hacking-gang/"
+    ]
+   ],
+   "text": "Missed this in September. Google/Mandiant had someone inside TeamPCP basically the whole time last spring, during Trivy etc. Among other things they were bulk deactivating stolen credentials as fast as they could.  \n\nwww.wired.com/story/an-und...",
+   "thread": false,
+   "url": "https://bsky.app/profile/swtch.com/post/3n5a42lkkws2h",
+   "when": "2026-12-22T03:23:55.694000+00:00",
+   "who": "Russ Cox"
+  },
   "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n4kn4dzr4225": {
    "id": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n4kn4dzr4225",
    "kind": "bsky",
@@ -2353,6 +2372,19 @@
    "thread": true,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n57qox5kbk2v",
    "when": "2026-12-22T00:00:34.039000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5a3no6g5s26": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5a3no6g5s26",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "the model releases keep coming!",
+   "thread": false,
+   "url": "https://bsky.app/profile/lizthegrey.com/post/3n5a3no6g5s26",
+   "when": "2026-12-22T03:16:42.235000+00:00",
    "who": "Liz Fong-Jones"
   },
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2k4j57tg22m": {
@@ -5951,5 +5983,5 @@
    "who": "Tim Bray"
   }
  },
- "updated": "2026-12-22T01:28:14.987590+00:00"
+ "updated": "2026-12-22T08:57:02.010996+00:00"
 }
