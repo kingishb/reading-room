@@ -10,5 +10,6 @@
   {"name": "David Crawshaw", "color": "#c3cbe8", "bsky": "crawshaw.io", "site": "https://crawshaw.io", "feed": "https://crawshaw.io/atom.xml"},
   {"name": "Simon Willison", "color": "#ddd0b4", "bsky": "simonwillison.net", "site": "https://simonwillison.net", "feed": "https://simonwillison.net/atom/entries/"},
   {"name": "David Beazley", "color": "#a9dcd3", "mastodon": "dabeaz@mastodon.social", "site": "https://www.dabeaz.com"},
-  {"name": "Tim Bray", "color": "#e8b7e0", "mastodon": "timbray@cosocial.ca", "site": "https://www.tbray.org/ongoing/", "feed": "https://www.tbray.org/ongoing/ongoing.atom"}
+  {"name": "Tim Bray", "color": "#e8b7e0", "mastodon": "timbray@cosocial.ca", "site": "https://www.tbray.org/ongoing/", "feed": "https://www.tbray.org/ongoing/ongoing.atom"},
+  {"name": "Armin Ronacher", "color": "#f3a99a", "bsky": "mitsuhiko.at", "site": "https://lucumr.pocoo.org", "feed": "https://lucumr.pocoo.org/feed.atom"}
 ]
