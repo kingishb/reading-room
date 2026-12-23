@@ -3,116 +3,137 @@
  "front": {
   "Hacker News": [
    {
-    "comments": "https://news.ycombinator.com/item?id=51012156",
-    "n": 916,
-    "points": 1633,
-    "title": "Starship Caught",
-    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51019938",
-    "n": 546,
-    "points": 1293,
-    "title": "Tell HN: Claude Is Stopping My Everything",
-    "url": "https://news.ycombinator.com/item?id=51019938"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51016411",
-    "n": 93,
-    "points": 745,
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "url": "https://news.ycombinator.com/item?id=51016411"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51020354",
-    "n": 305,
-    "points": 410,
-    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "url": "https://news.ycombinator.com/item?id=51020354"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51019176",
-    "n": 120,
-    "points": 362,
-    "title": "Moonshot Kimi 3.2 Flash",
-    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+    "comments": "https://news.ycombinator.com/item?id=51025885",
+    "n": 118,
+    "points": 810,
+    "title": "Shellvetica",
+    "url": "https://eieio.games/shellvetica/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51022690",
-    "n": 105,
-    "points": 360,
+    "n": 157,
+    "points": 512,
     "title": "Undocumented Hacker News Features",
     "url": "https://github.com/minimaxir/hacker-news-undocumented"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51022703",
-    "n": 110,
-    "points": 322,
-    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51018472",
-    "n": 40,
-    "points": 309,
-    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+    "comments": "https://news.ycombinator.com/item?id=51019176",
+    "n": 151,
+    "points": 461,
+    "title": "Moonshot Kimi 3.2 Flash",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51019482",
-    "n": 109,
-    "points": 249,
+    "n": 165,
+    "points": 320,
     "title": "Baldur's Gate II",
     "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51023701",
-    "n": 53,
-    "points": 229,
-    "title": "GLM-5.4 Weights Released",
-    "url": "https://huggingface.co/zai-org/GLM-5.4"
+    "comments": "https://news.ycombinator.com/item?id=51026332",
+    "n": 142,
+    "points": 288,
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51022963",
-    "n": 44,
-    "points": 194,
+    "n": 81,
+    "points": 288,
     "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "url": "https://github.com/erfanzar/inferrex"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51019777",
-    "n": 28,
-    "points": 165,
-    "title": "Microsoft's 1.4B Buildings",
-    "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html"
+    "comments": "https://news.ycombinator.com/item?id=51023153",
+    "n": 293,
+    "points": 278,
+    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+    "url": "https://yle.fi/a/74-20263893"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51019417",
-    "n": 65,
-    "points": 141,
-    "title": "Using GitHub from IPv6-only hosts",
-    "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/"
+    "comments": "https://news.ycombinator.com/item?id=51025260",
+    "n": 103,
+    "points": 259,
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51020661",
-    "n": 58,
-    "points": 127,
-    "title": "The Langlands Lab",
-    "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/"
+    "comments": "https://news.ycombinator.com/item?id=51027707",
+    "n": 107,
+    "points": 244,
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "url": "https://news.ycombinator.com/item?id=51027707"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51021542",
-    "n": 96,
-    "points": 125,
-    "title": "Ask HN: What is your experience with DeepSeek harness?",
-    "url": "https://news.ycombinator.com/item?id=51021542"
+    "comments": "https://news.ycombinator.com/item?id=50999769",
+    "n": 215,
+    "points": 160,
+    "title": "We are entering the software singularity",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51001215",
+    "n": 42,
+    "points": 149,
+    "title": "C Appreciation: Curl",
+    "url": "https://aartaka.me/curl.html"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51022194",
+    "n": 16,
+    "points": 114,
+    "title": "The UK Web Archive: continuing our work behind the scenes",
+    "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51022222",
+    "n": 78,
+    "points": 112,
+    "title": "Companies Race to Make Their Cochlear Implants Invisible",
+    "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51026488",
+    "n": 30,
+    "points": 101,
+    "title": "What happened to SkyMall's IP addresses?",
+    "url": "https://quin.fyi/posts/skymall.html"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51028154",
+    "n": 24,
+    "points": 100,
+    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"
    }
   ],
   "Lobsters": [
    {
+    "comments": "https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses",
+    "n": 1,
+    "points": 37,
+    "tags": [
+     "networking"
+    ],
+    "title": "What the hell happened to SkyMall's IP addresses?",
+    "url": "https://quin.fyi/posts/skymall.html"
+   },
+   {
+    "comments": "https://lobste.rs/s/q0miir/radicle_1_11_0",
+    "n": 5,
+    "points": 28,
+    "tags": [
+     "release",
+     "vcs"
+    ],
+    "title": "Radicle 1.11.0",
+    "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html"
+   },
+   {
     "comments": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
-    "n": 15,
-    "points": 50,
+    "n": 24,
+    "points": 116,
     "tags": [
      "meta",
      "security"
@@ -121,9 +142,29 @@
     "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports"
    },
    {
+    "comments": "https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system",
+    "n": 0,
+    "points": 33,
+    "tags": [
+     "programming"
+    ],
+    "title": "The Shellvetica Font Operating System",
+    "url": "https://eieio.games/shellvetica/"
+   },
+   {
+    "comments": "https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps",
+    "n": 1,
+    "points": 14,
+    "tags": [
+     "email"
+    ],
+    "title": "Migrating off Gmail in 14 easy steps",
+    "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html"
+   },
+   {
     "comments": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
-    "n": 41,
-    "points": 104,
+    "n": 47,
+    "points": 111,
     "tags": [
      "rust",
      "security"
@@ -132,9 +173,20 @@
     "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/"
    },
    {
+    "comments": "https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3",
+    "n": 1,
+    "points": 11,
+    "tags": [
+     "compilers",
+     "hardware"
+    ],
+    "title": "Predictive store forwarding on Zen 3",
+    "url": "https://hexrat.cc/pages/blog/2026_12_23"
+   },
+   {
     "comments": "https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves",
-    "n": 11,
-    "points": 18,
+    "n": 15,
+    "points": 25,
     "tags": [
      "compsci"
     ],
@@ -144,7 +196,7 @@
    {
     "comments": "https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted",
     "n": 6,
-    "points": 47,
+    "points": 57,
     "tags": [
      "networking"
     ],
@@ -152,20 +204,20 @@
     "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html"
    },
    {
-    "comments": "https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3",
-    "n": 0,
-    "points": 5,
+    "comments": "https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays",
+    "n": 4,
+    "points": 11,
     "tags": [
-     "compilers",
-     "hardware"
+     "c",
+     "plt"
     ],
-    "title": "Predictive store forwarding on Zen 3",
-    "url": "https://hexrat.cc/pages/blog/2026_12_23"
+    "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
+    "url": "https://sebsite.pw/w/20260910-incompletearrays.html"
    },
    {
     "comments": "https://lobste.rs/s/azcrgi/ai_programming_languages_theory",
     "n": 32,
-    "points": 51,
+    "points": 52,
     "tags": [
      "ai",
      "pdf",
@@ -175,32 +227,21 @@
     "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf"
    },
    {
-    "comments": "https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays",
-    "n": 4,
-    "points": 9,
+    "comments": "https://lobste.rs/s/e22jbw/paged_out_issue_10",
+    "n": 0,
+    "points": 4,
     "tags": [
-     "c",
-     "plt"
+     "pdf",
+     "release",
+     "security"
     ],
-    "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
-    "url": "https://sebsite.pw/w/20260910-incompletearrays.html"
-   },
-   {
-    "comments": "https://lobste.rs/s/wysxm4/linn_rekursiv_story",
-    "n": 1,
-    "points": 5,
-    "tags": [
-     "hardware",
-     "historical",
-     "osdev"
-    ],
-    "title": "The Linn Rekursiv Story",
-    "url": "https://www.merlintec.com/old-self-interest/msg00259.html"
+    "title": "Paged Out! Issue #10",
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf"
    },
    {
     "comments": "https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet",
     "n": 0,
-    "points": 8,
+    "points": 13,
     "tags": [
      "art",
      "osdev"
@@ -209,69 +250,34 @@
     "url": "https://goliath32.com/blog/piet.html"
    },
    {
+    "comments": "https://lobste.rs/s/qnqjwa/so_i_rewrote_my_game_c3",
+    "n": 1,
+    "points": 6,
+    "tags": [
+     "games",
+     "video"
+    ],
+    "title": "So, I rewrote my game in C3",
+    "url": "https://www.youtube.com/watch?v=Cz3uqZJfPNA"
+   },
+   {
     "comments": "https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms",
     "n": 0,
-    "points": 14,
+    "points": 19,
     "tags": [
      "math",
      "performance"
     ],
     "title": "Fast ISO Week Date Algorithms",
     "url": "https://www.benjoffe.com/fast-iso-week-date"
-   },
-   {
-    "comments": "https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal",
-    "n": 2,
-    "points": 24,
-    "tags": [
-     "historical"
-    ],
-    "title": "Farewell ETAOIN SHRDLU \u2013 The last day of hot metal typesetting at the NYT (1978)",
-    "url": "https://vimeo.com/127605643"
-   },
-   {
-    "comments": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives",
-    "n": 11,
-    "points": 44,
-    "tags": [
-     "ai"
-    ],
-    "title": "Investigating Pangram's false positives and building my own AI detector",
-    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
-   },
-   {
-    "comments": "https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid",
-    "n": 23,
-    "points": 88,
-    "tags": [
-     "css"
-    ],
-    "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
-    "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/"
-   },
-   {
-    "comments": "https://lobste.rs/s/givqzm/joy_missing_out",
-    "n": 14,
-    "points": 50,
-    "tags": [
-     "philosophy"
-    ],
-    "title": "The Joy of Missing Out",
-    "url": "https://luminousmen.com/post/the-joy-of-missing-out/"
-   },
-   {
-    "comments": "https://lobste.rs/s/lzueys/bloom_wip_design_language_for_agentic",
-    "n": 0,
-    "points": 6,
-    "tags": [
-     "building-ai-tooling",
-     "plt"
-    ],
-    "title": "Bloom: a (wip) design language for agentic development",
-    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/"
    }
   ],
   "NPR": [
+   {
+    "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+    "when": "2026-12-23T17:19:49+00:00"
+   },
    {
     "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
     "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
@@ -283,18 +289,8 @@
     "when": "2026-12-23T10:00:00+00:00"
    },
    {
-    "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
-    "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
-    "when": "2026-12-23T10:00:00+00:00"
-   },
-   {
     "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
     "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-    "when": "2026-12-23T10:00:00+00:00"
-   },
-   {
-    "title": "Women are becoming grandmothers later. What that means for families",
-    "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
     "when": "2026-12-23T10:00:00+00:00"
    },
    {
@@ -308,19 +304,24 @@
     "when": "2026-12-23T10:00:00+00:00"
    },
    {
+    "title": "Women are becoming grandmothers later. What that means for families",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+    "when": "2026-12-23T10:00:00+00:00"
+   },
+   {
+    "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+    "when": "2026-12-23T10:00:00+00:00"
+   },
+   {
+    "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+    "when": "2026-12-23T09:40:59+00:00"
+   },
+   {
     "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
     "when": "2026-12-23T06:11:14+00:00"
-   },
-   {
-    "title": "Clint Eastwood, who went from leading man to Oscar-winning director, dies at 96",
-    "url": "https://www.npr.org/2026/12/22/522888620/clint-eastwood-who-went-from-leading-man-to-oscar-winning-director-dies-at-96",
-    "when": "2026-12-23T02:38:52+00:00"
-   },
-   {
-    "title": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
-    "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
-    "when": "2026-12-22T22:49:47+00:00"
    }
   ]
  },
@@ -1093,6 +1094,32 @@
    "thread": false,
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n5catkz5ic2n",
    "when": "2026-12-22T23:54:48.419000+00:00",
+   "who": "Avery Pennarun (apenwarr)"
+  },
+  "at://did:plc:7dudjk2uag3q4wb7l6vfe5yk/app.bsky.feed.post/3n5e5d45mds2p": {
+   "id": "at://did:plc:7dudjk2uag3q4wb7l6vfe5yk/app.bsky.feed.post/3n5e5d45mds2p",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "\u201cSo, how would you describe this restaurant? French cuisine?\u201d\n\n\u201cIt\u2019s Montreal cuisine, sir. \u2026in a sense we come from French ancestry. But our paths diverged 400 years ago.\u201d\n\nyup, french",
+   "thread": false,
+   "url": "https://bsky.app/profile/apenwarr.ca/post/3n5e5d45mds2p",
+   "when": "2026-12-23T17:57:14.226000+00:00",
+   "who": "Avery Pennarun (apenwarr)"
+  },
+  "at://did:plc:7dudjk2uag3q4wb7l6vfe5yk/app.bsky.feed.post/3n5e5jyl4b22p": {
+   "id": "at://did:plc:7dudjk2uag3q4wb7l6vfe5yk/app.bsky.feed.post/3n5e5jyl4b22p",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "To be clear, this kind of nonsense is exactly why Montreal is great and should never change",
+   "thread": true,
+   "url": "https://bsky.app/profile/apenwarr.ca/post/3n5e5jyl4b22p",
+   "when": "2026-12-23T18:01:05.356000+00:00",
    "who": "Avery Pennarun (apenwarr)"
   },
   "at://did:plc:7r2fy3b4u7mmnhgbdxnflovv/app.bsky.feed.post/3mz4orqmld22g": {
@@ -2165,6 +2192,70 @@
    "thread": false,
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n57rhtx36c25",
    "when": "2026-12-22T00:14:29.542000+00:00",
+   "who": "Camille Fournier"
+  },
+  "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5ec5yfgok2k": {
+   "id": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5ec5yfgok2k",
+   "images": [
+    {
+     "alt": "Two women in the biggest jackets with gigantic shoulders",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:i4ezqebero3mewqhu4tkmaet/bafkreicgvfywqaaw7h57sqrl36feagpeblba7nnd4qwd5igu5blvyqqvlq",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i4ezqebero3mewqhu4tkmaet/bafkreicgvfywqaaw7h57sqrl36feagpeblba7nnd4qwd5igu5blvyqqvlq"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Blade runner 2099 costume game is tight I want all these gigantic jackets I mean look at this ridiculous shit",
+   "thread": false,
+   "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n5ec5yfgok2k",
+   "when": "2026-12-23T19:23:51.199000+00:00",
+   "who": "Camille Fournier"
+  },
+  "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5ecgsvyjs2k": {
+   "id": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5ecgsvyjs2k",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "No more software engineers only agent cops",
+   "thread": false,
+   "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n5ecgsvyjs2k",
+   "when": "2026-12-23T19:28:47.468000+00:00",
+   "who": "Camille Fournier"
+  },
+  "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5ed65xrv22k": {
+   "id": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5ed65xrv22k",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Also somehow this image reminds me of a nutsack sorry guys",
+   "thread": true,
+   "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n5ed65xrv22k",
+   "when": "2026-12-23T19:41:50.813000+00:00",
+   "who": "Camille Fournier"
+  },
+  "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5eh5tdezc2k": {
+   "id": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5eh5tdezc2k",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://www.eugenevinitsky.com/posts/writing-as-a-governor/",
+   "link_title": "Writing as a governor for LLM over-acceleration",
+   "links": [
+    [
+     64,
+     102,
+     "https://www.eugenevinitsky.com/posts/writing-as-a-governor/"
+    ]
+   ],
+   "text": "This is making the rounds for a reason: short and worth reading\nwww.eugenevinitsky.com/posts/writin...",
+   "thread": false,
+   "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n5eh5tdezc2k",
+   "when": "2026-12-23T20:53:14.625000+00:00",
    "who": "Camille Fournier"
   },
   "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n4yew4wpj22k": {
@@ -6690,5 +6781,5 @@
    "who": "Tim Bray"
   }
  },
- "updated": "2026-12-23T17:20:51.802860+00:00"
+ "updated": "2026-12-23T22:58:44.774374+00:00"
 }
