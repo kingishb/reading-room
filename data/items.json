@@ -4,115 +4,115 @@
   "Hacker News": [
    {
     "comments": "https://news.ycombinator.com/item?id=51008586",
-    "n": 275,
-    "points": 1410,
+    "n": 308,
+    "points": 1498,
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "url": "https://mistral.ai/news/mistral-discovery/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51012156",
-    "n": 672,
-    "points": 1288,
+    "n": 779,
+    "points": 1497,
     "title": "Starship Caught",
     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51008888",
-    "n": 78,
-    "points": 662,
+    "n": 94,
+    "points": 830,
     "title": "Tell HN: Upvote interesting stories on /newest",
     "url": "https://news.ycombinator.com/item?id=51008888"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51006911",
-    "n": 169,
-    "points": 521,
-    "title": "Endometriosis: A cancer-like phenomenon",
-    "url": "https://www.intechopen.com/chapters/1241764"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=51017091",
-    "n": 110,
-    "points": 426,
+    "n": 158,
+    "points": 711,
     "title": "Clint Eastwood has died",
     "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51012951",
-    "n": 189,
-    "points": 420,
-    "title": "OpenRouter Introduces \"Verified ZDR\"",
-    "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+    "comments": "https://news.ycombinator.com/item?id=51016411",
+    "n": 55,
+    "points": 516,
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51013015",
-    "n": 202,
-    "points": 406,
+    "n": 249,
+    "points": 490,
     "title": "The Blood programming language",
     "url": "https://github.com/anomalyco/blood"
    },
    {
+    "comments": "https://news.ycombinator.com/item?id=51012951",
+    "n": 212,
+    "points": 480,
+    "title": "Verified ZDR",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+   },
+   {
     "comments": "https://news.ycombinator.com/item?id=50998293",
-    "n": 97,
-    "points": 384,
+    "n": 113,
+    "points": 449,
     "title": "New York governor vetoes threat to the open web",
     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51012173",
-    "n": 145,
-    "points": 336,
+    "n": 204,
+    "points": 419,
     "title": "Google got Gemini back to the frontier",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51016411",
-    "n": 31,
-    "points": 310,
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "url": "https://news.ycombinator.com/item?id=51016411"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=51008021",
-    "n": 442,
-    "points": 294,
+    "n": 563,
+    "points": 400,
     "title": "Ask HN: Best book you read in 2026?",
     "url": "https://news.ycombinator.com/item?id=51008021"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51014479",
-    "n": 51,
-    "points": 225,
+    "n": 85,
+    "points": 327,
     "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
     "url": "https://mistral.ai/pricing/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51012335",
-    "n": 71,
-    "points": 186,
-    "title": "Anthropic's Crypto-Notes",
-    "url": "https://github.com/anthropics/crypto-notes"
+    "comments": "https://news.ycombinator.com/item?id=51018472",
+    "n": 16,
+    "points": 192,
+    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51015197",
-    "n": 50,
-    "points": 106,
-    "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-    "url": "https://tellviolet.com/"
+    "comments": "https://news.ycombinator.com/item?id=51017768",
+    "n": 91,
+    "points": 172,
+    "title": "The bitter lesson is still upon us",
+    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51014069",
-    "n": 77,
-    "points": 104,
-    "title": "BOOX Picco",
-    "url": "https://shop.boox.com/products/picco"
+    "comments": "https://news.ycombinator.com/item?id=51019266",
+    "n": 97,
+    "points": 133,
+    "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51019176",
+    "n": 21,
+    "points": 124,
+    "title": "Moonshot Kimi 3.2 Flash",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
    }
   ],
   "Lobsters": [
    {
     "comments": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
-    "n": 16,
-    "points": 69,
+    "n": 19,
+    "points": 77,
     "tags": [
      "rust",
      "security"
@@ -122,8 +122,8 @@
    },
    {
     "comments": "https://lobste.rs/s/azcrgi/ai_programming_languages_theory",
-    "n": 23,
-    "points": 45,
+    "n": 27,
+    "points": 46,
     "tags": [
      "ai",
      "pdf",
@@ -134,8 +134,8 @@
    },
    {
     "comments": "https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted",
-    "n": 2,
-    "points": 25,
+    "n": 6,
+    "points": 34,
     "tags": [
      "networking"
     ],
@@ -143,9 +143,20 @@
     "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html"
    },
    {
+    "comments": "https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays",
+    "n": 3,
+    "points": 2,
+    "tags": [
+     "c",
+     "plt"
+    ],
+    "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
+    "url": "https://sebsite.pw/w/20260910-incompletearrays.html"
+   },
+   {
     "comments": "https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid",
-    "n": 22,
-    "points": 83,
+    "n": 23,
+    "points": 84,
     "tags": [
      "css"
     ],
@@ -155,7 +166,7 @@
    {
     "comments": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives",
     "n": 9,
-    "points": 38,
+    "points": 40,
     "tags": [
      "ai"
     ],
@@ -165,7 +176,7 @@
    {
     "comments": "https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal",
     "n": 2,
-    "points": 15,
+    "points": 19,
     "tags": [
      "historical"
     ],
@@ -175,7 +186,7 @@
    {
     "comments": "https://lobste.rs/s/givqzm/joy_missing_out",
     "n": 11,
-    "points": 39,
+    "points": 44,
     "tags": [
      "philosophy"
     ],
@@ -185,7 +196,7 @@
    {
     "comments": "https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet",
     "n": 0,
-    "points": 3,
+    "points": 4,
     "tags": [
      "art",
      "osdev"
@@ -194,60 +205,9 @@
     "url": "https://goliath32.com/blog/piet.html"
    },
    {
-    "comments": "https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust",
-    "n": 18,
-    "points": 12,
-    "tags": [
-     "rust"
-    ],
-    "title": "2027 will be a pivotal year for Rust",
-    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/"
-   },
-   {
-    "comments": "https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request",
-    "n": 5,
-    "points": 17,
-    "tags": [
-     "clojure"
-    ],
-    "title": "Dirigo: A fast and small Clojure HTTP request router engine",
-    "url": "https://www.alexvear.com/blog/dirigo/"
-   },
-   {
-    "comments": "https://lobste.rs/s/e5wpnr/death_flash",
-    "n": 31,
-    "points": 53,
-    "tags": [
-     "web"
-    ],
-    "title": "The Death of Flash",
-    "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/"
-   },
-   {
-    "comments": "https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays",
-    "n": 0,
-    "points": 1,
-    "tags": [
-     "c",
-     "plt"
-    ],
-    "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
-    "url": "https://sebsite.pw/w/20260910-incompletearrays.html"
-   },
-   {
-    "comments": "https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs",
-    "n": 2,
-    "points": 37,
-    "tags": [
-     "programming"
-    ],
-    "title": "Curl 2026 unwrapped with graphs",
-    "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/"
-   },
-   {
     "comments": "https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms",
     "n": 0,
-    "points": 3,
+    "points": 6,
     "tags": [
      "math",
      "performance"
@@ -256,17 +216,63 @@
     "url": "https://www.benjoffe.com/fast-iso-week-date"
    },
    {
-    "comments": "https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis",
-    "n": 12,
-    "points": 43,
+    "comments": "https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request",
+    "n": 6,
+    "points": 17,
     "tags": [
-     "culture"
+     "clojure"
     ],
-    "title": "The Small Website Discoverability Crisis (2021)",
-    "url": "https://www.marginalia.nu/log/19-website-discoverability-crisis"
+    "title": "Dirigo: A fast and small Clojure HTTP request router engine",
+    "url": "https://www.alexvear.com/blog/dirigo/"
+   },
+   {
+    "comments": "https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust",
+    "n": 21,
+    "points": 12,
+    "tags": [
+     "rust"
+    ],
+    "title": "2027 will be a pivotal year for Rust",
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/"
+   },
+   {
+    "comments": "https://lobste.rs/s/e5wpnr/death_flash",
+    "n": 33,
+    "points": 54,
+    "tags": [
+     "web"
+    ],
+    "title": "The Death of Flash",
+    "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/"
+   },
+   {
+    "comments": "https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with",
+    "n": 0,
+    "points": 14,
+    "tags": [
+     "plt"
+    ],
+    "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
+    "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html"
+   },
+   {
+    "comments": "https://lobste.rs/s/lzueys/bloom_wip_design_language_for_agentic",
+    "n": 0,
+    "points": 3,
+    "tags": [
+     "building-ai-tooling",
+     "plt"
+    ],
+    "title": "Bloom: a (wip) design language for agentic development",
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/"
    }
   ],
   "NPR": [
+   {
+    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+    "when": "2026-12-23T06:11:14+00:00"
+   },
    {
     "title": "Clint Eastwood, who went from leading man to Oscar-winning director, dies at 96",
     "url": "https://www.npr.org/2026/12/22/522888620/clint-eastwood-who-went-from-leading-man-to-oscar-winning-director-dies-at-96",
@@ -298,24 +304,19 @@
     "when": "2026-12-22T14:43:21+00:00"
    },
    {
-    "title": "Joy Oladokun considers the weight of hope on her latest album",
-    "url": "https://www.npr.org/sections/world-cafe/2026/12/22/nx-s1-6070853/joy-oladokun-album-hope-is-a-heavy-thing",
+    "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
     "when": "2026-12-22T13:30:00+00:00"
    },
    {
-    "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-    "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+    "title": "Joy Oladokun considers the weight of hope on her latest album",
+    "url": "https://www.npr.org/sections/world-cafe/2026/12/22/nx-s1-6070853/joy-oladokun-album-hope-is-a-heavy-thing",
     "when": "2026-12-22T13:30:00+00:00"
    },
    {
     "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
     "when": "2026-12-22T13:19:50+00:00"
-   },
-   {
-    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-    "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-    "when": "2026-12-22T13:13:23+00:00"
    }
   ]
  },
@@ -2546,6 +2547,51 @@
    "when": "2026-12-22T22:56:31.980000+00:00",
    "who": "Liz Fong-Jones"
   },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5cvtb3svc2y": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5cvtb3svc2y",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://github.com/pierrec/lz4/pull/353",
+   "link_title": "proofs: prove the block codec's assembly correct on amd64 and arm64 by lizthegrey \u00b7 Pull Request #353 \u00b7 pierrec/lz4",
+   "links": [
+    [
+     272,
+     298,
+     "https://github.com/pierrec/lz4/pull/353"
+    ]
+   ],
+   "text": "SEVERAL\nHOURS\nLATER\n\nProud to say that the brand new amd64/arm64 assembly encoders and decoders that snissn and I contributed to lz4 v4.2.0 have now been formally checked to meet a Lean translated version of the official lz4 specification from Yann Collet's C repository. github.com/pierrec/lz4/...",
+   "thread": true,
+   "url": "https://bsky.app/profile/lizthegrey.com/post/3n5cvtb3svc2y",
+   "when": "2026-12-23T06:10:26.610000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5cvxbbpn22y": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5cvxbbpn22y",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "This does not mean the library has no bugs; a majority of the bugs in lz4's history have been entirely in the Go wrapper machinery around the assembly kernel, particularly around concurrent decoders, streams, implementing the Go reader/writer interfaces.\n\nBut this was a higher risk set of changes.",
+   "thread": true,
+   "url": "https://bsky.app/profile/lizthegrey.com/post/3n5cvxbbpn22y",
+   "when": "2026-12-23T06:12:41.021000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5cvxbyzq22y": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5cvxbyzq22y",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Replacing the entire assembly kernel that had been battle tested for 7+ years (and snissn writing a brand new encoder in asm) was non-trivial and thus the bump from .1 to .2, and I breathed a sigh of relief when it passed. I'd otherwise have a lot of egg on my face had there been major bugs.",
+   "thread": true,
+   "url": "https://bsky.app/profile/lizthegrey.com/post/3n5cvxbyzq22y",
+   "when": "2026-12-23T06:12:41.022000+00:00",
+   "who": "Liz Fong-Jones"
+  },
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2k4j57tg22m": {
    "id": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2k4j57tg22m",
    "kind": "bsky",
@@ -3443,6 +3489,25 @@
    "thread": true,
    "url": "https://bsky.app/profile/simonwillison.net/post/3n57qlr3qg22m",
    "when": "2026-12-21T23:58:47.024000+00:00",
+   "who": "Simon Willison"
+  },
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5danq6lnk2e": {
+   "id": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5danq6lnk2e",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://datasette.io/videos/day-22-opentelemetry-traces",
+   "link_title": "Using OpenTelemetry Traces in Datasette to fix slow SQL",
+   "links": [
+    [
+     246,
+     274,
+     "https://datasette.io/videos/day-22-opentelemetry-traces"
+    ]
+   ],
+   "text": "New on the Datasette Advent calendar: Using OpenTelemetry Traces in Datasette to fix slow SQL by @alexgarcia.xyz - if you're unfamiliar with OpenTelemetry and tracing this is a great intro even if you don't plan to use it with Datasette yourself datasette.io/videos/day-2...",
+   "thread": false,
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n5danq6lnk2e",
+   "when": "2026-12-23T09:24:12.262000+00:00",
    "who": "Simon Willison"
   },
   "at://did:plc:nvfposmpmhegtyvhbs75s3pw/app.bsky.feed.post/3n4gqb3j7bc2q": {
@@ -6583,5 +6648,5 @@
    "who": "Tim Bray"
   }
  },
- "updated": "2026-12-23T05:36:56.944717+00:00"
+ "updated": "2026-12-23T10:05:18.271119+00:00"
 }
