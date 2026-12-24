@@ -11,5 +11,8 @@
   {"name": "Simon Willison", "color": "#ddd0b4", "bsky": "simonwillison.net", "site": "https://simonwillison.net", "feed": "https://simonwillison.net/atom/entries/"},
   {"name": "David Beazley", "color": "#a9dcd3", "mastodon": "dabeaz@mastodon.social", "site": "https://www.dabeaz.com"},
   {"name": "Tim Bray", "color": "#e8b7e0", "mastodon": "timbray@cosocial.ca", "site": "https://www.tbray.org/ongoing/", "feed": "https://www.tbray.org/ongoing/ongoing.atom"},
-  {"name": "Armin Ronacher", "color": "#f3a99a", "bsky": "mitsuhiko.at", "site": "https://lucumr.pocoo.org", "feed": "https://lucumr.pocoo.org/feed.atom"}
+  {"name": "Armin Ronacher", "color": "#f3a99a", "bsky": "mitsuhiko.at", "site": "https://lucumr.pocoo.org", "feed": "https://lucumr.pocoo.org/feed.atom"},
+  {"name": "Rain (sunshowers)", "color": "#9fd0f0", "bsky": "sunshowers.io", "site": "https://sunshowers.io"},
+  {"name": "Ed (Polytoken)", "color": "#f0a8c8", "bsky": "ed3d.net", "site": "https://polytoken.dev"},
+  {"name": "Filippo Valsorda", "color": "#c8c8a0", "bsky": "filippo.abyssdomain.expert", "site": "https://words.filippo.io"}
 ]
