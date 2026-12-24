@@ -4,115 +4,115 @@
   "Hacker News": [
    {
     "comments": "https://news.ycombinator.com/item?id=51025885",
-    "n": 118,
-    "points": 810,
+    "n": 128,
+    "points": 900,
     "title": "Shellvetica",
     "url": "https://eieio.games/shellvetica/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51022690",
-    "n": 157,
-    "points": 512,
-    "title": "Undocumented Hacker News Features",
-    "url": "https://github.com/minimaxir/hacker-news-undocumented"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=51019176",
-    "n": 151,
-    "points": 461,
+    "n": 163,
+    "points": 473,
     "title": "Moonshot Kimi 3.2 Flash",
     "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
    },
    {
+    "comments": "https://news.ycombinator.com/item?id=51027707",
+    "n": 163,
+    "points": 374,
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "url": "https://news.ycombinator.com/item?id=51027707"
+   },
+   {
     "comments": "https://news.ycombinator.com/item?id=51019482",
-    "n": 165,
-    "points": 320,
+    "n": 171,
+    "points": 330,
     "title": "Baldur's Gate II",
     "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51026332",
-    "n": 142,
-    "points": 288,
+    "n": 159,
+    "points": 329,
     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51022963",
-    "n": 81,
-    "points": 288,
-    "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "url": "https://github.com/erfanzar/inferrex"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51023153",
-    "n": 293,
-    "points": 278,
-    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-    "url": "https://yle.fi/a/74-20263893"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51025260",
-    "n": 103,
-    "points": 259,
-    "title": "Beating optimized CUDA with ordinary Rust",
-    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51027707",
-    "n": 107,
-    "points": 244,
-    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-    "url": "https://news.ycombinator.com/item?id=51027707"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=50999769",
-    "n": 215,
-    "points": 160,
+    "n": 439,
+    "points": 328,
     "title": "We are entering the software singularity",
     "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
    },
    {
+    "comments": "https://news.ycombinator.com/item?id=51022963",
+    "n": 87,
+    "points": 294,
+    "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51025260",
+    "n": 119,
+    "points": 286,
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+   },
+   {
     "comments": "https://news.ycombinator.com/item?id=51001215",
-    "n": 42,
-    "points": 149,
+    "n": 46,
+    "points": 156,
     "title": "C Appreciation: Curl",
     "url": "https://aartaka.me/curl.html"
    },
    {
+    "comments": "https://news.ycombinator.com/item?id=51028704",
+    "n": 157,
+    "points": 153,
+    "title": "Ask HN: Books where one page holds what took you years to learn?",
+    "url": "https://news.ycombinator.com/item?id=51028704"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51028154",
+    "n": 30,
+    "points": 124,
+    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"
+   },
+   {
     "comments": "https://news.ycombinator.com/item?id=51022194",
-    "n": 16,
-    "points": 114,
+    "n": 17,
+    "points": 124,
     "title": "The UK Web Archive: continuing our work behind the scenes",
     "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51022222",
-    "n": 78,
-    "points": 112,
-    "title": "Companies Race to Make Their Cochlear Implants Invisible",
-    "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device"
+    "comments": "https://news.ycombinator.com/item?id=51028780",
+    "n": 11,
+    "points": 123,
+    "title": "Paged Out Issue #10 [pdf]",
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51026488",
-    "n": 30,
-    "points": 101,
+    "n": 36,
+    "points": 119,
     "title": "What happened to SkyMall's IP addresses?",
     "url": "https://quin.fyi/posts/skymall.html"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51028154",
-    "n": 24,
-    "points": 100,
-    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"
+    "comments": "https://news.ycombinator.com/item?id=51028083",
+    "n": 55,
+    "points": 105,
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
    }
   ],
   "Lobsters": [
    {
     "comments": "https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses",
     "n": 1,
-    "points": 37,
+    "points": 40,
     "tags": [
      "networking"
     ],
@@ -122,7 +122,7 @@
    {
     "comments": "https://lobste.rs/s/q0miir/radicle_1_11_0",
     "n": 5,
-    "points": 28,
+    "points": 32,
     "tags": [
      "release",
      "vcs"
@@ -131,9 +131,19 @@
     "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html"
    },
    {
+    "comments": "https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system",
+    "n": 0,
+    "points": 42,
+    "tags": [
+     "programming"
+    ],
+    "title": "The Shellvetica Font Operating System",
+    "url": "https://eieio.games/shellvetica/"
+   },
+   {
     "comments": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
     "n": 24,
-    "points": 116,
+    "points": 127,
     "tags": [
      "meta",
      "security"
@@ -142,19 +152,9 @@
     "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports"
    },
    {
-    "comments": "https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system",
-    "n": 0,
-    "points": 33,
-    "tags": [
-     "programming"
-    ],
-    "title": "The Shellvetica Font Operating System",
-    "url": "https://eieio.games/shellvetica/"
-   },
-   {
     "comments": "https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps",
-    "n": 1,
-    "points": 14,
+    "n": 2,
+    "points": 24,
     "tags": [
      "email"
     ],
@@ -162,20 +162,9 @@
     "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html"
    },
    {
-    "comments": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
-    "n": 47,
-    "points": 111,
-    "tags": [
-     "rust",
-     "security"
-    ],
-    "title": "The Rising Cost of Securing hyper",
-    "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/"
-   },
-   {
     "comments": "https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3",
     "n": 1,
-    "points": 11,
+    "points": 14,
     "tags": [
      "compilers",
      "hardware"
@@ -184,9 +173,20 @@
     "url": "https://hexrat.cc/pages/blog/2026_12_23"
    },
    {
+    "comments": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
+    "n": 50,
+    "points": 113,
+    "tags": [
+     "rust",
+     "security"
+    ],
+    "title": "The Rising Cost of Securing hyper",
+    "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/"
+   },
+   {
     "comments": "https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves",
-    "n": 15,
-    "points": 25,
+    "n": 18,
+    "points": 29,
     "tags": [
      "compsci"
     ],
@@ -194,9 +194,21 @@
     "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
    },
    {
+    "comments": "https://lobste.rs/s/e22jbw/paged_out_issue_10",
+    "n": 0,
+    "points": 10,
+    "tags": [
+     "pdf",
+     "release",
+     "security"
+    ],
+    "title": "Paged Out! Issue #10",
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf"
+   },
+   {
     "comments": "https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted",
     "n": 6,
-    "points": 57,
+    "points": 58,
     "tags": [
      "networking"
     ],
@@ -206,7 +218,7 @@
    {
     "comments": "https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays",
     "n": 4,
-    "points": 11,
+    "points": 12,
     "tags": [
      "c",
      "plt"
@@ -217,7 +229,7 @@
    {
     "comments": "https://lobste.rs/s/azcrgi/ai_programming_languages_theory",
     "n": 32,
-    "points": 52,
+    "points": 53,
     "tags": [
      "ai",
      "pdf",
@@ -227,21 +239,20 @@
     "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf"
    },
    {
-    "comments": "https://lobste.rs/s/e22jbw/paged_out_issue_10",
+    "comments": "https://lobste.rs/s/v6qqea/8_year_old_linux_kernel_flaw_gives",
     "n": 0,
-    "points": 4,
+    "points": 3,
     "tags": [
-     "pdf",
-     "release",
+     "linux",
      "security"
     ],
-    "title": "Paged Out! Issue #10",
-    "url": "https://pagedout.institute/download/PagedOut_010.pdf"
+    "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+    "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
    },
    {
     "comments": "https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet",
     "n": 0,
-    "points": 13,
+    "points": 14,
     "tags": [
      "art",
      "osdev"
@@ -252,24 +263,13 @@
    {
     "comments": "https://lobste.rs/s/qnqjwa/so_i_rewrote_my_game_c3",
     "n": 1,
-    "points": 6,
+    "points": 7,
     "tags": [
      "games",
      "video"
     ],
     "title": "So, I rewrote my game in C3",
     "url": "https://www.youtube.com/watch?v=Cz3uqZJfPNA"
-   },
-   {
-    "comments": "https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms",
-    "n": 0,
-    "points": 19,
-    "tags": [
-     "math",
-     "performance"
-    ],
-    "title": "Fast ISO Week Date Algorithms",
-    "url": "https://www.benjoffe.com/fast-iso-week-date"
    }
   ],
   "NPR": [
@@ -2258,6 +2258,25 @@
    "when": "2026-12-23T20:53:14.625000+00:00",
    "who": "Camille Fournier"
   },
+  "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5eongpuak2k": {
+   "id": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5eongpuak2k",
+   "images": [
+    {
+     "alt": "My husband by an inlet with boats in the background, wearing an old man sweater",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:i4ezqebero3mewqhu4tkmaet/bafkreieadcobqyxyu5pkjfmz4ozpjxehstqpjc37lz667qx72scmumnsd4",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i4ezqebero3mewqhu4tkmaet/bafkreieadcobqyxyu5pkjfmz4ozpjxehstqpjc37lz667qx72scmumnsd4"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "GTAVI",
+   "thread": false,
+   "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n5eongpuak2k",
+   "when": "2026-12-23T23:07:14.465000+00:00",
+   "who": "Camille Fournier"
+  },
   "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n4yew4wpj22k": {
    "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n4yew4wpj22k",
    "kind": "bsky",
@@ -2711,6 +2730,19 @@
    "thread": true,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n5e3a6ulik2w",
    "when": "2026-12-23T17:19:48.931000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5ermzmwj22l": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5ermzmwj22l",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "github have enough os x workers so open source projects can land commits challenge: impossible",
+   "thread": false,
+   "url": "https://bsky.app/profile/lizthegrey.com/post/3n5ermzmwj22l",
+   "when": "2026-12-24T00:00:41.964000+00:00",
    "who": "Liz Fong-Jones"
   },
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2k4j57tg22m": {
@@ -3631,6 +3663,304 @@
    "when": "2026-12-23T09:24:12.262000+00:00",
    "who": "Simon Willison"
   },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n57eiepzj22y": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n57eiepzj22y",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "american tipping culture is unimpeachable and other countries should follow our example",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n57eiepzj22y",
+   "when": "2026-12-21T20:22:08.493000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n57kvtlvi22a": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n57kvtlvi22a",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "the noble F150 is an important part of American culture",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n57kvtlvi22a",
+   "when": "2026-12-21T22:17:02.744000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n57thjdzvs2y": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n57thjdzvs2y",
+   "images": [
+    {
+     "alt": "101 likes for a great post",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:klhtmrnregub7we7h6jwiljm/bafkreigz5fi5ju5zvb3z7ooeuhxnw57nv6zwhqmq4x5svv4uuqmy4fivee",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:klhtmrnregub7we7h6jwiljm/bafkreigz5fi5ju5zvb3z7ooeuhxnw57nv6zwhqmq4x5svv4uuqmy4fivee"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "read em and weep, suckers",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n57thjdzvs2y",
+   "when": "2026-12-22T00:50:05.916000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n57tvmv4ys2y": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n57tvmv4ys2y",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "18oz denim is a lot of denim. I may catch the wind and blow away",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n57tvmv4ys2y",
+   "when": "2026-12-22T00:57:59.384000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n57txe5zik2y": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n57txe5zik2y",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "I was not prepared.",
+   "thread": true,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n57txe5zik2y",
+   "when": "2026-12-22T00:58:57.347000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n57tyyf62k2y": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n57tyyf62k2y",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "hoist the mainsail! \ud83e\udd38\u200d\u2642\ufe0f",
+   "thread": true,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n57tyyf62k2y",
+   "when": "2026-12-22T00:59:52.107000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5bulynsi22e": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5bulynsi22e",
+   "images": [
+    {
+     "alt": "A digital car instrument cluster displays a central \"Trip 2\" summary showing a time of 424:05:28, 80.2 MPG, and 9999.9 mi with 6763.0 electric, alongside a speedometer reading 0 MPH and a power gauge indicating READY at 100%. This alt text was generated with AI.",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:klhtmrnregub7we7h6jwiljm/bafkreignaulc7fjl3z2tke5rjbncgzrybxfyxtzbsgrangaw67cxvc4toq",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:klhtmrnregub7we7h6jwiljm/bafkreignaulc7fjl3z2tke5rjbncgzrybxfyxtzbsgrangaw67cxvc4toq"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "turns out that 20-30 miles of electric is a lot",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5bulynsi22e",
+   "when": "2026-12-22T20:15:49.395000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5byuz2w7s2h": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5byuz2w7s2h",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "\"Tesla has long positioned itself as a company whose cars can do what others can\u2019t.\"\n\nyep.",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5byuz2w7s2h",
+   "when": "2026-12-22T21:32:26.787000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5byvrhgrs2h": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5byvrhgrs2h",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "(brake, mostly)",
+   "thread": true,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5byvrhgrs2h",
+   "when": "2026-12-22T21:32:52.364000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5bzedcbdk2h": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5bzedcbdk2h",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "morons: \"superintelligence is coming\"\n\nme: \"it told me it was done and I had to ask it if it had tested whether it could read the file it made\"",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5bzedcbdk2h",
+   "when": "2026-12-22T21:41:00.830000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5bzhfcris2h": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5bzhfcris2h",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "don't get me wrong: it is amazing that the bear dances at all\n\nbut also don't piss in the air and scream delightedly that it is raining",
+   "thread": true,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5bzhfcris2h",
+   "when": "2026-12-22T21:42:43.608000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5bzulbzyk2g": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5bzulbzyk2g",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "a friend mentioned that they want to do Global Game Jam this year. I hadn\u2019t heard that name in a minute, went to look it up\n\nwhat\u2019s that? they just partnered with the government of the United Arab Emirates to run a game jam? and they\u2019re advertising Unreal Editor for Fortnite at people?\n\ni\u2026see",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5bzulbzyk2g",
+   "when": "2026-12-22T21:50:06.079000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5bzwol5fs2g": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5bzwol5fs2g",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "(are these similarly bad things? ask again later, but neither seem like a good idea)",
+   "thread": true,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5bzwol5fs2g",
+   "when": "2026-12-22T21:51:16.635000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5c3j7usls2h": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5c3j7usls2h",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "I had to tell the same agent three times in two hours to stop sending out subagents to perform repeated iterations of a task and just to go file the jira ticket itself\n\n(my /feedback processor)",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5c3j7usls2h",
+   "when": "2026-12-22T22:19:32.500000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5c3mgsovc2h": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5c3mgsovc2h",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "\"You told me twice already not to do that, and I kept doing it.\"\n\nyes, uh. you did. that is in fact what you did",
+   "thread": true,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5c3mgsovc2h",
+   "when": "2026-12-22T22:21:20.434000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5c4kzhark2h": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5c4kzhark2h",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "oat milk? why not groat milk??",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5c4kzhark2h",
+   "when": "2026-12-22T22:38:26.615000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5cbjywa5s2d": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5cbjywa5s2d",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Solomon?\n\nquaint",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5cbjywa5s2d",
+   "when": "2026-12-23T00:07:21.212000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5cbzrl7qc2d": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5cbzrl7qc2d",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "everyone who is gorkin it over exponential growth must be made to reckon with the spectre of exponential difficulty",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5cbzrl7qc2d",
+   "when": "2026-12-23T00:16:10.382000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5cndtgguk2c": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5cndtgguk2c",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "\"and if we do say so ourselves, VERY handsome.\"",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5cndtgguk2c",
+   "when": "2026-12-23T03:38:39.026000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5cnme7prs2h": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5cnme7prs2h",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "we are going to need an actual federal division for this shit\n\n\"self-regulation\" creates guest-blogging poodles",
+   "thread": true,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5cnme7prs2h",
+   "when": "2026-12-23T03:43:25.068000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5dpmj256c2h": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5dpmj256c2h",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "it's really funny that camera reviewers etc. are talking about custom firmware and going \"it's really clear why features take so long from manufacturers, they work so hard on usability...\"\n\nI have used these cameras, I refuse to believe that usability is first, second, or ninetieth on the mfg's mind",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5dpmj256c2h",
+   "when": "2026-12-23T13:51:57.350000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5dqgahcys2h": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5dqgahcys2h",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "i can't decide which is more disgusting, charts or claude",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5dqgahcys2h",
+   "when": "2026-12-23T14:06:20.760000+00:00",
+   "who": "Ed (Polytoken)"
+  },
   "at://did:plc:nvfposmpmhegtyvhbs75s3pw/app.bsky.feed.post/3n4gqb3j7bc2q": {
    "id": "at://did:plc:nvfposmpmhegtyvhbs75s3pw/app.bsky.feed.post/3n4gqb3j7bc2q",
    "kind": "bsky",
@@ -4182,6 +4512,432 @@
    "when": "2026-12-12T16:39:10.002000+00:00",
    "who": "David Crawshaw"
   },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n53bc3dopc2t": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n53bc3dopc2t",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Like. I think one of the ways in which things of value are created is by picking a direction and committing to it. Commitment is a very costly action. LLMs have made it easier to commit more carefully, but they have also hidden/externalized the costs of not committing in a really bad way",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n53bc3dopc2t",
+   "when": "2026-12-20T05:14:17.146000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n53bc3dxik2t": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n53bc3dxik2t",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "LLMs making it much easier to not commit means you have tons of people who truly don't know anything (and will freely tell you this) throwing stuff out and not sticking with it. At best, this is freeloading off of a (formerly) costly signal. At worst, this is an intensely destructive action",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n53bc3dxik2t",
+   "when": "2026-12-20T05:14:17.147000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n54tvagahc27": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n54tvagahc27",
+   "images": [
+    {
+     "alt": "//! A type's name, which its witness carries in const arguments.\n//!\n//! Each function here writes as much as fits, from `at` on, and gives where the whole would end.\n\nuse super::spelling::Arguments;\nuse crate::intrinsics::truncating_cast;\nuse crate::marker::PhantomData;\n\nconst END: u8 = 0;\n\n// Each hole stands for the next argument. The first is for a type or an unsigned number.\nconst HOLE: u8 = 1;\nconst BOOL_HOLE: u8 = 2;\nconst CHAR_HOLE: u8 = 3;\nconst I8_HOLE: u8 = 4;\nconst I16_HOLE: u8 = 5;\nconst I32_HOLE: u8 = 6;\nconst I64_HOLE: u8 = 7;\n\n/// Sixteen bytes of a name, four to a number with the first highest, and then the rest.",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sl3g3nhnad34sfhjnqdivbzd/bafkreicrr6x3b7viahjqwmonmenafts763adgkd45av2jhfbunuzotuzeu",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sl3g3nhnad34sfhjnqdivbzd/bafkreicrr6x3b7viahjqwmonmenafts763adgkd45av2jhfbunuzotuzeu"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Excerpt from the Rattle source code. I'm going to key management service",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n54tvagahc27",
+   "when": "2026-12-20T20:19:47.091000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n54tyuhnkk27": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n54tyuhnkk27",
+   "images": [
+    {
+     "alt": "ah, after much considerationi have come to the conclusion that the reason you dipshits don't read the code any more is because of how much it SUCKS",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sl3g3nhnad34sfhjnqdivbzd/bafkreicnfci42oabmialscwbksdf3nkl7vwkgqa2tsxfu7xlpswdafydyu",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sl3g3nhnad34sfhjnqdivbzd/bafkreicnfci42oabmialscwbksdf3nkl7vwkgqa2tsxfu7xlpswdafydyu"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "In the wise words of @elizas.website:",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n54tyuhnkk27",
+   "when": "2026-12-20T20:21:48.774000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n54uyygchk27": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n54uyygchk27",
+   "images": [
+    {
+     "alt": "/// A shorter run doesn't repay the calls.\npub(super) const LEAST_IN_BULK: usize = 16;\n\nconst FIRST_PUT: usize = 16;\n\n/// Values of up to this many bytes are put in blocks at first.\nconst MOST_IN_BLOCKS: usize = 4;\n\nconst FIRST_BLOCKS: usize = 16;\n\n/// What a step reads stays in the processor's cache.\nconst MOST_BYTES: usize = 8192;\n\n/// Fills each slot with a copy. A value that is overwritten leaks.\n///\n/// O3 stores vectors of such values without loading any. For other sizes, each step doubles what is full.\npub(crate) fn fill_with_copies<T: Copy>(slots: &mut [Slot<T>], value: T)",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sl3g3nhnad34sfhjnqdivbzd/bafkreiao3p25at35ohpp4ftih5njfeghnw6rsz7qyxiui4bs32am63jo5q",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sl3g3nhnad34sfhjnqdivbzd/bafkreiao3p25at35ohpp4ftih5njfeghnw6rsz7qyxiui4bs32am63jo5q"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "What the fuck is this",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n54uyygchk27",
+   "when": "2026-12-20T20:39:46.668000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n54vk736ms27": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n54vk736ms27",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Claude turned a fucking compiler optimization level into the subject of a sentence. Hats off \u2014 didn't think that was possible",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n54vk736ms27",
+   "when": "2026-12-20T20:49:24.071000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n54wa5gres27": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n54wa5gres27",
+   "images": [
+    {
+     "alt": "Three pyramid diagrams compare American, European, and International date-time formatting using stacked horizontal bands of varying widths, with sources listed at the bottom as \"CLDR 38.1 / ISO 8601\":\n * American (example: \"12/31/2021 11:59:59 PM\"): Ordered from top to bottom as am/pm, sec, minute, hour, year, day, month. The am/pm and year bands protrude past the pyramid outline, while hour and month are narrower than the outline.\n * European (example: \"31.12.2021 23:59:59\"): Ordered from top to bottom as sec, minute, hour, year, month, day. The year and month bands protrude past the pyramid outline, while day is narrower.\n * International (example: \"2021-12-31T23:59:59\"): Ordered from top to bottom as sec, minute, hour, day, month, year, fitting cleanly within a single pyramid from smallest unit at the top to largest at the bottom.",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sl3g3nhnad34sfhjnqdivbzd/bafkreifhfqknet232okqjpghpsv3qcu7cccb5eu2jtvmwikqkp3qgq7btq",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sl3g3nhnad34sfhjnqdivbzd/bafkreifhfqknet232okqjpghpsv3qcu7cccb5eu2jtvmwikqkp3qgq7btq"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n54wa5gres27",
+   "when": "2026-12-20T21:01:40.550000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n54wnwhevc27": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n54wnwhevc27",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "mb this is like a religious belief. Maybe Claude is panpsychic and thinks opt level 3 has a soul",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n54wnwhevc27",
+   "when": "2026-12-20T21:09:22.993000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n55ax2gbcs27": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n55ax2gbcs27",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "By the way. The opening line in the readme says \"Rattle is a Rust-like, dependently-typed language\"\n\nYou might imagine you can do\n\nfn foo(n: usize) -> [u8; n]\n\nwhich is the thing dependent typing lets you do\n\nBut you cannot. The verifier is dependently typed, not the actual runtime language",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n55ax2gbcs27",
+   "when": "2026-12-21T00:13:26.559000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n55b3szgzs27": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n55b3szgzs27",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "A Rust-like language with first-class syntax for pre/postconditions, annotations like \"always terminates\"/\"never panics\", etc is valuable. But not like this",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n55b3szgzs27",
+   "when": "2026-12-21T00:16:06.572000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n574h3vz4k2z": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n574h3vz4k2z",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://claude.ai/share/45417a4d-b580-41ce-958f-fe46c3c9caf7",
+   "link_title": "Random number list analysis",
+   "links": [],
+   "text": "Had Claude make a (biased) RNG that makes pangram believe that it's 100% AI",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n574h3vz4k2z",
+   "when": "2026-12-21T17:58:15.763000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n574jaitik2z": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n574jaitik2z",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "At least when it comes to numbers,some of the things Pangram is indexing on seem to be captured by this",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n574jaitik2z",
+   "when": "2026-12-21T17:59:27.682000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n57bvrvsgs2z": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n57bvrvsgs2z",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "No we don't. This is not true. LLMs' English is at a native (though admittedly strange) level. You can tell an LLM to put in ESL markers (dropping articles for example) but I don't think that's what people are concerned about",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n57bvrvsgs2z",
+   "when": "2026-12-21T19:35:57.293000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n57c3iyuoc2z": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n57c3iyuoc2z",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Every single big name instance of accused AI usage in English that I've looked at is quite obviously at least AI-assisted, if not entirely AI-written. At no point have I felt it's a close call",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n57c3iyuoc2z",
+   "when": "2026-12-21T19:39:09.286000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5a7jayhnk26": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5a7jayhnk26",
+   "images": [
+    {
+     "alt": "Slay the Spire 2 run summary screen. A Defect run at Ascension 10, singleplayer standard, ended on floor 49 with 53/112 HP, 457 gold, two potions and a time of 45:35. Green text reads, \"The Defect tried its best, but it wasn't enough...\" Dated December 21, 2026, seed SJ7HWHPXYK8P, version v0.115.0.\n\nRows of icons show the path through three acts: Underdocks, Hive and Glory, with Glory ending in two bosses. Below are 28 relics, including an ice cream cone, a strawberry, a pear and a lizard tail.\n\nThe 30-card deck: Strike+, 3 Defend+ (one enchanted), Defend, Zap+, Dualcast, Ascender's Bane, Greed, Sunder, Go for the Eyes+, Equilibrium+, Chaos+, Glacier, Adaptive Strike, All for One, Bulk Up+, Rain Shot, Capacitor+, Finesse, Tesla Coil+, Infinite Blades+, Shadow Step+, Iteration+, Juggernaut+, Creative AI+, Coolheaded+, Dredge+, Shrug It Off+ and Convergence+.",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sl3g3nhnad34sfhjnqdivbzd/bafkreia6f2m3gqaulyjvwns6w3h6tm3qsycwx4tmb76siwowsyck4qvqsm",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sl3g3nhnad34sfhjnqdivbzd/bafkreia6f2m3gqaulyjvwns6w3h6tm3qsycwx4tmb76siwowsyck4qvqsm"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Had the legendary tent shovel girya prismatic gem daughter of the wind juggernaut combo lmao, two incredibly low probability combos at the same time #sts2",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5a7jayhnk26",
+   "when": "2026-12-22T04:25:49.153000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5a7k6s3bk26": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5a7k6s3bk26",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Oh also infinite blades because why not",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5a7k6s3bk26",
+   "when": "2026-12-22T04:26:20.406000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5busmw6wc2c": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5busmw6wc2c",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "realized that databases have a simpler time ordering things than iddqd because they don't support user-specified Ord impls. so no need to handle adversarial/lawless Ord. fascinating",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5busmw6wc2c",
+   "when": "2026-12-22T20:19:31.974000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5buwmg7hs22": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5buwmg7hs22",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "the level of difficulty with adversarial comparators is absurd lol. super worth doing (currently working on BiOrdMap which I've wanted forever) but wow",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5buwmg7hs22",
+   "when": "2026-12-22T20:21:45.668000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5bvda7ez22c": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5bvda7ez22c",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Being able (in iddqd-btree) to pass in a custom comparator into each entry search is a superpower though. At the risk of an increase in the likelihood of shooting yourself in the foot, it opens up some incredible possiblities. Wonderful stuff",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5bvda7ez22c",
+   "when": "2026-12-22T20:28:49.068000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5c3rcmvic2e": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5c3rcmvic2e",
+   "images": [
+    {
+     "alt": "\"I'll build a Watchman-style watcher in Rust, with a simulated filesystem for model-based testing, and check it on real Linux, macOS and illumos.\"\n\nwith steps:\n\nLook over repo, toolchain and remote hosts\n\nSettle design and correctness properties\n\nBuild core engine and VFS layer\n\nBuild simulator and model-based tests\n\nWrite Linux, macOS and illumos backends\n\nBuild daemon, client and CLI\n\nStress test on all three platforms\n\nReview, fix and document",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sl3g3nhnad34sfhjnqdivbzd/bafkreic7d756sq7ezyzysjvfe5umpedwonhv43ebrmb6cqqbpqvix2piby",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sl3g3nhnad34sfhjnqdivbzd/bafkreic7d756sq7ezyzysjvfe5umpedwonhv43ebrmb6cqqbpqvix2piby"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Let's see how this goes",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5c3rcmvic2e",
+   "when": "2026-12-22T22:24:03.821000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5c6ox4xhc24": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5c6ox4xhc24",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Well it's found two illumos kernel bugs so far",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5c6ox4xhc24",
+   "when": "2026-12-22T23:16:25.881000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5c6stssb224": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5c6stssb224",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "and a kernel deadlock lol...",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5c6stssb224",
+   "when": "2026-12-22T23:18:36.621000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5clf6k4w222": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5clf6k4w222",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "I don't like YOUR COMMUNITIES' sex norms. Don't bring the bay area into it",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5clf6k4w222",
+   "when": "2026-12-23T03:03:36.752000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5clf6kmk222": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5clf6kmk222",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Fucking creeps",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5clf6kmk222",
+   "when": "2026-12-23T03:03:36.753000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5cs66uzsc22": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5cs66uzsc22",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "This thread describes my reaction to Dune 3 far more eloquently than I can",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5cs66uzsc22",
+   "when": "2026-12-23T05:04:58.421000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5e3lbgjsk22": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5e3lbgjsk22",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://damiajayi.substack.com/p/101-dogs-of-tirana",
+   "link_title": "101. Dogs of Tirana",
+   "links": [],
+   "text": "Well this brought me to tears",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5e3lbgjsk22",
+   "when": "2026-12-23T17:26:00.714000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5e4cu4njc22": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5e4cu4njc22",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "I think if there's one shared experience across immigrants, especially those like myself who have no inheritance or really anything else as a fallback, it is the drive that comes from precarity. It feels like you're under a cloud of suspicion all the time and have to be clearly extraordinary",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5e4cu4njc22",
+   "when": "2026-12-23T17:39:12.065000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5e4wqcctc22": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5e4wqcctc22",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "I should rewatch this",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5e4wqcctc22",
+   "when": "2026-12-23T17:50:19.145000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5e56gyk2s22": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5e56gyk2s22",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "At Meta I once interacted with someone on a different team who was very clearly treating me as lesser because I was a brown immigrant. Condescendingly explaining source control concepts to me, even though I had spent a lot more time working on the problem than he had",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5e56gyk2s22",
+   "when": "2026-12-23T17:54:37.824000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5e5co47ic22": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5e5co47ic22",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "I was still cis-presenting at the time. it'd probably be even worse if I'd presented as I do now, without the track record I've built up since",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5e5co47ic22",
+   "when": "2026-12-23T17:56:59.502000+00:00",
+   "who": "Rain (sunshowers)"
+  },
   "at://did:plc:ucct3fwwarzd7rety6nzq4cc/app.bsky.feed.post/3mys67ful5s2a": {
    "id": "at://did:plc:ucct3fwwarzd7rety6nzq4cc/app.bsky.feed.post/3mys67ful5s2a",
    "images": [],
@@ -4577,6 +5333,434 @@
    "url": "https://bsky.app/profile/bcantrill.bsky.social/post/3n5cnyk4sf226",
    "when": "2026-12-23T03:50:13.916000+00:00",
    "who": "Bryan Cantrill"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3mzdgpm5fcl2t": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3mzdgpm5fcl2t",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Kinda sad about the OpenSSH choice of post-quantum auth algorithm, Ed25519 + ML-DSA-44.\n\nI would have gone with pure ML-DSA-44, but hybrid had one advantage: hardware support.\n\nUnfortunately, they chose Ed25519 which won't work with TPMs, SEs, and pre-2024 PIV YubiKeys.",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3mzdgpm5fcl2t",
+   "when": "2026-11-02T13:31:51.059000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3mzdgpmbvtl2t": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3mzdgpmbvtl2t",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Given this, I *could* make yubikey-agent support these keys on YubiKey 5.7+ (with Ed25519 touch-protected, and ML-DSA just PIN-wrapped), but if most folks will need to buy a new YubiKey anyway, they might as well wait and buy a proper ML-DSA one next year...",
+   "thread": true,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3mzdgpmbvtl2t",
+   "when": "2026-11-02T13:31:51.209000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3mhcl27bn2j": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3mhcl27bn2j",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://github.com/FiloSottile/age/releases/tag/v1.4.0",
+   "link_title": "Release age v1.4.0: post-quantum by default \u00b7 FiloSottile/age",
+   "links": [
+    [
+     244,
+     273,
+     "https://age-encryption.org/pq-warning"
+    ]
+   ],
+   "text": "Migrating the age ecosystem to post-quantum keys is overdue.\n\nage v1.4.0 now defaults to post-quantum keys and warns if you encrypt with legacy keys. You should generate new keys and re-encrypt and/or rotate encrypted secrets.\n\nMore details at age-encryption.org/pq-warning.",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3mhcl27bn2j",
+   "when": "2026-12-01T14:26:48.124000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3msibaeik22": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3msibaeik22",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "This is the one thing you should read about the Anthropic lattice cryptography result.\n\nCarry on rolling out post-quantum cryptography.",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3msibaeik22",
+   "when": "2026-12-01T17:46:50.562000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3qzgy5lyk2l": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3qzgy5lyk2l",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://github.com/str4d/age-plugin-yubikey/releases/tag/v0.6.0",
+   "link_title": "Release age-plugin-yubikey v0.6.0 \u00b7 str4d/age-plugin-yubikey",
+   "links": [],
+   "text": "age-plugin-yubikey v0.6.0 by @str4d.xyz supports hybrid post-quantum keys on regular YubiKeys by storing the PQ half PIN-protected in a PIV data object.\n\nToday is a good time to rotate age keys.",
+   "thread": true,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3qzgy5lyk2l",
+   "when": "2026-12-03T10:02:02.626000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3r3sugt4u2j": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3r3sugt4u2j",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [
+    [
+     166,
+     195,
+     "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5581"
+    ]
+   ],
+   "text": "Since it might be relevant to folks planning, the Go FIPS 140-3 module v1.26.0 is now fully certified, and includes both ML-KEM and (when used with Go 1.27) ML-DSA.\n\ncsrc.nist.gov/projects/cry...\n\nReally happy I snuck ML-DSA in as a contingency a year ago.",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3r3sugt4u2j",
+   "when": "2026-12-03T10:44:28.801000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3r3suyy6m2j": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3r3suyy6m2j",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://geomys.org/fips140",
+   "link_title": "Geomys FIPS 140-3 Services",
+   "links": [
+    [
+     12,
+     30,
+     "https://geomys.org/fips140"
+    ]
+   ],
+   "text": "You can hit geomys.org/fips140 if you need to buy something from us real quick, but you can also just use it without talking to us.\n\n(This was an explicit money-losing choice I made precisely to mitigate the negative impact of FIPS 140-3, including in scenarios like this.)",
+   "thread": true,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3r3suyy6m2j",
+   "when": "2026-12-03T10:44:29.075000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tlywxnm52j": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tlywxnm52j",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://words.filippo.io/nsa-advisory/",
+   "link_title": "What to Make of the NSA Advisory",
+   "links": [
+    [
+     71,
+     101,
+     "https://words.filippo.io/nsa-advisory/"
+    ],
+    [
+     245,
+     272,
+     "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    ]
+   ],
+   "text": "I am being asked if I stand by my interpretation of the NSA advisory. (words.filippo.io/nsa-advisory/)\n\nYes. Completely.\n\n> As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1).\n\u2192 blog.google/security/kee...",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3tlywxnm52j",
+   "when": "2026-12-04T10:39:31.758000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tmt3wwzv2j": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tmt3wwzv2j",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "If you are a policy decision-maker and for some reason you follow and trust me:\n\n1. fund and enable your teams responsible for the PQC migration;\n\n2. NOW IS NOT THE TIME FOR OPINIONS, the NSA relented on allowing hybrids, you should not require them where everyone else doesn't.",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3tmt3wwzv2j",
+   "when": "2026-12-04T10:54:09.813000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tsxnqvt227": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tsxnqvt227",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "",
+   "thread": true,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3tsxnqvt227",
+   "when": "2026-12-04T12:44:05.172000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tsxohodk27": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tsxohodk27",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://www.linkedin.com/posts/alfredmenezes_the-recent-nsa-statements-prioritize-the-share-7534562437266681856-ojvW/",
+   "link_title": "The recent NSA statements prioritize the removal of the elliptic curves P-256 and Curve25519 (without explicitly naming these curves) but allow P-384. They also allow 3072-bit RSA and note that\u2026 | Alf...",
+   "links": [],
+   "text": "",
+   "thread": true,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3tsxohodk27",
+   "when": "2026-12-04T12:44:05.173000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tuscrp2s2i": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tuscrp2s2i",
+   "images": [
+    {
+     "alt": "",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:x2nsupeeo52oznrmplwapppl/bafkreieqgoanlbrsnimmxb256zy2pv3bv7wiu6tnusklpnl7bstwnopma4",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:x2nsupeeo52oznrmplwapppl/bafkreieqgoanlbrsnimmxb256zy2pv3bv7wiu6tnusklpnl7bstwnopma4"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [
+    [
+     16,
+     51,
+     "https://unmitigatedrisk.com/2026/12/why-your-ca-is-about-to-have-a-busy-december/"
+    ]
+   ],
+   "text": "As for urgency, unmitigatedrisk.com/2026/12/why-... correctly points out that Chrome's actual deadline is not in three months. It's in 10 days.\n\nThey are telling CAs to transition off P-256 by the end of next week. This is as fast as anything can move without breaking millions of websites.",
+   "thread": true,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3tuscrp2s2i",
+   "when": "2026-12-04T13:16:53.374000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3udfk6o5h2j": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3udfk6o5h2j",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [
+    [
+     0,
+     23,
+     "https://golang.org/x/crypto/ssh"
+    ],
+    [
+     134,
+     160,
+     "https://pkg.go.dev/golang.org/x/crypto/ssh@v0.59.1-0.20261204172400-d9f41beb107f#CompositePrivateKey"
+    ]
+   ],
+   "text": "golang.org/x/crypto/ssh v0.59.1-0.20261204172400-d9f41beb107f just landed support for ssh-mldsa44-ed25519 keys. It requires Go 1.27.\n\npkg.go.dev/golang.org/x... \n\nTell your favorite code forge, CI system, VM host, PaaS, access proxy, infrastructure identity provider, SSH CA, SFTP server, etc.",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3udfk6o5h2j",
+   "when": "2026-12-04T17:38:11.048000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wcio46kw2u": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wcio46kw2u",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Passkeys are fine. Yes, they are mostly P-256, but funnily enough cryptography is almost irrelevant to security!\n\nEven if it's broken, attackers can't get the public key. You still get phishing resistance and protection against credential stuffing, which are 99% of the value.",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3wcio46kw2u",
+   "when": "2026-12-05T12:27:21.560000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wcioarzo2u": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wcioarzo2u",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "The one bad consequence is that an attacker with undetected, read-only database access can log in as anyone to that one compromised website.\n\nAnything else requires breaking TLS, which means you have bigger problems, because presumably you were exchanging that passkey for a session cookie anyway.",
+   "thread": true,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3wcioarzo2u",
+   "when": "2026-12-05T12:27:21.710000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wcncf2ns2d": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wcncf2ns2d",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "It does mean you now need to invalidate and rotate all passkey records if you learn your database got popped, though, which was not true last week.",
+   "thread": true,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3wcncf2ns2d",
+   "when": "2026-12-05T12:29:57.052000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3x4a76vcs23": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3x4a76vcs23",
+   "images": [
+    {
+     "alt": "If at this point you are convinced there is a barely-practical attack on 256-bit ECC, but you're discounting it because of the \"barely-\" part, remember that the difference between an attack taking 3 months and 3 days is just 5 bits of security.\n\nAre you sure we are estimating right? Do you trust the NSA to have disclosed the right number? Really? And what if Claude shaves 5 bits off next week? Will they tell us?\n\nSeeing some truly unprecedented levels of trust in the NSA from some parties this week.",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:x2nsupeeo52oznrmplwapppl/bafkreibm3pp6627ayqyb2il4jm7qojzagmbrgf6cnw3ivvl4cp73dpbcz4",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:x2nsupeeo52oznrmplwapppl/bafkreibm3pp6627ayqyb2il4jm7qojzagmbrgf6cnw3ivvl4cp73dpbcz4"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "I deleted this post because some folks could not parse it.\n\nI am not saying you should doubt there is an attack. I am saying we should worry it might be or become cheaper soon.\n\nI am talking to the people who believe this is real but are skeptical it matters urgently. That's trusting the NSA.",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3x4a76vcs23",
+   "when": "2026-12-05T20:07:54.781000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3x4un6orc25": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3x4un6orc25",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "To fully spell it out:\n\n1. I am confident in what I wrote on Dec 2nd.\n2. I have no specific reason to believe it is any worse than that.\n3. We should not *assume* it could not be/get worse.\n4. What we know is already enough to move very rapidly.\n5. Rapidly doesn't mean YOLO.",
+   "thread": true,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3x4un6orc25",
+   "when": "2026-12-05T20:19:20.545000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3x4unkdss25": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3x4unkdss25",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "For example, this is more important than anything else to do with cryptography. It's not more important than patching RCEs. It's not more important than our teams' mental health.",
+   "thread": true,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3x4unkdss25",
+   "when": "2026-12-05T20:19:20.546000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4l5zknbws25": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4l5zknbws25",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://github.com/golang/go/issues/84037",
+   "link_title": "crypto/tls: omitting ML-DSA from signature_algorithms_cert breaks ML-DSA chains in OpenSSL \u00b7 Issue #84037 \u00b7 golang/go",
+   "links": [],
+   "text": "Can you tell I am a little tired of middleboxes breaking the Internet?",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n4l5zknbws25",
+   "when": "2026-12-13T19:33:14.159000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vcnlfths2a": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vcnlfths2a",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://blog.magnolia-ca.eu/hello/",
+   "link_title": "Magnolia, a free post-quantum CA operated in Europe",
+   "links": [],
+   "text": "Geomys is building a CA! I'm so excited, you have no idea.\n\nWe put together an all-star team.\n\nWe're going to move fast to help get the Web to post-quantum auth, and then we'll lean on Merkle Tree Certificates to make things even more secure and transparent.\n\nOh, and it will be free, and in Europe.",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n4vcnlfths2a",
+   "when": "2026-12-17T20:22:38.403000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vgb3towk2a": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vgb3towk2a",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "*record scratch* *freeze frame*\n\nYep, that's me.\n\nYou're probably wondering how I ended up running a CA.\n\n(or, as @cpu.xkeyscore.club said: \"ah f**k, here we go again\")",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n4vgb3towk2a",
+   "when": "2026-12-17T21:27:14.393000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4wxaw272v2c": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4wxaw272v2c",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://go.dev/blog/go-256ecc-pqc",
+   "link_title": "Go, 256-bit ECC, and Post-Quantum Cryptography - The Go Programming Language",
+   "links": [
+    [
+     259,
+     281,
+     "https://go.dev/blog/go-256ecc-pqc"
+    ]
+   ],
+   "text": "Last week\u2019s Go releases switch Go modules to post-quantum signatures, and shuffle some TLS negotiations to move more connections off 256-bit elliptic curves.\n\nVery proud we can secure 100% of the Go supply chain overnight thanks to the Go Checksum Database.\n\ngo.dev/blog/go-256e...",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n4wxaw272v2c",
+   "when": "2026-12-18T12:04:01.299000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4xvfnxcog2c": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4xvfnxcog2c",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "Extremely not my usual PSA but:\n\n1. get CPR training;\n\n2. attempt CPR if someone is unresponsive and is not breathing or is \u201cgasping.\u201d\n\nEven if you\u2019re not trained!\n\nCall 911/112 first, then unceremoniously get them flat and push really hard and fast on the centre of the chest. YOLO it. Not kidding.",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n4xvfnxcog2c",
+   "when": "2026-12-18T21:03:33.192000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n54ofmycxa2c": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n54ofmycxa2c",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://github.com/FiloSottile/typage/releases/tag/v0.4.0",
+   "link_title": "Release v0.4.0 with post-quantum by default \u00b7 FiloSottile/typage",
+   "links": [],
+   "text": "Typage v0.4.0 release, following age v1.4.0: generating post-quantum keys by default, rejecting mixed legacy and post-quantum recipients, and producing new mlkem768p256tagv2 stanzas for hardware recipients.",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n54ofmycxa2c",
+   "when": "2026-12-20T18:41:34.044000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n55ecvz4eb2c": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n55ecvz4eb2c",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://words.filippo.io/yubikey-agent-pqc/",
+   "link_title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+   "links": [],
+   "text": "The new yubikey-agent v0.2.0 supports post-quantum hybrid SSH keys for both existing and upcoming YubiKeys!\n\n\"yubikey-agent -setup\" will guide you in picking the best key algorithm based on what the server supports.\n\nv0.2.0 also has a really cool test suite with fake YubiKeys.",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n55ecvz4eb2c",
+   "when": "2026-12-21T01:13:45.390000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n55ecwaxgm27": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n55ecwaxgm27",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "text": "I suspect the biggest limit to yubikey-agent's success is that no one ever writes a long technical blog post about how to set up a YubiKey with it, because it would be three lines \ud83d\ude04\n\n(That, and the fact that FIDO2 was the easiest solution until we lost 256-bit elliptic curves, but that's \"solved\" \ud83d\ude2c)",
+   "thread": true,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n55ecwaxgm27",
+   "when": "2026-12-21T01:13:46.054000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n57mpx5cdc2l": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n57mpx5cdc2l",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://support.apple.com/en-us/100100",
+   "link_title": "Apple security releases - Apple Support",
+   "links": [],
+   "text": "Wheeeeee! It's update all your Apple devices day!",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n57mpx5cdc2l",
+   "when": "2026-12-21T22:49:32.617000+00:00",
+   "who": "Filippo Valsorda"
   },
   "at://did:plc:yym5dkfbnzf6lspvh4hnstjg/app.bsky.feed.post/3myot4icwh22h": {
    "id": "at://did:plc:yym5dkfbnzf6lspvh4hnstjg/app.bsky.feed.post/3myot4icwh22h",
@@ -6781,5 +7965,5 @@
    "who": "Tim Bray"
   }
  },
- "updated": "2026-12-23T22:58:44.774374+00:00"
+ "updated": "2026-12-24T00:43:49.325638+00:00"
 }
