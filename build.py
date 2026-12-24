@@ -21,6 +21,7 @@ STATE = ROOT / "data" / "items.json"
 OUT = ROOT / "public" / "index.html"
 KEEP_DAYS = 60
 RIVER_DAYS = 7
+PER_DAY = 5  # most-liked social posts shown per person per day; override with "per_day" in sources.json
 UA = "reading-room/0.1 (personal feed reader)"
 BSKY = "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed"
 ATOM = "{http://www.w3.org/2005/Atom}"
@@ -139,39 +140,48 @@ def bsky_links(rec):
 def fetch_mastodon(person):
     user, host = person["mastodon"].lstrip("@").split("@")
     acct = json.loads(get(f"https://{host}/api/v1/accounts/lookup?acct={urllib.parse.quote(user)}"))
-    q = urllib.parse.urlencode({"exclude_replies": "true", "exclude_reblogs": "true", "limit": 40})
+    q = urllib.parse.urlencode({"exclude_replies": "true", "limit": 40})
     out = []
     for st in json.loads(get(f"https://{host}/api/v1/accounts/{acct['id']}/statuses?{q}")):
         d = parse_date(st.get("created_at"))
         if not d:
             continue
-        card = st.get("card") or {}
-        text, links = mastodon_text(st.get("content"))
-        out.append({"id": st["uri"], "kind": "mastodon", "url": st.get("url") or st["uri"],
-                    "text": text, "links": links, "images": mastodon_images(st),
+        boost = st.get("reblog")
+        orig = boost or st
+        card = orig.get("card") or {}
+        text, links = mastodon_text(orig.get("content"))
+        acc = orig.get("account") or {}
+        out.append({"id": st["uri"], "kind": "mastodon", "url": orig.get("url") or orig["uri"],
+                    "repost_of": (acc.get("display_name") or acc.get("acct")) if boost else None,
+                    "text": text, "links": links, "images": mastodon_images(orig),
+                    "score": (orig.get("favourites_count") or 0) + 2 * (orig.get("reblogs_count") or 0),
                     "link": card.get("url"), "link_title": card.get("title"),
                     "when": d.isoformat()})
     return out
 
 
 def fetch_bsky(person):
-    q = urllib.parse.urlencode({"actor": person["bsky"], "filter": "posts_and_author_threads", "limit": 40})
+    q = urllib.parse.urlencode({"actor": person["bsky"], "filter": "posts_and_author_threads", "limit": 100})
     data = json.loads(get(f"{BSKY}?{q}"))
     out = []
     for item in data.get("feed", []):
-        if item.get("reason"):  # skip reposts
-            continue
+        reason = item.get("reason") or {}
+        if reason and "reasonRepost" not in reason.get("$type", ""):
+            continue  # e.g. pinned posts
         post = item["post"]
         rec = post.get("record", {})
         rkey = post["uri"].rsplit("/", 1)[-1]
         url = f"https://bsky.app/profile/{post['author']['handle']}/post/{rkey}"
         ext = (post.get("embed") or {}).get("external") or {}
-        d = parse_date(rec.get("createdAt"))
+        d = parse_date(reason.get("indexedAt") if reason else rec.get("createdAt"))
         if not d:
             continue
-        out.append({"id": post["uri"], "kind": "bsky", "url": url,
+        a = post["author"]
+        out.append({"id": reason.get("uri") or post["uri"], "kind": "bsky", "url": url,
+                    "repost_of": (a.get("displayName") or a["handle"]) if reason else None,
                     "text": rec.get("text", ""), "links": bsky_links(rec), "thread": bool(rec.get("reply")),
                     "images": bsky_images(post.get("embed")),
+                    "score": (post.get("likeCount") or 0) + 2 * (post.get("repostCount") or 0),
                     "link": ext.get("uri"), "link_title": ext.get("title"),
                     "when": d.isoformat()})
     return out
@@ -305,6 +315,8 @@ def entry(it, color=None, short=False):
     name, _, aka = it["who"].partition(" (")
     aka = f' <span class="aka">({esc(aka)}</span>' if aka else ""
     who = "" if short else f'<b>{esc(name)}{aka}</b> · '
+    if it.get("repost_of"):
+        who += f'<span class="rp">↻ {"repost" if it["kind"] == "bsky" else "boost"} of {esc(it["repost_of"])}</span> · '
     return (f'<div class="item {tag}{" tint" if color else ""}"{style}><div class="meta">{who}<span class="kind">{tag}{" thread" if it.get("thread") else ""} · </span>'
             f'<a href="{esc(it["url"])}">{stamp(it["when"], "time")}</a></div>{body}</div>')
 
@@ -332,15 +344,34 @@ def render(people, state):
             f'{inner}</section>')
 
     since = datetime.now(timezone.utc) - timedelta(days=RIVER_DAYS)
-    river, day = [], None
+    cap = {p["name"]: p.get("per_day", PER_DAY) for p in people}
+    prof = {p["name"]: (f'https://bsky.app/profile/{p["bsky"]}' if p.get("bsky") else p.get("site", "#")) for p in people}
+
+    def rank(it):  # blog posts always make the cut; reposts count half
+        if it["kind"] == "blog":
+            return float("inf")
+        return (it.get("score") or 0) * (0.5 if it.get("repost_of") else 1)
+
+    days = {}
     for it in items:
         d = parse_date(it["when"])
         if d < since:
             break
-        if d.date() != day:
-            day = d.date()
-            river.append(f'<h3>{d.strftime("%A, %B %-d")}</h3>')
-        river.append(entry(it, color[it["who"]]))
+        days.setdefault(d.date(), {}).setdefault(it["who"], []).append(it)
+    river = []
+    for day in sorted(days, reverse=True):
+        shown, more = [], []
+        for who, its in days[day].items():
+            top = sorted(its, key=rank, reverse=True)[: cap.get(who, PER_DAY)]
+            shown += top
+            if len(its) > len(top):
+                more.append((who, len(its) - len(top)))
+        river.append(f'<h3>{day.strftime("%A, %B %-d")}</h3>')
+        river += [entry(it, color[it["who"]]) for it in sorted(shown, key=lambda i: i["when"], reverse=True)]
+        if more:
+            river.append('<p class="more">Also: ' + ", ".join(
+                f'<a href="{esc(prof[w])}">{n} more from {esc(w.split(" (")[0])}</a>'
+                for w, n in sorted(more, key=lambda x: -x[1])) + "</p>")
 
     errs = "".join(f"<li>{esc(k)}: {esc(v)}</li>" for k, v in sorted(state["errors"].items()))
     errs = f'<details class="errs"><summary>{len(state["errors"])} feeds failed last run</summary><ul>{errs}</ul></details>' if errs else ""
@@ -420,6 +451,8 @@ TEMPLATE = """<!DOCTYPE html>
   .front li {{ margin-bottom: .45em; }}
   .front li span {{ display: block; font-size: .8em; color: var(--soft); }}
   .front li span a {{ color: var(--soft); }}
+  .more {{ font-size: .8em; color: var(--soft); margin: .2em 0 .6em; }}
+  .more a {{ color: var(--soft); }}
   .quiet {{ color: var(--soft); }}
   .errs {{ font-size: .75em; color: var(--soft); margin-top: 2em; }}
   .strip {{ display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 1em; }}
