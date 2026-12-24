@@ -151,7 +151,10 @@ def fetch_mastodon(person):
         card = orig.get("card") or {}
         text, links = mastodon_text(orig.get("content"))
         acc = orig.get("account") or {}
+        self_reply = not boost and st.get("in_reply_to_account_id") == acct["id"]
         out.append({"id": st["uri"], "kind": "mastodon", "url": orig.get("url") or orig["uri"],
+                    "mid": st["id"], "parent_mid": st.get("in_reply_to_id") if self_reply else None,
+                    "thread": self_reply,
                     "repost_of": (acc.get("display_name") or acc.get("acct")) if boost else None,
                     "text": text, "links": links, "images": mastodon_images(orig),
                     "score": (orig.get("favourites_count") or 0) + 2 * (orig.get("reblogs_count") or 0),
@@ -179,7 +182,8 @@ def fetch_bsky(person):
         a = post["author"]
         out.append({"id": reason.get("uri") or post["uri"], "kind": "bsky", "url": url,
                     "repost_of": (a.get("displayName") or a["handle"]) if reason else None,
-                    "text": rec.get("text", ""), "links": bsky_links(rec), "thread": bool(rec.get("reply")),
+                    "text": rec.get("text", ""), "links": bsky_links(rec), "thread": bool(rec.get("reply")) and not reason,
+                    "parent": None if reason else ((rec.get("reply") or {}).get("parent") or {}).get("uri"),
                     "images": bsky_images(post.get("embed")),
                     "score": (post.get("likeCount") or 0) + 2 * (post.get("repostCount") or 0),
                     "link": ext.get("uri"), "link_title": ext.get("title"),
@@ -296,29 +300,36 @@ def stamp(iso, fmt):
     return f'<time datetime="{esc(iso)}" data-fmt="{fmt}">{d.strftime("%b %-d, %H:%M")} UTC</time>'
 
 
-def entry(it, color=None, short=False):
-    tag = it["kind"]
-    style = f' style="--c:{color}"' if color else ""
+def post_body(it, short=False):
     n = 240 if short else 600
     body = (esc(clip(it["text"], n)) if it["kind"] == "blog" else linkify(it, n)) or "<i>(no text)</i>"
     if it["kind"] == "blog":
-        body = f'<a class="title" href="{esc(it["url"])}">{body}</a>'
-    else:
-        body = f'<p>{body}</p>'
-        imgs = (it.get("images") or [])[: 1 if short else 4]
-        if imgs:
-            body += f'<div class="imgs{" one" if len(imgs) == 1 else ""}">' + "".join(
-                f'<a{" class=vid" if im.get("video") else ""} href="{esc(im.get("full") or it["url"])}">'
-                f'<img src="{esc(im["thumb"])}" alt="{esc(im.get("alt"))}" loading="lazy"></a>' for im in imgs) + "</div>"
-        if it.get("link"):
-            body += f'<p class="ext">↳ <a href="{esc(it["link"])}">{esc(clip(it.get("link_title") or it["link"], 90))}</a></p>'
+        return f'<a class="title" href="{esc(it["url"])}">{body}</a>'
+    body = f'<p>{body}</p>'
+    imgs = (it.get("images") or [])[: 1 if short else 4]
+    if imgs:
+        body += f'<div class="imgs{" one" if len(imgs) == 1 else ""}">' + "".join(
+            f'<a{" class=vid" if im.get("video") else ""} href="{esc(im.get("full") or it["url"])}">'
+            f'<img src="{esc(im["thumb"])}" alt="{esc(im.get("alt"))}" loading="lazy"></a>' for im in imgs) + "</div>"
+    if it.get("link"):
+        body += f'<p class="ext">↳ <a href="{esc(it["link"])}">{esc(clip(it.get("link_title") or it["link"], 90))}</a></p>'
+    return body
+
+
+def entry(it, color=None, short=False, replies=()):
+    """One post's box; replies (the author's own thread) are stacked inside it."""
+    tag = it["kind"]
+    style = f' style="--c:{color}"' if color else ""
     name, _, aka = it["who"].partition(" (")
     aka = f' <span class="aka">({esc(aka)}</span>' if aka else ""
     who = "" if short else f'<b>{esc(name)}{aka}</b> · '
     if it.get("repost_of"):
         who += f'<span class="rp">↻ {"repost" if it["kind"] == "bsky" else "boost"} of {esc(it["repost_of"])}</span> · '
-    return (f'<div class="item {tag}{" tint" if color else ""}"{style}><div class="meta">{who}<span class="kind">{tag}{" thread" if it.get("thread") else ""} · </span>'
-            f'<a href="{esc(it["url"])}">{stamp(it["when"], "time")}</a></div>{body}</div>')
+    label = tag + (f" thread of {len(replies) + 1}" if replies else " thread" if it.get("thread") else "")
+    rest = "".join(f'<div class="reply"><div class="meta"><a href="{esc(r["url"])}">{stamp(r["when"], "time")}</a></div>'
+                   f'{post_body(r, short)}</div>' for r in replies)
+    return (f'<div class="item {tag}{" tint" if color else ""}"{style}><div class="meta">{who}<span class="kind">{label} · </span>'
+            f'<a href="{esc(it["url"])}">{stamp(it["when"], "time")}</a></div>{post_body(it, short)}{rest}</div>')
 
 
 def render(people, state):
@@ -352,22 +363,45 @@ def render(people, state):
             return float("inf")
         return (it.get("score") or 0) * (0.5 if it.get("repost_of") else 1)
 
-    days = {}
+    # group each person's self-replies under the first post of the thread
+    byid = {i["id"]: i for i in items}
+    bymid = {i["mid"]: i for i in items if i.get("mid")}
+
+    def parent(it):
+        return byid.get(it.get("parent")) or bymid.get(it.get("parent_mid"))
+
+    def root(it):
+        for _ in range(50):
+            p = parent(it)
+            if not p or p["who"] != it["who"]:
+                return it
+            it = p
+        return it
+
+    threads = {}
     for it in items:
-        d = parse_date(it["when"])
-        if d < since:
-            break
-        days.setdefault(d.date(), {}).setdefault(it["who"], []).append(it)
+        threads.setdefault(root(it)["id"] if it["kind"] != "blog" else it["id"], []).append(it)
+    units = []  # (latest time, posts oldest-first)
+    for posts in threads.values():
+        posts.sort(key=lambda i: i["when"])
+        units.append((max(i["when"] for i in posts), posts))
+
+    days = {}
+    for last, posts in units:
+        d = parse_date(last)
+        if d >= since:
+            days.setdefault(d.date(), {}).setdefault(posts[0]["who"], []).append((last, posts))
     river = []
     for day in sorted(days, reverse=True):
         shown, more = [], []
-        for who, its in days[day].items():
-            top = sorted(its, key=rank, reverse=True)[: cap.get(who, PER_DAY)]
+        for who, us in days[day].items():
+            top = sorted(us, key=lambda u: max(rank(i) for i in u[1]), reverse=True)[: cap.get(who, PER_DAY)]
             shown += top
-            if len(its) > len(top):
-                more.append((who, len(its) - len(top)))
+            if len(us) > len(top):
+                more.append((who, len(us) - len(top)))
         river.append(f'<h3>{day.strftime("%A, %B %-d")}</h3>')
-        river += [entry(it, color[it["who"]]) for it in sorted(shown, key=lambda i: i["when"], reverse=True)]
+        river += [entry(posts[0], color[posts[0]["who"]], replies=posts[1:])
+                  for last, posts in sorted(shown, key=lambda u: u[0], reverse=True)]
         if more:
             river.append('<p class="more">Also: ' + ", ".join(
                 f'<a href="{esc(prof[w])}">{n} more from {esc(w.split(" (")[0])}</a>'
@@ -451,6 +485,7 @@ TEMPLATE = """<!DOCTYPE html>
   .front li {{ margin-bottom: .45em; }}
   .front li span {{ display: block; font-size: .8em; color: var(--soft); }}
   .front li span a {{ color: var(--soft); }}
+  .reply {{ border-top: 1px solid var(--line); margin-top: .5em; padding-top: .35em; }}
   .more {{ font-size: .8em; color: var(--soft); margin: .2em 0 .6em; }}
   .more a {{ color: var(--soft); }}
   .quiet {{ color: var(--soft); }}
