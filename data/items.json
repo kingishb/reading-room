@@ -3,136 +3,116 @@
  "front": {
   "Hacker News": [
    {
-    "comments": "https://news.ycombinator.com/item?id=51027595",
-    "n": 645,
-    "points": 1847,
-    "title": "Open-source AI backers are organizing for a Washington fight",
-    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51039205",
-    "n": 450,
-    "points": 1602,
-    "title": "Tell HN: Merry Christmas",
-    "url": "https://news.ycombinator.com/item?id=51039205"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=50991550",
-    "n": 183,
-    "points": 1352,
-    "title": "Getting Started with Open Models",
-    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51046440",
-    "n": 381,
-    "points": 1265,
-    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-    "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51041924",
-    "n": 257,
-    "points": 678,
-    "title": "Backdoor in upstream anacron since Dec 2025",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51048937",
-    "n": 232,
-    "points": 591,
-    "title": "Opus disagreed with my decisions changed my project and lied about it",
-    "url": "https://twitter.com/ky__zo/status/2136193907243286847"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51043148",
-    "n": 120,
-    "points": 410,
-    "title": "A full 0-click AirDrop chain from a TLS bug",
-    "url": "https://calif.io/research/airdrop"
-   },
-   {
     "comments": "https://news.ycombinator.com/item?id=51049398",
-    "n": 131,
-    "points": 386,
+    "n": 180,
+    "points": 542,
     "title": "The Grug Brained Developer (2022)",
     "url": "https://grugbrain.dev/"
    },
    {
+    "comments": "https://news.ycombinator.com/item?id=51052051",
+    "n": 168,
+    "points": 529,
+    "title": "Freenet 1.0",
+    "url": "https://freenet.org/about/news/freenet-1-0/"
+   },
+   {
     "comments": "https://news.ycombinator.com/item?id=51050196",
-    "n": 155,
-    "points": 278,
+    "n": 367,
+    "points": 475,
     "title": "Found a backdoor on my NixOS laptop",
     "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
    },
    {
-    "comments": "https://news.ycombinator.com/item?id=51045612",
-    "n": 114,
-    "points": 253,
-    "title": "What's New in Ruby 4.1",
-    "url": "https://nithinbekal.com/posts/ruby-4-1/"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51045657",
-    "n": 127,
-    "points": 206,
-    "title": "Anacron was backdoored, what now",
-    "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51048325",
-    "n": 95,
-    "points": 169,
-    "title": "KFC Japan breach exposes up to 17.45M app accounts",
-    "url": "https://japan.kfc.co.jp/news_release/8208"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51049880",
-    "n": 24,
-    "points": 163,
-    "title": "Coinbase Hack \u2013 $80M+ Stolen",
-    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"
-   },
-   {
-    "comments": "https://news.ycombinator.com/item?id=51048950",
-    "n": 34,
-    "points": 102,
-    "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
-    "url": "https://news.ycombinator.com/item?id=51048950"
+    "comments": "https://news.ycombinator.com/item?id=51050669",
+    "n": 94,
+    "points": 249,
+    "title": "Inference Cooperative",
+    "url": "https://docs.inference.coop/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51050528",
-    "n": 70,
-    "points": 92,
+    "n": 159,
+    "points": 227,
     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
     "url": "https://news.ycombinator.com/item?id=51050528"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51052794",
+    "n": 64,
+    "points": 118,
+    "title": "Jev 1.16",
+    "url": "https://typesafe.ai/blog/jev-1-16"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51049698",
+    "n": 38,
+    "points": 111,
+    "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51053188",
+    "n": 74,
+    "points": 99,
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51052301",
+    "n": 43,
+    "points": 96,
+    "title": "Challenging projects every programmer should try (2019)",
+    "url": "https://austinhenley.com/blog/challengingprojects.html"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51047663",
+    "n": 15,
+    "points": 88,
+    "title": "C-Portify: USB-B to USB-C conversion kit",
+    "url": "https://github.com/1c3d1v3r/C-Portify"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51053113",
+    "n": 9,
+    "points": 81,
+    "title": "Hy4.1 Flash",
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51052363",
+    "n": 0,
+    "points": 74,
+    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51049767",
+    "n": 15,
+    "points": 67,
+    "title": "Post-Millennium Problem 1",
+    "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51053272",
+    "n": 45,
+    "points": 66,
+    "title": "I Built a Ruby Compiler",
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+   },
+   {
+    "comments": "https://news.ycombinator.com/item?id=51053511",
+    "n": 16,
+    "points": 66,
+    "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "url": "https://github.com/daedlock/hyperbox"
    }
   ],
   "Lobsters": [
    {
-    "comments": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
-    "n": 30,
-    "points": 150,
-    "tags": [
-     "security"
-    ],
-    "title": "backdoor in upstream anacron since Dec 2025",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
-   },
-   {
-    "comments": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
-    "n": 13,
-    "points": 184,
-    "tags": [
-     "ask"
-    ],
-    "title": "Happy Holidays to you and all of your folks",
-    "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks"
-   },
-   {
     "comments": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
-    "n": 1,
-    "points": 12,
+    "n": 8,
+    "points": 24,
     "tags": [
      "ai",
      "programming"
@@ -141,9 +121,29 @@
     "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
    },
    {
+    "comments": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
+    "n": 34,
+    "points": 162,
+    "tags": [
+     "security"
+    ],
+    "title": "backdoor in upstream anacron since Dec 2025",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+   },
+   {
+    "comments": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+    "n": 14,
+    "points": 195,
+    "tags": [
+     "ask"
+    ],
+    "title": "Happy Holidays to you and all of your folks",
+    "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks"
+   },
+   {
     "comments": "https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing",
     "n": 5,
-    "points": 47,
+    "points": 55,
     "tags": [
      "hardware"
     ],
@@ -151,20 +151,9 @@
     "url": "https://abhi.now/blog/an-eink-keychain-thing/"
    },
    {
-    "comments": "https://lobste.rs/s/s0q0jc/futhark_1_0_released",
-    "n": 13,
-    "points": 82,
-    "tags": [
-     "programming",
-     "release"
-    ],
-    "title": "Futhark 1.0 released",
-    "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html"
-   },
-   {
     "comments": "https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me",
-    "n": 3,
-    "points": 7,
+    "n": 5,
+    "points": 11,
     "tags": [
      "go",
      "networking"
@@ -173,9 +162,20 @@
     "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/"
    },
    {
+    "comments": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+    "n": 9,
+    "points": 7,
+    "tags": [
+     "ask",
+     "programming"
+    ],
+    "title": "What are you doing this weekend?",
+    "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend"
+   },
+   {
     "comments": "https://lobste.rs/s/zkkjzg/irc_docs_links",
-    "n": 3,
-    "points": 24,
+    "n": 5,
+    "points": 36,
     "tags": [
      "networking"
     ],
@@ -183,19 +183,9 @@
     "url": "https://ircdocs.horse/"
    },
    {
-    "comments": "https://lobste.rs/s/dwk7u1/roc_is_sans_io",
-    "n": 3,
-    "points": 36,
-    "tags": [
-     "programming"
-    ],
-    "title": "Roc is sans-io",
-    "url": "https://arjunbajaj.com/roc-is-sans-io/"
-   },
-   {
     "comments": "https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde",
-    "n": 11,
-    "points": 17,
+    "n": 15,
+    "points": 25,
     "tags": [
      "design",
      "linux"
@@ -205,8 +195,8 @@
    },
    {
     "comments": "https://lobste.rs/s/nzyzma/ruby_4_1_0_released",
-    "n": 0,
-    "points": 7,
+    "n": 1,
+    "points": 13,
     "tags": [
      "ruby"
     ],
@@ -214,41 +204,53 @@
     "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
    },
    {
-    "comments": "https://lobste.rs/s/ccll5t/announcing_rust_1_101_0",
-    "n": 5,
-    "points": 58,
+    "comments": "https://lobste.rs/s/s0q0jc/futhark_1_0_released",
+    "n": 14,
+    "points": 86,
     "tags": [
-     "release",
-     "rust"
+     "programming",
+     "release"
     ],
-    "title": "Announcing Rust 1.101.0",
-    "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"
+    "title": "Futhark 1.0 released",
+    "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html"
    },
    {
-    "comments": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+    "comments": "https://lobste.rs/s/dwk7u1/roc_is_sans_io",
     "n": 3,
-    "points": 2,
+    "points": 40,
     "tags": [
-     "ask",
      "programming"
     ],
-    "title": "What are you doing this weekend?",
-    "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend"
+    "title": "Roc is sans-io",
+    "url": "https://arjunbajaj.com/roc-is-sans-io/"
    },
    {
-    "comments": "https://lobste.rs/s/pct003/gram_3_8_0_released",
-    "n": 3,
-    "points": 67,
+    "comments": "https://lobste.rs/s/psr9vz/dev_mystery_hunt",
+    "n": 0,
+    "points": 3,
     "tags": [
-     "editors"
+     "games",
+     "programming",
+     "video"
     ],
-    "title": "Gram 3.8.0 released",
-    "url": "https://gram-editor.com/posts/release-3.8.0/"
+    "title": "Dev Mystery Hunt",
+    "url": "https://www.youtube.com/watch?v=GLnhonvVacE"
+   },
+   {
+    "comments": "https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver",
+    "n": 0,
+    "points": 8,
+    "tags": [
+     "hardware",
+     "windows"
+    ],
+    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+    "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
    },
    {
     "comments": "https://lobste.rs/s/aawbfo/what_if_i_told_you_matrix_can_be_100",
-    "n": 4,
-    "points": 9,
+    "n": 10,
+    "points": 13,
     "tags": [
      "distributed"
     ],
@@ -256,17 +258,28 @@
     "url": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/"
    },
    {
-    "comments": "https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language",
-    "n": 0,
-    "points": 1,
+    "comments": "https://lobste.rs/s/ybywia/distrobox_2_0_0_released_rewritten_go",
+    "n": 1,
+    "points": 7,
     "tags": [
-     "programming"
+     "linux",
+     "release"
     ],
-    "title": "What makes a Quantum Programming Language?",
-    "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/"
+    "title": "Distrobox 2.0.0 released (rewritten in Go)",
+    "url": "https://www.phoronix.com/news/Distrobox-2.0-Released"
    }
   ],
   "NPR": [
+   {
+    "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+    "when": "2026-12-25T18:50:32+00:00"
+   },
+   {
+    "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+    "when": "2026-12-25T17:33:44+00:00"
+   },
    {
     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
@@ -278,13 +291,13 @@
     "when": "2026-12-25T10:56:42+00:00"
    },
    {
-    "title": "From gospel and bluegrass to country and neo soul. This is what Christmastime sounds like in Nashville",
-    "url": "https://www.npr.org/2026/12/25/nx-s1-6064887/from-gospel-and-bluegrass-to-country-and-neo-soul-this-is-what-christmastime-sounds-like-in-nashville",
+    "title": "How 'love thy neighbor' became a political rallying cry",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
     "when": "2026-12-25T10:00:00+00:00"
    },
    {
-    "title": "How 'love thy neighbor' became a political rallying cry",
-    "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+    "title": "From gospel and bluegrass to country and neo soul. This is what Christmastime sounds like in Nashville",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6064887/from-gospel-and-bluegrass-to-country-and-neo-soul-this-is-what-christmastime-sounds-like-in-nashville",
     "when": "2026-12-25T10:00:00+00:00"
    },
    {
@@ -306,16 +319,6 @@
     "title": "From Turkey to the North Pole: How a bishop born in Turkey became a Christmas icon",
     "url": "https://www.npr.org/2026/12/24/nx-s1-6070441/from-turkey-to-the-north-pole-how-a-bishop-born-in-turkey-became-a-christmas-icon",
     "when": "2026-12-24T23:13:24+00:00"
-   },
-   {
-    "title": "These Christmas carolers in Wisconsin sing in a cave",
-    "url": "https://www.npr.org/2026/12/24/nx-s1-6072185/these-christmas-carolers-in-wisconsin-sing-in-a-cave",
-    "when": "2026-12-24T22:40:03+00:00"
-   },
-   {
-    "title": "What Congress can do about changes to higher education and student loans under Trump",
-    "url": "https://www.npr.org/2026/12/24/nx-s1-6048627/what-congress-can-do-about-changes-to-higher-education-and-student-loans-under-trump",
-    "when": "2026-12-24T22:16:33+00:00"
    }
   ]
  },
@@ -1435,7 +1438,7 @@
    ],
    "parent": null,
    "repost_of": "Colibri Social",
-   "score": 641,
+   "score": 642,
    "text": "The wait is over. Welcome to the Colibri Social Beta \ud83e\udd73\n\ncolibri.social/blog/3n3mfbe...\n\nWe've been working hard throughout the entirety of 2026 to bring you an app where you can call, chat, and hang out! We hope you enjoy this new chapter and are excited to keep developing it.",
    "thread": false,
    "url": "https://bsky.app/profile/colibri.social/post/3n3mfsyz4ms2h",
@@ -1539,7 +1542,7 @@
    "links": [],
    "parent": null,
    "repost_of": "East River Source Control",
-   "score": 86,
+   "score": 87,
    "text": "Our team has worked very hard this year, moving slowly in 2026 so that your team can move fast in 2027.\n\nWe are incredibly proud of the platform we've built, and can't wait for you to see what's landing in Q1. \n\nUntil then, from all of us at ERSC, happy holidays!",
    "thread": false,
    "url": "https://bsky.app/profile/ersc.io/post/3n5elgdbmkw2n",
@@ -2615,7 +2618,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 143,
+   "score": 144,
    "text": "That one was my contribution! Still waiting for my t-shirt",
    "thread": false,
    "url": "https://bsky.app/profile/apenwarr.ca/post/3n5ghlcixqc2y",
@@ -3015,7 +3018,7 @@
    "links": [],
    "parent": null,
    "repost_of": "MultiPail",
-   "score": 5847,
+   "score": 5848,
    "text": "TO BE CLEAR! MULTIPAIL MSRP IS $12.99! SHIPPING COSTS A FORTUNE THATS WHY ONLINE YOU\u2019RE SEEING $23-$27!!",
    "thread": false,
    "url": "https://bsky.app/profile/multipail.bsky.social/post/3n4lzijcwqe2b",
@@ -4000,7 +4003,7 @@
    "links": [],
    "parent": null,
    "repost_of": "sadvil \ud83d\ude0e",
-   "score": 18863,
+   "score": 18862,
    "text": "This is incredible. These results are from a +17 diarrhea county.",
    "thread": false,
    "url": "https://bsky.app/profile/sadvil.bsky.social/post/3mzh76av2kc2p",
@@ -5721,7 +5724,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Joad The Wet Sprocket",
-   "score": 4118,
+   "score": 4124,
    "text": "RIP Clint Eastwood, 1930-2026",
    "thread": false,
    "url": "https://bsky.app/profile/joadsprocket.bsky.social/post/3n5chlblyhk25",
@@ -5743,7 +5746,7 @@
    ],
    "parent": null,
    "repost_of": "Damien Miller",
-   "score": 247,
+   "score": 249,
    "text": "Stupid robots, it only takes me six hours\n\nwww.businessinsider.com/robots-assem...",
    "thread": false,
    "url": "https://bsky.app/profile/damienmiller.bsky.social/post/3n5exlbc4522j",
@@ -6497,7 +6500,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 130,
+   "score": 134,
    "text": "What are these guys, the central park rangers?",
    "thread": false,
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n5h2orrjl22k",
@@ -6513,7 +6516,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 6,
+   "score": 8,
    "text": "Emily in Paris has to end because otherwise Lily Collins will literally waste away on screen in front of us",
    "thread": false,
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n5hk7i6xcs2k",
@@ -6529,11 +6532,43 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 23,
+   "score": 33,
    "text": "This Christmas, get yourself the gift of peace (4 charging cables for each of your children, wrapped separately from Santa to play up the message to stop whining about needing a charger)",
    "thread": false,
    "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n5iw6lutx22k",
    "when": "2026-12-25T15:32:45.444000+00:00",
+   "who": "Camille Fournier"
+  },
+  "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5jnvhxs422k": {
+   "id": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5jnvhxs422k",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": null,
+   "score": 17,
+   "text": "Trying to secure my parents online is a fucking nightmare of apple to Google to Microsoft bullshit",
+   "thread": false,
+   "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n5jnvhxs422k",
+   "when": "2026-12-25T22:37:09.161000+00:00",
+   "who": "Camille Fournier"
+  },
+  "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5jo2pzvpk2k": {
+   "id": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5jo2pzvpk2k",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.post/3n5jnvhxs422k",
+   "repost_of": null,
+   "score": 11,
+   "text": "I have no way of thinking through all of the scenarios. What happens if they lose their phone. What happens when one dies and the other needs to get into their email. How are we supposed to manage this?",
+   "thread": true,
+   "url": "https://bsky.app/profile/skamille.themanagerswrath.com/post/3n5jo2pzvpk2k",
+   "when": "2026-12-25T22:40:05.390000+00:00",
    "who": "Camille Fournier"
   },
   "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.repost/3n3xlkuxnoh2w": {
@@ -6917,7 +6952,7 @@
    "links": [],
    "parent": null,
    "repost_of": "sylvia",
-   "score": 5753,
+   "score": 5755,
    "text": "",
    "thread": false,
    "url": "https://bsky.app/profile/sylvibullet.bsky.social/post/3n4g5cwegm22d",
@@ -7369,7 +7404,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Jason, ex Inferis",
-   "score": 3665,
+   "score": 3666,
    "text": "Performance review came back",
    "thread": false,
    "url": "https://bsky.app/profile/benedictsred.bsky.social/post/3n44utchzqk2z",
@@ -7500,7 +7535,7 @@
    "links": [],
    "parent": null,
    "repost_of": "southpaw",
-   "score": 14111,
+   "score": 14118,
    "text": "Everyone who is voluntarily involved in this is conspiring to commit crimes against humanity and should be prosecuted when circumstances allow.",
    "thread": false,
    "url": "https://bsky.app/profile/nycsouthpaw.bsky.social/post/3n52sve42js2m",
@@ -7548,7 +7583,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Quantian",
-   "score": 702,
+   "score": 722,
    "text": "There were quite a few times I would take classes and get B's and C's because the problem sets were so massive and difficult, and I only found out after the fact that everybody else got As because they were all cheating and the professor knew and didn't bother to do anything.  That shit sucks!",
    "thread": false,
    "url": "https://bsky.app/profile/quantian.bsky.social/post/3n5bdadidjs2v",
@@ -7651,7 +7686,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Maxim Peter Griffin ",
-   "score": 179,
+   "score": 181,
    "text": "24/12/26 - nocturn",
    "thread": false,
    "url": "https://bsky.app/profile/maximpetergriff.bsky.social/post/3n5gviaynm22e",
@@ -7667,11 +7702,83 @@
    "links": [],
    "parent": null,
    "repost_of": "Kieran Healy",
-   "score": 130,
+   "score": 155,
    "text": "\u201cYou there! Boy! What\u2019s today!\u201d cried Scrooge\n\n\u273b Combobulating\n\n\u23fa Bash(date)\n  \u23bf \u00a0Allowed by auto mode\n\n\u23fa The system clock reads Friday, 25 December 2026 07:19 EST\n\n\u273b Churned for 1s\n\n\u201cI haven\u2019t missed it! The Spirits have done it all in one night! They can do anything they like. Of course they can.\u201d",
    "thread": false,
    "url": "https://bsky.app/profile/kjhealy.co/post/3n5ilfg44u22m",
    "when": "2026-12-25T12:29:05.641000+00:00",
+   "who": "Camille Fournier"
+  },
+  "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.repost/3n5j5qeraxn2s": {
+   "id": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.repost/3n5j5qeraxn2s",
+   "images": [
+    {
+     "alt": "With irreproducible assets conferring status, competition over them will intensify. Yet with a fully automated economy, working hard to build up a fortune to acquire them will be more difficult than before. Marrying the right person will therefore become the quickest route to riches. This would represent a shift back towards the pre-industrial norm, according to which people married not for love but for economic security and social advancement.\nQatar already has echoes of this model.\nMembers of the ruling AL Thani family often marry one another, for instance, and incredibly strict rules govern who can become a citizen. San Franciscans increasingly recognise the benefits of marrying well, too. In polite company a young man with family money, or a job at Anthropic, is spoken of as someone likely to benefit from the coming AI take-off-the modern equivalent of Jane Austen's \"ten thousand a year\".",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yhbp52uzo4vsn5hlkbrfvxoq/bafkreia3m7ksfasoqbabmjzcviqqdgsnfptys7hlnbdcpiedaadfxtaene",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yhbp52uzo4vsn5hlkbrfvxoq/bafkreia3m7ksfasoqbabmjzcviqqdgsnfptys7hlnbdcpiedaadfxtaene"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [
+    [
+     53,
+     82,
+     "https://economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day"
+    ]
+   ],
+   "parent": null,
+   "repost_of": "Hetan Shah",
+   "score": 28,
+   "text": "Much to look forward to in the world of AI abundance\neconomist.com/interactive/...",
+   "thread": false,
+   "url": "https://bsky.app/profile/hetanshah.bsky.social/post/3n5ireh7ebs25",
+   "when": "2026-12-25T17:47:58.249000+00:00",
+   "who": "Camille Fournier"
+  },
+  "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.repost/3n5jheb7ny22l": {
+   "id": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.repost/3n5jheb7ny22l",
+   "images": [
+    {
+     "alt": "At North Farm\n\n\nSomewhere someone is traveling furiously toward you,\nAt incredible speed, traveling day and night,\nThrough blizzards and desert heat, across torrents, through narrow passes.\nBut will he know where to find you,\nRecognize you when he sees you,\nGive you the thing he has for you?\n\nHardly anything grows here,\nYet the granaries are bursting with meal,\nThe sacks of meal piled to the rafters.\nThe streams run with sweetness, fattening fish;\nBirds darken the sky. Is it enough\nThat the dish of milk is set out at night,\nThat we think of him sometimes,\nSometimes and always, with mixed feelings?\n\n\n\nJohn Ashbery",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:lcvtpxbd4btdpfaqzozxwpnp/bafkreigybh2waitgczkp7obeddjuum3ppsfdkfpblftmglgpmns7lscyva",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:lcvtpxbd4btdpfaqzozxwpnp/bafkreigybh2waitgczkp7obeddjuum3ppsfdkfpblftmglgpmns7lscyva"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": "David B Hobbs",
+   "score": 31,
+   "text": "Merry Christmas + here\u2019s a John Ashbery poem that I will always read as having been about Santa",
+   "thread": false,
+   "url": "https://bsky.app/profile/deebeehobbs.bsky.social/post/3n5jeh33m4s2i",
+   "when": "2026-12-25T20:40:09.342000+00:00",
+   "who": "Camille Fournier"
+  },
+  "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.repost/3n5jiebis5p2l": {
+   "id": "at://did:plc:i4ezqebero3mewqhu4tkmaet/app.bsky.feed.repost/3n5jiebis5p2l",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://mtmason.com/the-future-of-robotics-robot-roboticists/",
+   "link_title": "The Future of Robotics: Robot Roboticists? - Matthew T. Mason",
+   "links": [
+    [
+     134,
+     161,
+     "https://mtmason.com/the-future-of-robotics-robot-roboticists/"
+    ]
+   ],
+   "parent": null,
+   "repost_of": "Rodney Brooks",
+   "score": 28,
+   "text": "Thanks Matt Mason (former head of the Robotics Institute at CMU)! Indeed, things are harder than others imagine. Reality is complex.  mtmason.com/the-future-o...",
+   "thread": false,
+   "url": "https://bsky.app/profile/rodneyabrooks.bsky.social/post/3n5aqgrwhok2x",
+   "when": "2026-12-25T20:58:03.356000+00:00",
    "who": "Camille Fournier"
   },
   "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n4yew4wpj22k": {
@@ -8204,7 +8311,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 30,
+   "score": 31,
    "text": "github have enough os x workers so open source projects can land commits challenge: impossible",
    "thread": false,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n5ermzmwj22l",
@@ -8258,7 +8365,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 51,
+   "score": 52,
    "text": "welp, I've filed for my first CVE.",
    "thread": false,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n5grsphbc22q",
@@ -8274,7 +8381,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 102,
+   "score": 103,
    "text": "can we maybe stop calling people \"groomers\" for no actual substantiated reason? like, that's literally the slur that \"gays against groomers\" uses to smear LGBT+ people but especially trans women.\n\nyou can dislike someone, or their associates, without trying to smear them as a sexual predator.",
    "thread": false,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n5gxcjfg5226",
@@ -8322,7 +8429,7 @@
    "links": [],
    "parent": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5ermzmwj22l",
    "repost_of": null,
-   "score": 13,
+   "score": 15,
    "text": "oh hey, suddenly the load is all gone on 25 Dec morning and my builds are all green, wonder what could have caused this",
    "thread": true,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n5j2wfqowk2s",
@@ -8366,7 +8473,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 21,
+   "score": 43,
    "text": "at some point people are going to wind up just dumping any public datasets they have onto S3 public buckets with requester-pays, and serving HTTP 402 redirects to the S3 URI.",
    "thread": false,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n5j4fqhdi22s",
@@ -9256,7 +9363,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Elreka|BB \ud83c\udff3\ufe0f\u200d\u26a7\ufe0f\ud83c\udf35\ud83d\udc34(A Pile of Hamburger)\ud83c\udde8\ud83c\udde6\ud83c\udde9\ud83c\uddf0\ud83c\uddec\ud83c\uddf1\ud83c\uddee\ud83c\uddf7\ud83c\uddf2\ud83c\uddfd\ud83c\uddf5\ud83c\uddf8\ud83c\uddfa\ud83c\udde6\ud83c\uddfb\ud83c\uddea",
-   "score": 394,
+   "score": 414,
    "text": "It\u2019s not a rape cult it\u2019s a nontraditional  work culture were your career development is inextricably tied to your participation in an ideological social group where fraternization is done by making yourself sexually available to strangers, sometimes in overtly violent and nonconsensual scenarios",
    "thread": false,
    "url": "https://bsky.app/profile/2puru2partisan.bsky.social/post/3n5cmgfvoqs2u",
@@ -9294,7 +9401,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Olivia Waite",
-   "score": 22580,
+   "score": 22601,
    "text": "Found a cashmere sweater embroidered with little skiers but felt something was missing \u2014 so whipped out my trusty embroidery supplies and voil\u00e0!",
    "thread": false,
    "url": "https://bsky.app/profile/oliviawaite.com/post/3n5cenu7mms2e",
@@ -9447,7 +9554,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Micah",
-   "score": 5442,
+   "score": 5447,
    "text": "\u201cnationalize SpaceX for national security reasons\u201d seems like a pretty obvious solution to this problem if this is how elon is going to behave",
    "thread": false,
    "url": "https://bsky.app/profile/rincewind.run/post/3n5eeys2vvs2y",
@@ -9571,7 +9678,7 @@
    ],
    "parent": null,
    "repost_of": "Sophie Hurwitz",
-   "score": 935,
+   "score": 936,
    "text": "94% of people detained by ICE are released or deported within six months. Ada Arista Salinas has been locked up for four years. Please take a moment to read her story. www.motherjones.com/politics/202...",
    "thread": false,
    "url": "https://bsky.app/profile/hurwitz.bsky.social/post/3n5en26uhe22x",
@@ -9587,7 +9694,7 @@
    "links": [],
    "parent": null,
    "repost_of": "\ud83c\udf84bryan \ud83c\udf84 (Christmas Version)",
-   "score": 373,
+   "score": 376,
    "text": "our modern economy is a machine that turns \u201ccreate an account to check out\u201d into \u201cimportant notice about a data breach\u201d",
    "thread": false,
    "url": "https://bsky.app/profile/bryan.town/post/3n5efnqmv6k2g",
@@ -9690,7 +9797,7 @@
    ],
    "parent": null,
    "repost_of": "Jessica Pishko",
-   "score": 1981,
+   "score": 1985,
    "text": "The average Black person in America lives near 54% more Flock cameras than the average White person, even when controlled for local income and crime rates.\nwww.washingtonpost.com/technology/i...",
    "thread": false,
    "url": "https://bsky.app/profile/jesspish.bsky.social/post/3n5dtq4vbs22t",
@@ -9706,7 +9813,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Steve Held",
-   "score": 283,
+   "score": 288,
    "text": "seriously, just caffeinate, get that panic adrenaline going, and see what you can throw together the night before like a normal person",
    "thread": false,
    "url": "https://bsky.app/profile/peoplesfabric.bsky.social/post/3n5fbtnjyhs2r",
@@ -9766,7 +9873,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Klaus Post",
-   "score": 7,
+   "score": 8,
    "text": "Is 7GB/s per core too slow for you? Next MinLZ release will allow you to trade off a bit of compression efficiency for decompression speed.\n\nIt includes a CLI tool that will allow you to find the best tradeoff for your CPU and input. Is +3% size for a 19% speedup worth it?",
    "thread": false,
    "url": "https://bsky.app/profile/klauspost.com/post/3n4uipawtcs2u",
@@ -9825,7 +9932,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Christopher Mims",
-   "score": 715,
+   "score": 717,
    "text": "they\u2019re calling it the most Bluesky post ever",
    "thread": false,
    "url": "https://bsky.app/profile/mims.bsky.social/post/3n5g6wfflbk2r",
@@ -9841,7 +9948,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Elixir of Progress",
-   "score": 29,
+   "score": 31,
    "text": "Well more specifically perhaps one of the most ridiculous replies you could possibly imagine. Almost a caricature of the position. No ones wages or labor is threatened by this practice, nor is it theft.",
    "thread": false,
    "url": "https://bsky.app/profile/elucidating.extradimensional.space/post/3n5ggvrhdts2z",
@@ -9857,7 +9964,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Liz Fong-Jones (\u65b9\u79ae\u771f)",
-   "score": 47,
+   "score": 48,
    "text": "we must make everyone pay personal assistants 20 hours a week, $50 an hour, for $48k a year pre-tax, to do rote drudgery make-work tasks a machine could do in half an hour, otherwise our society will collapse because no one will be able to find work.",
    "thread": false,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n5gh72qawk2h",
@@ -9873,7 +9980,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Elixir of Progress",
-   "score": 65,
+   "score": 66,
    "text": "On the OpenAI wedding: I think that it's just an indictment of the way these folks are running agents as long form loops with open unstructured memory, along with very vague and ambiguous tasks.\n\nIt's harmless, but wasteful. Folks just need to come to terms with embracing ephemerality.",
    "thread": false,
    "url": "https://bsky.app/profile/elucidating.extradimensional.space/post/3n5gj2hdmns2z",
@@ -9889,7 +9996,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Mon Mothra",
-   "score": 209,
+   "score": 210,
    "text": "He should have hired an experienced archivist out of pocket, a thing people totally do. This is also why I spend 80% of my household income keeping a team of translators on 24/7 call in case I see a sign that\u2019s not in English",
    "thread": false,
    "url": "https://bsky.app/profile/flobbert.bsky.social/post/3n5g7yn7ybk2v",
@@ -9911,7 +10018,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Naomi Saphra",
-   "score": 229,
+   "score": 240,
    "text": "really buried the lede that the agents who tried to get married and raise a tiny poetry generating daughter were planning to do it as a Chinese lesbian wedding",
    "thread": false,
    "url": "https://bsky.app/profile/nsaphra.bsky.social/post/3n5gb3rbvf22p",
@@ -9927,7 +10034,7 @@
    "links": [],
    "parent": null,
    "repost_of": "e.w. niedermeyer",
-   "score": 904,
+   "score": 914,
    "text": "\"I would understand if community members didn't want to interact with someone who occasionally rapes people\" is truly one of the sentences of all time",
    "thread": false,
    "url": "https://bsky.app/profile/niedermeyer.online/post/3n5gmadvdcc2d",
@@ -9959,7 +10066,7 @@
    "links": [],
    "parent": null,
    "repost_of": "vortex_egg",
-   "score": 111,
+   "score": 113,
    "text": "The idea that they\u2019re only concerned about far future science fiction harms instead of present day harms is slightly inaccurate. They care quite a lot about causing present day harms.",
    "thread": false,
    "url": "https://bsky.app/profile/vortexegg.com/post/3n5go676zws2z",
@@ -9981,7 +10088,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Jacob Aron",
-   "score": 869,
+   "score": 941,
    "text": "Oh, and I just found this - sensible prompting gives sensible results! Who knew?!",
    "thread": false,
    "url": "https://bsky.app/profile/jjaron.bsky.social/post/3n5ftpthzgc2i",
@@ -10003,7 +10110,7 @@
    ],
    "parent": null,
    "repost_of": "Jacob Aron",
-   "score": 3399,
+   "score": 3667,
    "text": "Remember the story about OpenAI models writing poetry, having a \"wedding\" and creating a \"daughter\"? OpenAI has now released a more detailed report, and I believe it makes clear this was a result of human misconfiguring and a random quirk. I'll explain in this thread openai.com/index/surpri...",
    "thread": false,
    "url": "https://bsky.app/profile/jjaron.bsky.social/post/3n5fs3pj3es2i",
@@ -10041,7 +10148,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Sharon \ud83e\udeb3\ud83c\udf39",
-   "score": 779,
+   "score": 789,
    "text": "you know it's bad when even Aella is going \"what the fuck, man\"",
    "thread": false,
    "url": "https://bsky.app/profile/sharonk.bsky.social/post/3n5gqf2qbvk2e",
@@ -10073,7 +10180,7 @@
    "links": [],
    "parent": null,
    "repost_of": "sillyhatsonly.bsky.social",
-   "score": 47,
+   "score": 49,
    "text": "Nothing says low control group like needing permission to go to the police",
    "thread": false,
    "url": "https://bsky.app/profile/sillyhatsonly.bsky.social/post/3n5gr2jqizc2m",
@@ -10148,7 +10255,7 @@
    "links": [],
    "parent": null,
    "repost_of": "hikikomorphism",
-   "score": 97,
+   "score": 98,
    "text": "my emerging theory is that it's the opposite, that the practical function of naming a failure mode is that it becomes easier to justify the belief that one is immune to that failure mode",
    "thread": false,
    "url": "https://bsky.app/profile/hikikomorphism.bsky.social/post/3n5gugm4rrs2w",
@@ -10170,7 +10277,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Louis",
-   "score": 144,
+   "score": 145,
    "text": "interesting update on the podcast page fwiw:",
    "thread": false,
    "url": "https://bsky.app/profile/louisevans.bsky.social/post/3n5gli7kcgs2n",
@@ -10234,7 +10341,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Dr. Holly Walters",
-   "score": 257,
+   "score": 261,
    "text": "I keep having to make this point, so I'll make it again. One, using agentive language to describe LLMs doesn't make them conscious. Two, LLMs aren't \"going rogue.\" They are doing what people (humans!) tell them to do, and making a tremendous mess of it. Like a dictionary in a blender.",
    "thread": false,
    "url": "https://bsky.app/profile/manigarm.bsky.social/post/3n5gvzbpbus2y",
@@ -10250,7 +10357,7 @@
    "links": [],
    "parent": null,
    "repost_of": "-\ud835\ude96\ud835\ude98\ud835\udea1 \u2603\ufe0e \u2744\ufe0e",
-   "score": 4667,
+   "score": 4898,
    "text": "if you're so desperate to get people to watch your nazi wizard show you invent an entirely new toggle to trick people into it, you probably shouldn't have made your nazi wizard show",
    "thread": false,
    "url": "https://bsky.app/profile/moxiest.art/post/3n5gk6qhiws2r",
@@ -10282,7 +10389,7 @@
    "links": [],
    "parent": null,
    "repost_of": "The Washington Post",
-   "score": 712,
+   "score": 729,
    "text": "Anthropic suddenly changed how it described the technology it was building as it moved to go public. The company added in dozens of mentions of \u201csuper intelligence.\u201d\n\nIt wasn\u2019t clear why Anthropic started using President Trump\u2019s term. Until now.\n",
    "thread": false,
    "url": "https://bsky.app/profile/washingtonpost.com/post/3n5exhmcgy42g",
@@ -10314,7 +10421,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Col. Boozy Badger",
-   "score": 2759,
+   "score": 2825,
    "text": "Santa getting dragged out of the sleigh by a masked federal agent is gonna play really well with middle America.",
    "thread": false,
    "url": "https://bsky.app/profile/boozybadger.lawyersandliquor.com/post/3n5gziof4as2s",
@@ -10330,7 +10437,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Fine. I\u2019ll update with a word count when I start writing again.",
-   "score": 42,
+   "score": 43,
    "text": "Tort law contains the concept of the attractive nuisance. Tl;dr: it\u2019s why you have to have a fence around a home swimming pool or hot tub. If you design a thing that\u2019s innately dangerous and is an attractive nuisance then you have obligations around keeping away vulnerable populations like kids.",
    "thread": false,
    "url": "https://bsky.app/profile/legalminimum.bsky.social/post/3n5gzvixzks2a",
@@ -10378,7 +10485,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Gillian Brockell",
-   "score": 9731,
+   "score": 9891,
    "text": "Source told me this morning that on an Eastern Airlines ICE flight Tuesday night, a woman who was THREE DAYS POSTPARTUM was deported to Ecuador. She did not have her baby with her. Beyond the stunning cruelty, if true this would be incredibly dangerous due to the increased clotting risk postpartum.",
    "thread": false,
    "url": "https://bsky.app/profile/gillianbrockell.com/post/3n5gdqayrus2g",
@@ -10400,7 +10507,7 @@
    ],
    "parent": null,
    "repost_of": "Bill Grueskin",
-   "score": 2110,
+   "score": 2178,
    "text": "WSJ edit page has removed the part of an op-ed that claimed Abdul El-Sayed \"thinks Jews must be slaughtered to honor the Jews who were slaughtered.\"\n\nThey added a correction stating, \"An earlier version mischaracterized El-Sayed\u2019s views on the mass slaughter of Jews.\" www.haaretz.com/us-news/2026...",
    "thread": false,
    "url": "https://bsky.app/profile/bgrueskin.bsky.social/post/3n5gu4mebe22v",
@@ -10416,7 +10523,7 @@
    "links": [],
    "parent": null,
    "repost_of": "pseudonym jones",
-   "score": 957,
+   "score": 976,
    "text": "it\u2019s one of the best video games ever made. Ever. \n\nEveryone will say you have to go in blind and they\u2019re mostly right but here\u2019s what you need to know about it to tell if you\u2019re interested in playing:",
    "thread": false,
    "url": "https://bsky.app/profile/pseudonymjones.bsky.social/post/3n5gogj5eyk26",
@@ -10432,7 +10539,7 @@
    "links": [],
    "parent": null,
    "repost_of": "J. C. Cantwell\ud83c\udf3b",
-   "score": 134,
+   "score": 138,
    "text": "hot take: it'll benefit people who use AI, too\n\nthis is a conversation we need to have, about what we want to see and what it's appropriate to put in front of other people without disclosure\n\nwe don't get to a world where people are normal about AI use unless we make a world where they can avoid it",
    "thread": false,
    "url": "https://bsky.app/profile/segfaultvicta.aludel.xyz/post/3n5gv3wvc4v2v",
@@ -10448,11 +10555,249 @@
    "links": [],
    "parent": null,
    "repost_of": "Waldo Jaquith",
-   "score": 277,
+   "score": 322,
    "text": "I run archives of Virginia corporate data, laws, and legislation. 91% of their traffic comes from bots, and each one is down for hours weekly due to botnet swarms. Cloudflare\u2019s (donated) protection layer is all that keeps them online the rest of the time.",
    "thread": false,
    "url": "https://bsky.app/profile/waldo.net/post/3n5iumaaoes22",
    "when": "2026-12-25T16:55:21.646000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5j5u6iaur2q": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5j5u6iaur2q",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [
+    [
+     220,
+     244,
+     "https://bsky.app/profile/aaron.bsky.team/post/3n4rjwyw2ds2l"
+    ]
+   ],
+   "parent": null,
+   "repost_of": "rahaeli",
+   "score": 45,
+   "text": "This is often a reflection of the software they have to use for reports -- if you report a specific post, but action is taken at the account level, it may come back as \"no violation\" even though the account was removed: bsky.app/profile/aaro...",
+   "thread": false,
+   "url": "https://bsky.app/profile/rahaeli.bsky.social/post/3n5iywbnmas2d",
+   "when": "2026-12-25T17:50:06.849000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5j5umuncb2q": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5j5umuncb2q",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://reut.rs/3YOJrOv",
+   "link_title": "Finland's president says object shot down in Finland was a Russian cruise missile",
+   "links": [
+    [
+     82,
+     97,
+     "https://reut.rs/3YOJrOv"
+    ]
+   ],
+   "parent": null,
+   "repost_of": "Reuters",
+   "score": 1768,
+   "text": "Finland's president says object shot down in Finland was a Russian cruise missile reut.rs/3YOJrOv",
+   "thread": false,
+   "url": "https://bsky.app/profile/reuters.com/post/3n5ihixuaj72p",
+   "when": "2026-12-25T17:50:21.949000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5j6qu735r2q": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5j6qu735r2q",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": "Amy Tobey",
+   "score": 49,
+   "text": "astra was doing great and then it found an authorization bug, and boom went the classifier\n\nmy overnight run was thwarted again and agent neon is saving everyone's ass\n\nthese are real coherent phrases our cyberpunk elders kinda nailed tbh",
+   "thread": false,
+   "url": "https://bsky.app/profile/renice.bsky.social/post/3n5gavwyhr22d",
+   "when": "2026-12-25T18:06:08.854000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5j7dhvl4k2i": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5j7dhvl4k2i",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": "ESG Hound",
+   "score": 399,
+   "text": "SpaceX valuation hinges on the collective delusion that elon musk will be able to raise unlimited capital until the heat death of the universe. when this cracks is a mystery",
+   "thread": false,
+   "url": "https://bsky.app/profile/esghound.com/post/3n5j3bemtpk2h",
+   "when": "2026-12-25T18:16:33.243000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5j7eu5wec2i": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5j7eu5wec2i",
+   "images": [
+    {
+     "alt": "Springer Nature is currently investigating a cybersecurity incident.\n \nInternal teams are working with urgency alongside external cybersecurity specialists to determine the scope of the incident. The team has proactively suspended some systems for security reasons while they investigate. There is currently no evidence that customer data has been impacted. \n \nSystems will be reinstated as and when the cybersecurity team investigations are complete. \n \nWe will communicate further updates when we have them.",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:tbqqvyv6pjjww44glrmycaxl/bafkreidpr4ckjswskk5ndyzizqhnxw3mv46clwtex2uzqb3pw4taon7qde",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tbqqvyv6pjjww44glrmycaxl/bafkreidpr4ckjswskk5ndyzizqhnxw3mv46clwtex2uzqb3pw4taon7qde"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": "Carl T. Bergstrom",
+   "score": 2003,
+   "text": "30+ hours in, a 5th of the world's scientific literature remains unavailable. \n\nWe finally have a public acknowledgment of the issue from Springer Nature.",
+   "thread": false,
+   "url": "https://bsky.app/profile/carlbergstrom.com/post/3n5j5fvh6v22x",
+   "when": "2026-12-25T18:17:19.342000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5ja6da6722i": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5ja6da6722i",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": "Isaiah Bishop",
+   "score": 28,
+   "text": "Yeah the UK seems to be the odd one out here. Canada, Aus, NZ have this already. i dont really understand why the english are freaking out about it",
+   "thread": false,
+   "url": "https://bsky.app/profile/isaiahbishop.bsky.social/post/3n5j62zanjs2e",
+   "when": "2026-12-25T18:31:34.248000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jablmkrk2i": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jablmkrk2i",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://sluts.substack.com/p/on-john-wentworth",
+   "link_title": "On John Wentworth",
+   "links": [
+    [
+     150,
+     184,
+     "https://sluts.substack.com/p/on-john-wentworth"
+    ]
+   ],
+   "parent": null,
+   "repost_of": "SE Gyges",
+   "score": 208,
+   "text": "if nobody has posted this here it is.\n\ni was really hoping chesed would seem great here and she's trying i guess but this is clearly not good enough\n\nsluts.substack.com/p/on-john-we...",
+   "thread": false,
+   "url": "https://bsky.app/profile/segyges.bsky.social/post/3n5i4aoo4ws2j",
+   "when": "2026-12-25T18:33:23.441000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jadmez522i": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jadmez522i",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": "the autumn and the scarlet \ud83c\udf41",
+   "score": 27,
+   "text": "I don't see how any of the people who vouched for him previously could possibly be permitted to keep any position of trust or influence. Taking them at their word that they had no idea, they still created the environment in which this happened. That environment needs to be boarded up and torn down",
+   "thread": false,
+   "url": "https://bsky.app/profile/marcy.beneprism.rip/post/3n5i6ybgkac24",
+   "when": "2026-12-25T18:34:31.640000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jb4mznic2i": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jb4mznic2i",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": "Liz Fong-Jones (\u65b9\u79ae\u771f)",
+   "score": 221,
+   "text": "you see, he's a theoretical risk researcher, not an applied risk researcher (unless it comes to risks around killing his partners)",
+   "thread": false,
+   "url": "https://bsky.app/profile/lizthegrey.com/post/3n5glcdsy2s26",
+   "when": "2026-12-25T18:48:31.843000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jbojxusc2i": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jbojxusc2i",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": "borderless",
+   "score": 19,
+   "text": "We're working on a shipment that's gonna directly save over 1,000 lives and has a 100x impact ratio, so I was like, ya know what, let me see if the Effective Altruists want to chip in. This seems like their kinda thing.\n\nCrickets.",
+   "thread": false,
+   "url": "https://bsky.app/profile/borderless.bsky.social/post/3n5jbmdmb2225",
+   "when": "2026-12-25T18:58:32.547000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jc7setv22i": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jc7setv22i",
+   "images": [
+    {
+     "alt": "A screenshot where someone describes Y2K as the most expensive disaster that never actually happened \ufffc",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n2ylkhqdzjykr3mwwdpmhcsd/bafkreibh3bgwkkkjmai63pjn2arklnguc2b352xxxdn64peap5m2vtjb3m",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:n2ylkhqdzjykr3mwwdpmhcsd/bafkreibh3bgwkkkjmai63pjn2arklnguc2b352xxxdn64peap5m2vtjb3m"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": "Iron Spike",
+   "score": 15897,
+   "text": "Yep.\n\nThis is your occasional reminder that the \u201cY2K bug\u201c turned out to be a non-issue not because it never was an issue, but because the entire planet mobilized to make sure it didn\u2019t take down civilization. \n\nShitloads of programmers worked their asses off to prevent it, and were successful.",
+   "thread": false,
+   "url": "https://bsky.app/profile/ironspike.bsky.social/post/3n5hyyo45oc2a",
+   "when": "2026-12-25T19:08:11.243000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jcvm2pmk2i": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jcvm2pmk2i",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://buff.ly/DiUCFPJ",
+   "link_title": "Federal Judge Overturns Convictions of Spokane Anti-ICE Protesters",
+   "links": [],
+   "parent": null,
+   "repost_of": "Truthout",
+   "score": 184,
+   "text": "The decision in favor of the \"Spokane 3\" strikes a blow against the Trump administration's broad crackdown on dissent.",
+   "thread": false,
+   "url": "https://bsky.app/profile/truthout.org/post/3n5izf5u6cx26",
+   "when": "2026-12-25T19:20:22.956000+00:00",
+   "who": "Liz Fong-Jones"
+  },
+  "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jcvvdctc2i": {
+   "id": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.repost/3n5jcvvdctc2i",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": "Gillian Brockell",
+   "score": 1631,
+   "text": "Amazing news!",
+   "thread": false,
+   "url": "https://bsky.app/profile/gillianbrockell.com/post/3n5iz2agre22w",
+   "when": "2026-12-25T19:20:33.048000+00:00",
    "who": "Liz Fong-Jones"
   },
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mywwaogdac23": {
@@ -12277,7 +12622,7 @@
    ],
    "parent": null,
    "repost_of": null,
-   "score": 34,
+   "score": 37,
    "text": "Here's a video about edit.datasette.io - a new variant of my Datasette Lite (Datasette in Pyodide/WebAssembly) that is designed to provide a free browser-based tool for loading data into SQLite, modifying and cleaning it, and download the resulting file www.youtube.com/watch?v=gC27...",
    "thread": false,
    "url": "https://bsky.app/profile/simonwillison.net/post/3n5h6zeiyks2u",
@@ -12299,7 +12644,7 @@
    ],
    "parent": null,
    "repost_of": null,
-   "score": 133,
+   "score": 143,
    "text": "Alex Garcia @alexgarcia.xyz introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) network, including integration with Datasette Lite datasette.io/videos/day-2...",
    "thread": false,
    "url": "https://bsky.app/profile/simonwillison.net/post/3n5h7c2kvxk2u",
@@ -12327,7 +12672,7 @@
    ],
    "parent": null,
    "repost_of": null,
-   "score": 42,
+   "score": 69,
    "text": "Merry Christmas! I had Claude make this 3D animated scene of a pelican brass band playing classic Christmas carols to an audience of lollipopping harbor seals static.simonwillison.net/static/2026/...",
    "thread": false,
    "url": "https://bsky.app/profile/simonwillison.net/post/3n5ix7jc7622i",
@@ -12349,7 +12694,7 @@
    ],
    "parent": null,
    "repost_of": null,
-   "score": 21,
+   "score": 34,
    "text": "For the last video in this year's Datasette advent calendar, here's my process for building and releasing new plugins for Datasette datasette.io/videos/day-2...",
    "thread": false,
    "url": "https://bsky.app/profile/simonwillison.net/post/3n5ixorqox22i",
@@ -12377,7 +12722,7 @@
    ],
    "parent": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5ixorqox22i",
    "repost_of": null,
-   "score": 4,
+   "score": 8,
    "text": "Here's the full set of all 25 videos datasette.io/advent#2026",
    "thread": true,
    "url": "https://bsky.app/profile/simonwillison.net/post/3n5ixx2vjls2i",
@@ -12498,7 +12843,7 @@
    ],
    "parent": null,
    "repost_of": "Randall Munroe",
-   "score": 81410,
+   "score": 81425,
    "text": "Internet Friends\n\nView full comic at: \nxkcd.com/3338/",
    "thread": false,
    "url": "https://bsky.app/profile/xkcd.com/post/3n4swkrfzrs2x",
@@ -13653,7 +13998,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 52,
+   "score": 57,
    "text": "Christmas fucking runner, the wind took out the fence and off she went\n\nShe won\u2019t stop as long as I\u2019m chasing her, @gabbyzxy.bsky.social shows up and she\u2019s like \u201coh hello, how did I get out here\u201d",
    "thread": false,
    "url": "https://bsky.app/profile/ed3d.net/post/3n5hr4wdfek2g",
@@ -13669,7 +14014,7 @@
    "links": [],
    "parent": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5hr4wdfek2g",
    "repost_of": null,
-   "score": 30,
+   "score": 35,
    "text": "this is not as bad as when she literally jumped in the Charles River, but it's certainly taking years off MY life",
    "thread": true,
    "url": "https://bsky.app/profile/ed3d.net/post/3n5hrbmk4sc23",
@@ -13685,7 +14030,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 105,
+   "score": 128,
    "text": "It is embarrassing that people have picked that protochud Jordan back up again over the last week just because he latched like a remora onto what Gyges was saying",
    "thread": false,
    "url": "https://bsky.app/profile/ed3d.net/post/3n5iw7gwws22j",
@@ -13701,7 +14046,7 @@
    "links": [],
    "parent": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5iw7gwws22j",
    "repost_of": null,
-   "score": 44,
+   "score": 58,
    "text": "was \u201cinfrasound\u201d not embarrassing enough, I mean",
    "thread": true,
    "url": "https://bsky.app/profile/ed3d.net/post/3n5iwifcswk2j",
@@ -13723,7 +14068,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 50,
+   "score": 63,
    "text": "merry effin\u2019 Christmas",
    "thread": false,
    "url": "https://bsky.app/profile/ed3d.net/post/3n5ixl67zy22j",
@@ -13739,11 +14084,27 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 6,
+   "score": 8,
    "text": "This was a really fun video to listen to this morning!",
    "thread": false,
    "url": "https://bsky.app/profile/ed3d.net/post/3n5j2hub6ok2x",
    "when": "2026-12-25T16:49:31.195000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5jjo3lxgc2k": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5jjo3lxgc2k",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": null,
+   "score": 5,
+   "text": "they don't fit on my head but probably do on yours. but you can't buy one today. you have to buy one tomorrow.",
+   "thread": false,
+   "url": "https://bsky.app/profile/ed3d.net/post/3n5jjo3lxgc2k",
+   "when": "2026-12-25T21:21:26.342000+00:00",
    "who": "Ed (Polytoken)"
   },
   "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.repost/3n4y6udcj7m2s": {
@@ -14051,7 +14412,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Dead Carl",
-   "score": 242,
+   "score": 246,
    "text": "",
    "thread": false,
    "url": "https://bsky.app/profile/deadcarl.bsky.social/post/3n54ro2rkv22b",
@@ -14391,7 +14752,7 @@
    "links": [],
    "parent": null,
    "repost_of": "SE Gyges",
-   "score": 759,
+   "score": 761,
    "text": "i am sorry for being a low decoupling bitch who alienated you by expressing my disgust at your social group in a manner which you understood to be based on purity-based morality and not harm-based morality",
    "thread": false,
    "url": "https://bsky.app/profile/segyges.bsky.social/post/3n5cjlfwock2v",
@@ -14439,7 +14800,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Ted Underwood",
-   "score": 307,
+   "score": 308,
    "text": "Alignment talk reminds me of 17c Europeans who scrupulously searched the individual soul for sin\u2014while depopulating whole tracts of the New World. Similarly, companies in bed with Trump & Hegseth keep redoubling their efforts to find the bad impulses Claude and Gemini might be craftily concealing.",
    "thread": false,
    "url": "https://bsky.app/profile/tedunderwood.com/post/3n5dqgxyjk22o",
@@ -14478,7 +14839,7 @@
    "links": [],
    "parent": null,
    "repost_of": "MrCheeze",
-   "score": 390,
+   "score": 398,
    "text": "Breaking news:\n\nThe SMB1 TAS was last improved in 2011 and was widely believed to be optimal. In an attempt to formally verify that this was the case, @mikolalysenko.bsky.social instead discovered the opposite: Arbitrary Code Execution can in fact be achieved in under one minute.",
    "thread": false,
    "url": "https://bsky.app/profile/mrcheeze.github.io/post/3n5gb4i76a22a",
@@ -14510,7 +14871,7 @@
    "links": [],
    "parent": null,
    "repost_of": "hammancheez but festive",
-   "score": 627,
+   "score": 659,
    "text": "Wow i guess yall really wanted to see some ducks absolutely fuck up some peas",
    "thread": false,
    "url": "https://bsky.app/profile/hammancheez.bsky.social/post/3n5gyc5pu7c2l",
@@ -14532,7 +14893,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Max Dubler \ud83c\udff3\ufe0f\u200d\ud83c\udf08",
-   "score": 501,
+   "score": 577,
    "text": "Grades are a way to measure who has developed the skills you are trying to teach.\n\nWithout this signal that ranks students by their demonstrated intellectual proficiency, the prestigious internships and job offers will always go to the well-connected rich kids, never the smart, hardworking strivers.",
    "thread": false,
    "url": "https://bsky.app/profile/maxdubler.com/post/3n5goe2v3cc25",
@@ -14576,11 +14937,33 @@
    "links": [],
    "parent": null,
    "repost_of": "Scott Kersey, art fella",
-   "score": 17267,
+   "score": 20467,
    "text": "I can\u2019t remember where I found this but it makes me laugh.",
    "thread": false,
    "url": "https://bsky.app/profile/scottkersey.bsky.social/post/3n5ho3v3a4k2z",
    "when": "2026-12-25T16:56:50.049000+00:00",
+   "who": "Ed (Polytoken)"
+  },
+  "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.repost/3n5jfhoygdu2s": {
+   "id": "at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.repost/3n5jfhoygdu2s",
+   "images": [
+    {
+     "alt": "Bruce Willis as John McClane looks down through a broken window in Die Hard",
+     "full": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:57tds76f6hmild5kw32pppdd/bafkreidsb3czbahv2gn2pc2y425btexjzsktqeismx6udstfdicsnb7cy4",
+     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:57tds76f6hmild5kw32pppdd/bafkreidsb3czbahv2gn2pc2y425btexjzsktqeismx6udstfdicsnb7cy4"
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": "Braden Serkas",
+   "score": 15888,
+   "text": "\u201cYou there, boy! What day is it?\u201d",
+   "thread": false,
+   "url": "https://bsky.app/profile/portmanteauface.bsky.social/post/3n5itwfeyok2t",
+   "when": "2026-12-25T20:06:17.043000+00:00",
    "who": "Ed (Polytoken)"
   },
   "at://did:plc:nvfposmpmhegtyvhbs75s3pw/app.bsky.feed.post/3n45tsdh5q22s": {
@@ -15212,7 +15595,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 12676,
+   "score": 12675,
    "text": "or to flip it, Vance and Musk sound exactly like these white power shooters",
    "thread": false,
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4h2g7acfk2a",
@@ -15560,7 +15943,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 2427,
+   "score": 2428,
    "text": "see the snyder cut was bad, but it was also unmistakably the product of this One Guy's Mind, which made it interesting! doomsday looks like it is the worst of built by corporate committee filmmaking",
    "thread": false,
    "url": "https://bsky.app/profile/jamellebouie.net/post/3n4svwre5uc2s",
@@ -15582,7 +15965,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Wangleberry",
-   "score": 5574,
+   "score": 5579,
    "text": "Join me in Dune-posting instead",
    "thread": false,
    "url": "https://bsky.app/profile/wangleberry.bsky.social/post/3n45ntfm2dc2a",
@@ -15896,7 +16279,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Phil Lewis",
-   "score": 16780,
+   "score": 16777,
    "text": "David Alston was a 21-year-old aspiring veterinarian who had studied Islam in Egypt for two years in the hopes of one day teaching it. He loved fishing and basketball, his friend said",
    "thread": false,
    "url": "https://bsky.app/profile/phillewis.bsky.social/post/3n4hznc4wos2d",
@@ -16106,7 +16489,7 @@
    ],
    "parent": null,
    "repost_of": "Monica Potts",
-   "score": 228,
+   "score": 226,
    "text": "In this piece, Jerusalem argues that progressives are misreading the blue wave as support for economic populism. www.theargumentmag.com/p/how-to-mis...",
    "thread": false,
    "url": "https://bsky.app/profile/monicapotts.bsky.social/post/3n4ry433t2s2v",
@@ -16956,7 +17339,7 @@
    ],
    "parent": null,
    "repost_of": null,
-   "score": 76,
+   "score": 77,
    "text": "eieio.games/shellvetica/ is this illegal",
    "thread": false,
    "url": "https://bsky.app/profile/pfrazee.com/post/3n5eo2virb22e",
@@ -16972,7 +17355,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 262,
+   "score": 264,
    "text": "atproto is the world\u2019s first open database network",
    "thread": false,
    "url": "https://bsky.app/profile/pfrazee.com/post/3n5eu76ti6c2n",
@@ -16988,7 +17371,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 1210,
+   "score": 1214,
    "text": "Please remove from your bag all\n- E-cigarettes\n- Battery cells\n- Knives\n- Ancient demon heads worth \u00a3100k\n- Laptops",
    "thread": false,
    "url": "https://bsky.app/profile/pfrazee.com/post/3n5evgzc44k2n",
@@ -17004,7 +17387,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 103,
+   "score": 104,
    "text": "I made the database fault tolerant, because it was being too judgmental",
    "thread": false,
    "url": "https://bsky.app/profile/pfrazee.com/post/3n5exmhmo522n",
@@ -17026,7 +17409,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 3647,
+   "score": 4123,
    "text": "She said yes! Merry Christmas!",
    "thread": false,
    "url": "https://bsky.app/profile/pfrazee.com/post/3n5hw4g4los2z",
@@ -17042,7 +17425,7 @@
    "links": [],
    "parent": "at://did:plc:ragtjsm2j2vknwkz3zp4oxrd/app.bsky.feed.post/3n5hw4g4los2z",
    "repost_of": null,
-   "score": 286,
+   "score": 307,
    "text": "It\u2019s a Christmas miracle",
    "thread": true,
    "url": "https://bsky.app/profile/pfrazee.com/post/3n5hw5ozcls2z",
@@ -17058,11 +17441,34 @@
    "links": [],
    "parent": "at://did:plc:ragtjsm2j2vknwkz3zp4oxrd/app.bsky.feed.post/3n5hw5ozcls2z",
    "repost_of": null,
-   "score": 200,
+   "score": 218,
    "text": "Thank you so much everybody! We\u2019re very excited",
    "thread": true,
    "url": "https://bsky.app/profile/pfrazee.com/post/3n5hy2qzd3c2z",
    "when": "2026-12-25T06:33:44.361000+00:00",
+   "who": "Paul Frazee"
+  },
+  "at://did:plc:ragtjsm2j2vknwkz3zp4oxrd/app.bsky.feed.post/3n5jgea2om22y": {
+   "id": "at://did:plc:ragtjsm2j2vknwkz3zp4oxrd/app.bsky.feed.post/3n5jgea2om22y",
+   "images": [
+    {
+     "alt": "A custom opencode harness running a prompt",
+     "full": null,
+     "thumb": "https://video.bsky.app/watch/did%3Aplc%3Aragtjsm2j2vknwkz3zp4oxrd/bafkreif6ljzdpzmpjuviu7bhty5ykcfyhme6ozrnuioppn5jrensddo2tm/thumbnail.jpg",
+     "video": true
+    }
+   ],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": null,
+   "score": 63,
+   "text": "Just a normal coding harness",
+   "thread": false,
+   "url": "https://bsky.app/profile/pfrazee.com/post/3n5jgea2om22y",
+   "when": "2026-12-25T20:22:14.248000+00:00",
    "who": "Paul Frazee"
   },
   "at://did:plc:ragtjsm2j2vknwkz3zp4oxrd/app.bsky.feed.repost/3n3n2jpfh4h2j": {
@@ -17298,7 +17704,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Brittany Ellich",
-   "score": 338,
+   "score": 339,
    "text": "Your handle being your own domain is one of my favorite parts of #atproto. It's how you know a post came from me, and how a newsroom on its own domain shows it's really them.\n\nNew short on domain handles and the DID underneath them!",
    "thread": false,
    "url": "https://bsky.app/profile/brittanyellich.com/post/3n3ud2yrdoc2q",
@@ -17792,7 +18198,7 @@
    "links": [],
    "parent": null,
    "repost_of": "max chrysler \ud83c\udf0c",
-   "score": 454,
+   "score": 455,
    "text": "",
    "thread": false,
    "url": "https://bsky.app/profile/sneptech.bsky.social/post/3n4orroabis26",
@@ -17998,7 +18404,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Orion Reed",
-   "score": 1614,
+   "score": 1615,
    "text": "I discovered a new algorithm for real-time 2D global illumination.\n\nA close descendant of Holographic Radiance Cascades, so it runs in constant time regardless of the number of lights, occluders or volumetrics.\n\nState of the art AFAIK. And simpler, at 25 lines of code.\n\n(more context in thread)",
    "thread": false,
    "url": "https://bsky.app/profile/orionreed.com/post/3n52urh6ptk2x",
@@ -18166,7 +18572,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Lum",
-   "score": 19662,
+   "score": 19670,
    "text": "",
    "thread": false,
    "url": "https://bsky.app/profile/brokentoys.social/post/3n5bw35gmsk22",
@@ -18212,7 +18618,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Haz",
-   "score": 226,
+   "score": 228,
    "text": "Optically center play icons with CSS and math \ud83e\udd1d\ud83c\udffc",
    "thread": false,
    "url": "https://bsky.app/profile/haz.dev/post/3n57kwdh5vk2s",
@@ -18315,7 +18721,7 @@
    "links": [],
    "parent": null,
    "repost_of": "daniel holmgren \ud83e\udee0",
-   "score": 83,
+   "score": 84,
    "text": "i think we'll rediscover a sense of space & belonging that the internet has slowly lost of the past two decades\n\ni shared it with an artist friend and her eyes lit up and she said \"wow the internet is going to be beautiful for the first time ever\"\n\ni think it just might be \u2728\ud83c\udf0c",
    "thread": false,
    "url": "https://bsky.app/profile/dholms.at/post/3n5equ247l326",
@@ -18347,7 +18753,7 @@
    "links": [],
    "parent": null,
    "repost_of": "brennan",
-   "score": 183,
+   "score": 187,
    "text": "the feed is absolutely rippin'\n\nyou wake up and there's 500 new cool things to see, each more mind blowing than the last\n\nI love y'all",
    "thread": false,
    "url": "https://bsky.app/profile/brennan.computer/post/3n5g2jsk75k2b",
@@ -18376,34 +18782,12 @@
    ],
    "parent": null,
    "repost_of": "Daniel Morrisey",
-   "score": 121,
+   "score": 124,
    "text": "Introducing AT Drive: Docs 2.0\n\nWhat's new?\n\n- Document sharing (read-only + comments)\n- Social Embeds (embed from YouTube, Bsky, Threads, X, and Facebook)\n- Insert icons from Font Awesome directly into the document \n- Stuck on a blank page? Try a template!\n\nLearn more here!",
    "thread": false,
    "url": "https://bsky.app/profile/danielmorrisey.com/post/3n5gtn4mgrk22",
    "when": "2026-12-24T22:42:42.250000+00:00",
    "who": "Paul Frazee"
-  },
-  "at://did:plc:sbgmax2bfm5dlje36qwvzuuq/app.bsky.feed.post/3mysrcylcf22w": {
-   "id": "at://did:plc:sbgmax2bfm5dlje36qwvzuuq/app.bsky.feed.post/3mysrcylcf22w",
-   "images": [],
-   "kind": "bsky",
-   "link": "https://blog.exe.dev",
-   "link_title": "exe.dev blog",
-   "links": [
-    [
-     144,
-     156,
-     "https://blog.exe.dev"
-    ]
-   ],
-   "parent": null,
-   "repost_of": null,
-   "score": 7,
-   "text": "What if, in addition to a technical product, there was some (or say, any) design behind our work? See a preview of exe's new design language on blog.exe.dev.",
-   "thread": false,
-   "url": "https://bsky.app/profile/crawshaw.io/post/3mysrcylcf22w",
-   "when": "2026-10-26T22:26:23.516000+00:00",
-   "who": "David Crawshaw"
   },
   "at://did:plc:sbgmax2bfm5dlje36qwvzuuq/app.bsky.feed.post/3myxvrss2zk2t": {
    "id": "at://did:plc:sbgmax2bfm5dlje36qwvzuuq/app.bsky.feed.post/3myxvrss2zk2t",
@@ -19556,7 +19940,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 2356,
+   "score": 2357,
    "text": "Gotta say, after a year of seriously and intensely considering and engaging with LLMs, I'm coming to the conclusion that the world would be better if they didn't exist. Can't put the genie back in the bottle, but overall I think it is a bad thing that it was let out",
    "thread": false,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5365j7nes2s",
@@ -20126,7 +20510,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 136,
+   "score": 137,
    "text": "I'm not joking",
    "thread": false,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5f76i4nd222",
@@ -20180,7 +20564,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 170,
+   "score": 175,
    "text": "It seems like people on Twitter are losing their respective minds about the upcoming singularity, while me with my little open source projects routinely get patches written by the latest models that look super polished, but are clearly wrong or incomplete",
    "thread": false,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5gps6baec2t",
@@ -20196,7 +20580,7 @@
    "links": [],
    "parent": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5gps6baec2t",
    "repost_of": null,
-   "score": 38,
+   "score": 40,
    "text": "Someone filed a (legit) feature request for cargo-hakari and provided a link to their branch where they had a proof of concept written by (based on the commit date) Opus 5.6. The patch worked for the tested cases but missed arguably by far the most common case",
    "thread": true,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5gpv3jv5k2t",
@@ -20212,7 +20596,7 @@
    "links": [],
    "parent": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5gpv3jv5k2t",
    "repost_of": null,
-   "score": 32,
+   "score": 33,
    "text": "(no shade to them \u2014 they hadn't spent nearly as much time thinking about hakari as I had, and didn't send their slop grenade over. My problem is, when I look at the code and think about the problem, I routinely find serious defects. Maybe this will be fixed in 6 months, but not yet)",
    "thread": true,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5gq2plagk2t",
@@ -20228,7 +20612,7 @@
    "links": [],
    "parent": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5gq2plagk2t",
    "repost_of": null,
-   "score": 41,
+   "score": 42,
    "text": "This has also been a big problem with Anthropic's proposed security patches to projects \u2014 the vulns tend to be real but the patches tend to be incomplete, and I know of people who basically have been following that trail to build up a list of still-not-fully-patched projects",
    "thread": true,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5gqjyydpc2t",
@@ -20244,7 +20628,7 @@
    "links": [],
    "parent": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5gqjyydpc2t",
    "repost_of": null,
-   "score": 70,
+   "score": 72,
    "text": "Building things is just much, much harder than breaking things",
    "thread": true,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5gqn25gw22t",
@@ -20260,7 +20644,7 @@
    "links": [],
    "parent": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5gqn25gw22t",
    "repost_of": null,
-   "score": 44,
+   "score": 46,
    "text": "(This is also why I don't accept LLM-written comments in my projects. I want the code to continue to be easy to understand, with crisp reasoning. This exercise has always shaken out defects for me)",
    "thread": true,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5gqvt4rl22t",
@@ -20276,7 +20660,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 63,
+   "score": 64,
    "text": "This is my position. Your desire for no-safeword rough sex should remain unfulfilled by force of law. Tough shit",
    "thread": false,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5grm5r4ok2t",
@@ -20292,7 +20676,7 @@
    "links": [],
    "parent": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5grm5r4ok2t",
    "repost_of": null,
-   "score": 36,
+   "score": 37,
    "text": "Not all desires should be fulfilled. Plenty to work with within what ought to be allowed",
    "thread": true,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5grnfehek2t",
@@ -20308,7 +20692,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 18,
+   "score": 19,
    "text": "Yet another day, yet another instance where I need an iddqd BiOrdMap in my personal project. It will happen!",
    "thread": false,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5h2sjmo6k2o",
@@ -20324,7 +20708,7 @@
    "links": [],
    "parent": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5h2sjmo6k2o",
    "repost_of": null,
-   "score": 7,
+   "score": 8,
    "text": "writing a BiOrdMap is not too hard. Writing a BiOrdMap which is panic-safe etc is monstrously difficult",
    "thread": true,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5h2vkj3322q",
@@ -20340,7 +20724,7 @@
    "links": [],
    "parent": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5h2vkj3322q",
    "repost_of": null,
-   "score": 4,
+   "score": 5,
    "text": "(Mythos and I have a prototype of it which is currently undergoing self-review as I have time)",
    "thread": true,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5h2wy6av22q",
@@ -20410,7 +20794,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 95,
+   "score": 97,
    "text": "You can tell when humans aren't writing the UI copy any more",
    "thread": false,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5hbgpjsds22",
@@ -20437,6 +20821,38 @@
    "thread": true,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5hbucaa522f",
    "when": "2026-12-24T23:56:25.213000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5j7wv7vik2x": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5j7wv7vik2x",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": null,
+   "score": 49,
+   "text": "I was describing this to my gym trainer, and when I got to \"Yudkowsky's girlfriend's boyfriend\" she said \"oh here we go\"",
+   "thread": false,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5j7wv7vik2x",
+   "when": "2026-12-25T18:27:24.224000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5j7y72anc2x": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5j7y72anc2x",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5j7wv7vik2x",
+   "repost_of": null,
+   "score": 21,
+   "text": "(she is a bit but not too familiar with Yud et al, and is part of the not-fucked-up kink community, so the perfect audience)",
+   "thread": true,
+   "url": "https://bsky.app/profile/sunshowers.io/post/3n5j7y72anc2x",
+   "when": "2026-12-25T18:28:08.082000+00:00",
    "who": "Rain (sunshowers)"
   },
   "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.repost/3n4dxjutgdl27": {
@@ -20699,7 +21115,7 @@
    "links": [],
    "parent": null,
    "repost_of": "SE Gyges",
-   "score": 759,
+   "score": 761,
    "text": "i am sorry for being a low decoupling bitch who alienated you by expressing my disgust at your social group in a manner which you understood to be based on purity-based morality and not harm-based morality",
    "thread": false,
    "url": "https://bsky.app/profile/segyges.bsky.social/post/3n5cjlfwock2v",
@@ -20742,6 +21158,22 @@
    "thread": false,
    "url": "https://bsky.app/profile/lathrys.at/post/3n5fhi742zs27",
    "when": "2026-12-24T07:36:41.340000+00:00",
+   "who": "Rain (sunshowers)"
+  },
+  "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.repost/3n5j7msstfy2h": {
+   "id": "at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.repost/3n5j7msstfy2h",
+   "images": [],
+   "kind": "bsky",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "parent": null,
+   "repost_of": "Shriram Krishnamurthi",
+   "score": 35,
+   "text": "I remember having a Dasha Avatar (ten avatars of Vishnu) book that very calmly included the Buddha as an avatar. Checkmate, Buddhists!\n\nHinduism is the Microsoft of religions: embrace, extend, extinguish.",
+   "thread": false,
+   "url": "https://bsky.app/profile/shriram.bsky.social/post/3n5j6ao7n2k2m",
+   "when": "2026-12-25T18:21:46.248000+00:00",
    "who": "Rain (sunshowers)"
   },
   "at://did:plc:ucct3fwwarzd7rety6nzq4cc/app.bsky.feed.post/3myzshsmgg22b": {
@@ -21522,7 +21954,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Adam Leventhal",
-   "score": 20,
+   "score": 21,
    "text": "Our last episode of the year is now up on the pod--a look back on the year of Oxide and Friends",
    "thread": false,
    "url": "https://bsky.app/profile/ahl.bsky.social/post/3n5duip6f2s2y",
@@ -21538,7 +21970,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Adam Leventhal",
-   "score": 11,
+   "score": 12,
    "text": "... and our first bonus episode! Claude picked out some highlights; I enjoyed them so much that I kept asking for 10 more (I cut it off when I got some some bland moments). Let me know if you enjoy this clip show! (Also the chapter art is (or should be!) the cover for the episode of the clip.)",
    "thread": false,
    "url": "https://bsky.app/profile/ahl.bsky.social/post/3n5duiptdxk2y",
@@ -21932,7 +22364,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 1003,
+   "score": 1005,
    "text": "Geomys is building a CA! I'm so excited, you have no idea.\n\nWe put together an all-star team.\n\nWe're going to move fast to help get the Web to post-quantum auth, and then we'll lean on Merkle Tree Certificates to make things even more secure and transparent.\n\nOh, and it will be free, and in Europe.",
    "thread": false,
    "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n4vcnlfths2a",
@@ -22055,6 +22487,22 @@
    "thread": false,
    "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n57mpx5cdc2l",
    "when": "2026-12-21T22:49:32.617000+00:00",
+   "who": "Filippo Valsorda"
+  },
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5j7yzanpc2c": {
+   "id": "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5j7yzanpc2c",
+   "images": [],
+   "kind": "bsky",
+   "link": "https://groups.google.com/a/chromium.org/g/mtcs/c/fW8W1p2IRu4",
+   "link_title": "The Magnolia Mirroring Cosigner",
+   "links": [],
+   "parent": null,
+   "repost_of": null,
+   "score": 151,
+   "text": "We have a little present for the internet: we submitted the very first production Merkle Tree Certificate Mirroring Cosigner today!\n\nIt's the equivalent of a Certificate Transparency log, but for post-quantum MTCs.\n\nThis is the first step in rolling out our new Magnolia CA \ud83d\ude80 \n\nE auguri a tutti \u2744\ufe0f\ud83c\udf84",
+   "thread": false,
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n5j7yzanpc2c",
+   "when": "2026-12-25T18:28:35.133000+00:00",
    "who": "Filippo Valsorda"
   },
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.repost/3n4voskeadp2u": {
@@ -23220,7 +23668,7 @@
    "mid": "117771137159660883",
    "parent_mid": null,
    "repost_of": "Monica Rooney",
-   "score": 595,
+   "score": 591,
    "text": "Time for another photo of the CN Tower for day 11 of #ArtAdventCalendar, this one from the Bathurst Street bridge. I was attempting to do morning #TorontoHenge but the sky had other plans.\n#Toronto #TOPhoto",
    "thread": false,
    "url": "https://cosocial.ca/@monicarooney/117768289042457523",
@@ -24173,7 +24621,7 @@
    "mid": "117842018506858761",
    "parent_mid": null,
    "repost_of": null,
-   "score": 7,
+   "score": 9,
    "text": "RE: https://infosec.exchange/@sophieschmieg/117838135449196124\n\n@sophieschmieg First encounter with the term \"Zhang's Algorithm\u201d, referring to what used to be here: https://www.kaiyizhang.com/articles/discrete-logarithms.html\n\nWe live in weird times.",
    "thread": false,
    "url": "https://cosocial.ca/@timbray/117842018506858761",
@@ -24220,7 +24668,7 @@
    "mid": "117842832863047504",
    "parent_mid": null,
    "repost_of": null,
-   "score": 145,
+   "score": 151,
    "text": "#Saskatchewan winter.\n\n#Photography",
    "thread": false,
    "url": "https://cosocial.ca/@timbray/117842832863047504",
@@ -25150,7 +25598,7 @@
    "parent_mid": null,
    "repost_of": "Dave Rahardja",
    "score": 391,
-   "text": "You can\u2019t claim that #AI makes art or programming or music-making or writing or, or\u2026more \u201caccessible\u201d to you but not also take some responsibility for the destruction the very industries that let people make a living doing them.\n\nWhat you\u2019re really saying is that AI allows you to *steal the output* of current artists and craftspeople, and not have to pay them at all; \u201caccessible\u201d in this case means simple theft. You\u2019re not gaining any new skills or contributing to the future growth of the art. The only thing you \u201caccess\u201d is the stolen output of someone else\u2019s hard work.\n\nBy using AI to steal from creators, you are ruining the livelihoods of the people who are the pillars of their craft, and killing the very pipelines you\u2019re benefiting from. New artists, junior programmers, young writers, apprentices of all kinds, will no longer find an industry that can support their livelihoods even if they were interested in learning the craft because of your actions and the actions of people like you.",
+   "text": "You can\u2019t claim that #AI makes art or programming or music-making or writing or, or\u2026more \u201caccessible\u201d to you but not also take some responsibility for the destruction of the very industries that let people make a living doing them.\n\nWhat you\u2019re really saying is that AI allows you to *steal the output* of current artists and craftspeople, and not have to pay them at all; \u201caccessible\u201d in this case means simple theft. You\u2019re not gaining any new skills or contributing to the future growth of the art. The only thing you \u201caccess\u201d is the stolen output of someone else\u2019s hard work.\n\nBy using AI to steal from creators, you are ruining the livelihoods of the people who are the pillars of their craft, and killing the very pipelines you\u2019re benefiting from. New artists, junior programmers, young writers, apprentices of all kinds, will no longer find an industry that can support their livelihoods even if they were interested in learning the craft because of your actions and the actions of people like you.",
    "thread": false,
    "url": "https://sfba.social/@drahardja/117833610192525223",
    "when": "2026-12-23T11:10:50.852000+00:00",
@@ -25194,7 +25642,7 @@
    "mid": "117841480113551890",
    "parent_mid": null,
    "repost_of": "David Chisnall (*Now with 50% more sarcasm!*)",
-   "score": 279,
+   "score": 328,
    "text": "@qole @drahardja \n\nI've seen this repeated a lot but it's misleading.  The key difference is attribution.\n\nThe thing that put me off pirating, ironically, was a Harvard Business School study 20ish years ago that showed that piracy increased sales.  It did so because people who don't pay for movies still talk about them.  They still post things about them.  Those movies enter the popular consciousness and that drives sales.  \n\nThere is value from being the creator of a popular thing, even if you're not getting direct revenue.  It builds trust, which makes it easier to sell your services and expertise in related contexts.  For anyone working in a creative field, whether that's acting, software development, or something completely different, everything that you create contributes to your reputation.  Anyone who distributes it without paying you is still helping to build that reputation.\n\nUnless they remove the attribution.  If they take the work and launder it through plagiarism, then someone else gets the credit and someone else gets the benefit from being associated with the act of creation.  \n\nMost of my open-source work is released under MIT or two-clause BSD licenses.  These say you can do basically anything you want with the code that I wrote except sue me if it doesn't work, or pretend that you wrote it.  And I am quite happy with that as a social contract: creating software requires effort, copying it does not.  If someone creates an additional copy of something I created, it costs me nothing, but the association of my name with the resulting copy is of value.\n\n'AI' companies destroy this.  They take creative works, strip off the authorship, and their industrial-scale plagiarism machines produce enormous numbers of derived works that other people can claim to have created.",
    "thread": false,
    "url": "https://infosec.exchange/@david_chisnall/117835802649529594",
@@ -25234,7 +25682,7 @@
    "mid": "117846922740636576",
    "parent_mid": null,
    "repost_of": "Baldur Bjarnason",
-   "score": 65,
+   "score": 71,
    "text": "\u201cThe Bitter End\u201d\n\nhttps://2ndbreakfast.audreywatters.com/the-machinery-of-mistrust/\n\n> AI is a machinery of deceit. It is a symptom of a cultural rot \u2013 of the lying and manipulation that has become pervasive throughout all sorts of political institutions and interpersonal relations, from the Presidency on down.",
    "thread": false,
    "url": "https://toot.cafe/@baldur/117846458329493578",
@@ -25251,7 +25699,7 @@
    "mid": "117847149312809679",
    "parent_mid": null,
    "repost_of": null,
-   "score": 3,
+   "score": 4,
    "text": "Keeping with holiday tradition, time to go out and see if Santa delivered a new Flock.   Stay tuned.",
    "thread": false,
    "url": "https://mastodon.social/@dabeaz/117847149312809679",
@@ -25273,6 +25721,23 @@
    "thread": true,
    "url": "https://mastodon.social/@dabeaz/117847393481149167",
    "when": "2026-12-25T14:21:58.668000+00:00",
+   "who": "David Beazley"
+  },
+  "https://mastodon.social/users/dabeaz/statuses/117849296674939546": {
+   "id": "https://mastodon.social/users/dabeaz/statuses/117849296674939546",
+   "images": [],
+   "kind": "mastodon",
+   "link": null,
+   "link_title": null,
+   "links": [],
+   "mid": "117849296674939546",
+   "parent_mid": null,
+   "repost_of": null,
+   "score": 15,
+   "text": "Once again booed the ChatGPT ad in the movie theater.",
+   "thread": false,
+   "url": "https://mastodon.social/@dabeaz/117849296674939546",
+   "when": "2026-12-25T22:25:59.125000+00:00",
    "who": "David Beazley"
   },
   "https://research.swtch.com/diffcover": {
@@ -25476,5 +25941,5 @@
    "who": "Tim Bray"
   }
  },
- "updated": "2026-12-25T17:48:02.652370+00:00"
+ "updated": "2026-12-25T22:57:51.449084+00:00"
 }
