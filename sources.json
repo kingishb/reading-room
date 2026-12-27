@@ -15,5 +15,7 @@
   {"name": "Rain (sunshowers)", "color": "#9fd0f0", "bsky": "sunshowers.io", "site": "https://sunshowers.io"},
   {"name": "Ed (Polytoken)", "color": "#f0a8c8", "bsky": "ed3d.net", "site": "https://polytoken.dev"},
   {"name": "Filippo Valsorda", "color": "#c8c8a0", "bsky": "filippo.abyssdomain.expert", "site": "https://words.filippo.io"},
-  {"name": "Paul Frazee", "color": "#a8c4f5", "bsky": "pfrazee.com", "site": "https://pfrazee.com"}
+  {"name": "Paul Frazee", "color": "#a8c4f5", "bsky": "pfrazee.com", "site": "https://pfrazee.com"},
+  {"name": "Bill Mill", "color": "#d9b8f0", "bsky": "billmill.org", "mastodon": "llimllib@hachyderm.io", "site": "https://billmill.org"},
+  {"name": "Rob Pike", "color": "#b0d8b0", "bsky": "robpike.io", "site": "https://robpike.io"}
 ]
