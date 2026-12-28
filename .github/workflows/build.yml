@@ -1,7 +1,7 @@
 name: refresh
 on:
   schedule:
-    - cron: "17 * * * *"   # hourly
+    - cron: "17 23 * * *"   # daily, 23:17 UTC (6:17pm US Eastern)
   workflow_dispatch:
   push:
     branches: [main]
