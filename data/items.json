@@ -4,21 +4,21 @@
   "Hacker News": [
    {
     "comments": "https://news.ycombinator.com/item?id=51074546",
-    "n": 439,
-    "points": 950,
+    "n": 446,
+    "points": 956,
     "title": "Pulling Up the Ladder, Locking Down the Future",
     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51065904",
     "n": 46,
-    "points": 587,
+    "points": 588,
     "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
     "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51072633",
-    "n": 167,
+    "n": 168,
     "points": 539,
     "title": "New Collision Attacks on SHA-512",
     "url": "https://eprint.iacr.org/2026/3595"
@@ -26,34 +26,34 @@
    {
     "comments": "https://news.ycombinator.com/item?id=51072023",
     "n": 249,
-    "points": 503,
+    "points": 504,
     "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
     "url": "https://www.nippon.com/en/articles/-/58275"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51072336",
     "n": 178,
-    "points": 444,
+    "points": 445,
     "title": "Asahi Linux Progress Linux 7.4",
     "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51075712",
     "n": 86,
-    "points": 440,
+    "points": 442,
     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
     "url": "http://chunkofcoal.com/posts/gpu-json/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51073273",
-    "n": 374,
+    "n": 375,
     "points": 362,
     "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
     "url": "https://news.ycombinator.com/item?id=51073273"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51073598",
-    "n": 272,
+    "n": 273,
     "points": 344,
     "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
@@ -61,35 +61,35 @@
    {
     "comments": "https://news.ycombinator.com/item?id=51035710",
     "n": 97,
-    "points": 341,
+    "points": 342,
     "title": "I spent 4 days trying to fake a human mouse",
     "url": "https://sylvestre.dev/blog/human-mouse-movement"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51073734",
-    "n": 60,
-    "points": 317,
+    "n": 61,
+    "points": 318,
     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
     "url": "https://tinyapps.org/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51072509",
     "n": 150,
-    "points": 297,
+    "points": 299,
     "title": "He was one of the world\u2019s most wanted men, so he bought a west African country",
     "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51071146",
-    "n": 52,
+    "n": 53,
     "points": 257,
     "title": "Dav1d 1.6.0 Concorde",
     "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/"
    },
    {
     "comments": "https://news.ycombinator.com/item?id=51076855",
-    "n": 88,
-    "points": 251,
+    "n": 91,
+    "points": 252,
     "title": "New stool test detects 90% of colorectal cancer cases",
     "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
    },
@@ -103,7 +103,7 @@
    {
     "comments": "https://news.ycombinator.com/item?id=51074580",
     "n": 97,
-    "points": 217,
+    "points": 219,
     "title": "Model_Citizens: 40th Chaos Communication Congress",
     "url": "https://events.ccc.de/congress/2026/infos/startpage.html"
    }
@@ -111,7 +111,7 @@
   "Lobsters": [
    {
     "comments": "https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding",
-    "n": 22,
+    "n": 24,
     "points": 44,
     "tags": [
      "programming"
@@ -217,17 +217,6 @@
     "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
    },
    {
-    "comments": "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4",
-    "n": 0,
-    "points": 9,
-    "tags": [
-     "historical",
-     "law"
-    ],
-    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/"
-   },
-   {
     "comments": "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance",
     "n": 3,
     "points": 7,
@@ -237,6 +226,17 @@
     ],
     "title": "Spooky False Sharing at a Distance",
     "url": "https://orlp.net/blog/spooky-false-sharing/"
+   },
+   {
+    "comments": "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4",
+    "n": 0,
+    "points": 9,
+    "tags": [
+     "historical",
+     "law"
+    ],
+    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/"
    },
    {
     "comments": "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site",
@@ -8694,7 +8694,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 398,
+   "score": 405,
    "text": "fun facts, a newer programming language has a strict no-ai-contribution policy, not even information _learned_ from AI and fix coded by hand. someone I know found a serious security flaw in that language with AI. she is now in the position of \"what the fuck do I do about this\".",
    "thread": false,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n5ocya5hc22k",
@@ -8710,7 +8710,7 @@
    "links": [],
    "parent": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5ocya5hc22k",
    "repost_of": null,
-   "score": 249,
+   "score": 255,
    "text": "not naming the programming language or the person, just saying, rejecting anything that is fruit of the purportedly poisoned tree, leads to all of your users being dramatically less safe, because nothing stops your adversaries from using AI to find vulnerabilities in your shit.",
    "thread": true,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n5oczelwgs2k",
@@ -8726,7 +8726,7 @@
    "links": [],
    "parent": "at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5oczelwgs2k",
    "repost_of": null,
-   "score": 192,
+   "score": 194,
    "text": "it also was pointed out to me that the recent anacron backdoor literally can be detected as malicious with Luna or Helium or Haiku or any local open weight model. Debian's refusal to use AI to screen untrusted third party contributions is looking astonishingly foolish right now.",
    "thread": true,
    "url": "https://bsky.app/profile/lizthegrey.com/post/3n5od3kaumc2k",
@@ -11321,7 +11321,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Gillian Brockell",
-   "score": 10560,
+   "score": 10563,
    "text": "Looks like in the last eight hours at least seven Stratotankers have flown from Washington state to Florida, as have at least three Pegasus jets from California. All refuelers for combat aircraft. Not something I\u2019ve noticed before. \ud83d\ude2c",
    "thread": false,
    "url": "https://bsky.app/profile/gillianbrockell.com/post/3n5k4lntpqc2i",
@@ -11451,7 +11451,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Dirty Diana Cavendish",
-   "score": 2868,
+   "score": 2875,
    "text": "This here needs to be The Big Story because it\u2019s by far the most concerning aspect.\n\nWe are literally harassed out of being able to have good health.\n\nWhen we say they want us killed, this is exactly how it happens: from natural causes at ages far earlier than it should be due to shit like this.",
    "thread": false,
    "url": "https://bsky.app/profile/rumimartin.northsky.social/post/3n5lgpyy2q22b",
@@ -11489,7 +11489,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Sam Levin",
-   "score": 1737,
+   "score": 1739,
    "text": "NEW: The FBI launched a domestic terrorism case against a trans woman based on her Bluesky + Threads. FBI concluded her posts were free speech, but spied on her for months, regularly driving by her home + taking photos.\n\nNow, Aurora Rush is in jail, facing decades.\n\nw/ @transvestigations.bsky.social",
    "thread": false,
    "url": "https://bsky.app/profile/samtlevin.bsky.social/post/3n4vcjcfcrs2x",
@@ -11521,7 +11521,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Aidan Comerford",
-   "score": 6398,
+   "score": 6399,
    "text": "Rowling tweeting \"this time we did it right\" about the new Harry Potter show, basically denouncing all the movies - and everyone who worked on them - that made her so much money, tells you everything you need to know about how deeply spiteful and awful she is as a person.",
    "thread": false,
    "url": "https://bsky.app/profile/aidancomerford.bsky.social/post/3n5kuprhhds23",
@@ -11678,7 +11678,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Chris Kluwe, adjudicated poaster",
-   "score": 7331,
+   "score": 7335,
    "text": "If you see a Tesla cybercab on the road without anyone in the car, please report it to this link",
    "thread": false,
    "url": "https://bsky.app/profile/chriswarcraft.bsky.social/post/3n5ceqv6hnc2v",
@@ -11710,7 +11710,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Rep. Alexandria Ocasio-Cortez",
-   "score": 10916,
+   "score": 10963,
    "text": "I am alarmed by President Trump's escalating military threats against Cuba.\n\nWar with Cuba\u2014like the one in Iran\u2014would be illegal and unwarranted. And it would achieve nothing but more suffering. (1/3)",
    "thread": false,
    "url": "https://bsky.app/profile/ocasio-cortez.house.gov/post/3n5o3u2f4ec2w",
@@ -11726,7 +11726,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Celeste Headlee",
-   "score": 1686,
+   "score": 1699,
    "text": "If you suddenly win the lottery or inherit tens of millions, there are methods for preventing cognitive damage, but guess which tactic is the most effective, by far? \n\nGive away the surplus. Keep what you need to be comfortable and give the rest away. It's simple.",
    "thread": false,
    "url": "https://bsky.app/profile/celesteheadlee.bsky.social/post/3n5ny7o4b6k2e",
@@ -11806,7 +11806,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Pwnallthethings",
-   "score": 20,
+   "score": 22,
    "text": "like in the end they need to work out among themselves whether they are a social club making a big group art project or making a serious tool for users. Either is fine, but they shouldn't deceive users that it's the second when it's the first.",
    "thread": false,
    "url": "https://bsky.app/profile/pwnallthethings.bsky.social/post/3n5oqggejnc26",
@@ -11838,7 +11838,7 @@
    "links": [],
    "parent": null,
    "repost_of": "rain \ud83c\udf26\ufe0f",
-   "score": 530,
+   "score": 531,
    "text": "Some thoughts",
    "thread": false,
    "url": "https://bsky.app/profile/sunshowers.io/post/3n5odxszhz22t",
@@ -11854,7 +11854,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Rune",
-   "score": 7,
+   "score": 8,
    "text": "Also to add to above I feel like policies like these as you are kinda already showing the conflict of have the history of ending up forceing people to lie about how they obtained information in order to report it which isnt good for record keeping",
    "thread": false,
    "url": "https://bsky.app/profile/runefar.bsky.social/post/3n5osjlbeas2d",
@@ -11870,7 +11870,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Avi Lewis",
-   "score": 253,
+   "score": 263,
    "text": "We cannot speak of security, stability or human rights for the Cuban people without mentioning US threats of aggression and the inhumane blockade that has suffocated the Cuban people for generations.",
    "thread": false,
    "url": "https://bsky.app/profile/avilewis.ca/post/3n5oryh4in22r",
@@ -11886,7 +11886,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Avi Lewis",
-   "score": 295,
+   "score": 305,
    "text": "This is cowardice dressed up as so-called \u201cvalues-based realism.\u201d Prime Minister Carney must show international leadership and unequivocally demand: no to war on Cuba. Lift the sanctions and end the lethal blockade now!",
    "thread": false,
    "url": "https://bsky.app/profile/avilewis.ca/post/3n5oryh4in32r",
@@ -19914,7 +19914,7 @@
    "links": [],
    "parent": null,
    "repost_of": "cee",
-   "score": 136,
+   "score": 137,
    "text": "creating another realistic social anxiety simulator",
    "thread": false,
    "url": "https://bsky.app/profile/cee.wtf/post/3n5m2tfci222r",
@@ -19965,7 +19965,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Dick Clark's New Year's Rockin' Gamera",
-   "score": 3327,
+   "score": 3329,
    "text": "real post-holiday stupor, dudes rock sort of content here",
    "thread": false,
    "url": "https://bsky.app/profile/ohrobin.bsky.social/post/3n5mqbwtpns2z",
@@ -19994,7 +19994,7 @@
    ],
    "parent": null,
    "repost_of": "cee",
-   "score": 165,
+   "score": 166,
    "text": "update: an accurate number of audience claps and cheers for your posts full-house.cee.wtf",
    "thread": false,
    "url": "https://bsky.app/profile/cee.wtf/post/3n5n6me6mwk2z",
@@ -20016,7 +20016,7 @@
    "links": [],
    "parent": null,
    "repost_of": "philpax",
-   "score": 143,
+   "score": 144,
    "text": "",
    "thread": false,
    "url": "https://bsky.app/profile/philpax.me/post/3n5oi7pcwck2j",
@@ -23081,7 +23081,7 @@
    "links": [],
    "parent": null,
    "repost_of": "Iris van Rooij \ud83d\udcad",
-   "score": 1995,
+   "score": 2023,
    "text": "For those of you who think LLMs can summarize: In an AI 'summary' of one of my papers, all my co-authors (3 of whom were women) were removed, and replaced by the name of a man with whom I have published other papers \ud83d\udc40",
    "thread": false,
    "url": "https://bsky.app/profile/irisvanrooij.bsky.social/post/3n5o2irdhfc2f",
@@ -23631,7 +23631,7 @@
    "links": [],
    "parent": null,
    "repost_of": null,
-   "score": 22,
+   "score": 23,
    "text": "If you\u2019re at #40c3 and want some stickers, find me at the Tea House for at least the next hour or so.\n\n(There\u2019s glow-in-the-darks and special shiny Magnolia launch stickers \u2728)\n\nIf you\u2019re not at #40c3, this is a good thread to mute :)",
    "thread": false,
    "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n5onotkcc72c",
@@ -27356,5 +27356,5 @@
    "who": "Tim Bray"
   }
  },
- "updated": "2026-12-28T00:49:52.488263+00:00"
+ "updated": "2026-12-28T00:55:20.443865+00:00"
 }
