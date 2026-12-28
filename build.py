@@ -244,7 +244,8 @@ def refresh():
                 keep[it["id"]] = it
         elif parse_date(it["when"]) >= cutoff:
             keep[it["id"]] = it
-    state["items"] = keep
+    names = {p["name"] for p in people}  # drop anyone removed from sources.json
+    state["items"] = {k: v for k, v in keep.items() if v["who"] in names}
     # front pages are a snapshot, not history
     state.setdefault("front", {})
     for name, fn in (("Hacker News", fetch_hn), ("Lobsters", fetch_lobsters), ("NPR", fetch_npr)):
