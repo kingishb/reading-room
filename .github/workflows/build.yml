@@ -1,7 +1,7 @@
 name: refresh
 on:
   schedule:
-    - cron: "7 22 * * *"   # daily, 10:07pm Eastern (off the hour, when GitHub is busiest)
+    - cron: "7 7,22 * * *"   # twice daily, 7:07am and 10:07pm Eastern
       timezone: "America/New_York"
   workflow_dispatch:
   push:
